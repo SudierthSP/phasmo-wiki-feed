@@ -1,5 +1,5 @@
 {
-  "generated": "2026-11-28T04:03:35.719Z",
+  "generated": "2026-11-28T20:42:23.575Z",
   "counts": {
     "en": 324,
     "zh": 288
@@ -170,8 +170,8 @@
       {
         "t": "Photo Camera",
         "f": "pages/en/Photo Camera.txt",
-        "b": 6853,
-        "r": 25370,
+        "b": 6855,
+        "r": 25420,
         "x": "{{Equipment Template | tier i img=PhotoCamera090_T1.png | tier ii img=PhotoCamera090_T2.png | tier iii img=PhotoCamera090_T3.png | price=$40 | maxamount=3 | uses= | starter=No | tier i level=2 | tier ii level=23 | tier i"
       },
       {
@@ -219,8 +219,8 @@
       {
         "t": "Banshee",
         "f": "pages/en/Banshee.txt",
-        "b": 14590,
-        "r": 25413,
+        "b": 14447,
+        "r": 25422,
         "x": "{{Ghost |title=Banshee |image1=Banshee Discovered.jpg |strength= *Focuses on the same player until that player is killed or has left the game |weakness(es)= *Cannot kill players other than the target if the target is ins"
       },
       {
@@ -254,8 +254,8 @@
       {
         "t": "Oni",
         "f": "pages/en/Oni.txt",
-        "b": 5799,
-        "r": 25263,
+        "b": 5751,
+        "r": 25423,
         "x": "{{Ghost |title=Oni |image1=Oni Discovered.jpg |strength= *More active when players are nearby |weakness(es)= *Cannot produce mist form ghost events *Model remains visible for longer periods when hunting |Evidence1=[[File"
       },
       {
@@ -471,8 +471,8 @@
       {
         "t": "Ghost Event",
         "f": "pages/en/Ghost Event.txt",
-        "b": 11950,
-        "r": 25396,
+        "b": 10565,
+        "r": 25421,
         "x": "A '''ghost event''' is a manifestation of the [[ghost]] in the mortal world other than a [[hunt]] and which does not directly interact with the environment (unlike an [[interaction]]). Ghost events vary from full on phys"
       },
       {
@@ -2172,8 +2172,8 @@
       {
         "t": "Kormos",
         "f": "pages/en/Kormos.txt",
-        "b": 8014,
-        "r": 25395,
+        "b": 8382,
+        "r": 25424,
         "x": "{{Ghost |image1= |strength=*Higher hunt sanity threshold when nearby players sprint outside hunts. *Can detect a player's footsteps from far away during a hunt. |weakness(es)=*Nearly blind and cannot see still players or"
       },
       {

@@ -1,7 +1,7 @@
 # Ghost Event
-# revid 25396  2026-11-25T21:17:09Z  by Darkhooper
-# 备注: Kormos can no longer do appear events
-# sha256 f9f2dd8639c472663cac24ee4354593b98fa6c644a578edf7a7e14611a56de60  bytes 11702
+# revid 25421  2026-11-28T17:37:18Z  by Darkhooper
+# 备注: chasing is now forced when drawing The Devil
+# sha256 e83ac018d28b92dc91eb0f890c2e9733f2e070becd1ff40cd5cc291b48c2faa7  bytes 10310
 # 源: https://phasmophobia.fandom.com/api.php
 
 A '''ghost event''' is a manifestation of the [[ghost]] in the mortal world other than a [[hunt]] and which does not directly interact with the environment (unlike an [[interaction]]). Ghost events vary from full on physical apparitions to mere balls of smoke and usually produce sound (hissing, moaning, chanting etc.) perceivable without the use of specialized [[equipment]].
@@ -160,80 +160,10 @@ Some ghosts have a preference for certain types of ghost events:
 |20% (1/5)
 |60% (3/5)
 |0%
-|-
-| colspan="8" |
-{| class="article-table mw-collapsible-content mw-collapsible mw-collapsed" width="100%"
-|+Ghost event preferences (''The Devil'' tarot card)
-|-
-! rowspan="2" style="text-align:center" |Ghost
-! rowspan="2" style="text-align:center" |Singing
-! colspan="3" style="text-align:center" |Standing
-! rowspan="2" style="text-align:center" |Chasing
-! rowspan="2" style="text-align:center" |Mist Form
-! rowspan="2" style="text-align:center" |Appear
-|-
-! style="text-align:center" |Standard
-! style="text-align:center" |Light-breaking
-! style="text-align:center" |Red light
-|-
-|Standard
-|20% (1/5)
-|6.67% (1/15)
-|6.67% (1/15)
-|6.67% (1/15)
-|20% (1/5)
-|40% (2/5)
-|0%
-|-
-|Banshee
-|20% (1/5)
-|6.67% (1/15) 
-|6.67% (1/15)  
-|6.67% (1/15) 
-|20% (1/5) 
-|40% (2/5)
-|0%
-|-
-|Kormos
-|50% (1/2)
-|16.67% (1/6)
-|16.67% (1/6)
-|16.67% (1/6)
-|0%
-|0%
-|0%
-|-
-|Mare
-|20% (1/5)
-|4.44% (2/45)
-|11.11% (1/9)
-|4.44% (2/45)
-|20% (1/5)
-|40% (2/5)
-|0%
-|-
-|Oni
-|20% (1/5)
-|6.67% (1/15)
-|6.67% (1/15)
-|6.67% (1/15)
-|60% (3/5)
-|0%
-|0%
-|-
-|Shade
-|0%
-|6.67% (1/15)
-|6.67% (1/15)
-|6.67% (1/15)
-|20% (1/5)
-|60% (3/5)
-|0%
-|}
 |}
 <br>When manifesting, the Oni has a 2/3 chance to appear in its full form, while the Shade has a 2/3 chance to appear in its shadow form. For summoning and music box events, the Shade also has a 50% chance to use the shadow form.
 
-If ''The Devil'' tarot card is drawn, the "appear" event's chances are transferred to the mist form event, increasing the latter's chances to 40% (except for the Oni and the Shade). In consequence, the Oni's chasing event's chances get increased to 60% due to its inability to perform mist form events. For the Kormos, it will simply be a 50/50 between the singing and the standing events. The Banshee does not have an increased chance of performing singing events when drawing this card.
+If ''The Devil'' tarot card is drawn, the ghost will be forced to perform a chasing event. This does not apply to the Kormos, which will still choose between a singing event and a standing event.
 
 ===Non-ghost events===
 The following are ''not'' considered ghost events:

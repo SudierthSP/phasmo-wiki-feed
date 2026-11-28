@@ -1,6 +1,6 @@
 {
   "fmt": 2,
-  "updated": "2026-11-28T04:03:36.147Z",
+  "updated": "2026-11-28T20:42:24.010Z",
   "api": "https://phasmophobia.fandom.com/api.php",
   "pageCount": 381,
   "redirectCount": 57,
@@ -131,8 +131,8 @@
       "redirect": false
     },
     "Photo Camera": {
-      "revid": 25370,
-      "ts": "2026-11-24T17:44:44Z",
+      "revid": 25420,
+      "ts": "2026-11-28T14:12:02Z",
       "redirect": false
     },
     "Motion Sensor": {
@@ -166,8 +166,8 @@
       "redirect": false
     },
     "Banshee": {
-      "revid": 25413,
-      "ts": "2026-11-27T16:36:23Z",
+      "revid": 25422,
+      "ts": "2026-11-28T17:38:43Z",
       "redirect": false
     },
     "Shade": {
@@ -191,8 +191,8 @@
       "redirect": false
     },
     "Oni": {
-      "revid": 25263,
-      "ts": "2026-11-06T23:17:30Z",
+      "revid": 25423,
+      "ts": "2026-11-28T17:39:28Z",
       "redirect": false
     },
     "Flashlight": {
@@ -351,8 +351,8 @@
       "redirect": false
     },
     "Ghost Event": {
-      "revid": 25396,
-      "ts": "2026-11-25T21:17:09Z",
+      "revid": 25421,
+      "ts": "2026-11-28T17:37:18Z",
       "redirect": false
     },
     "Player": {
@@ -1836,8 +1836,8 @@
       "redirect": false
     },
     "Kormos": {
-      "revid": 25395,
-      "ts": "2026-11-25T21:15:11Z",
+      "revid": 25424,
+      "ts": "2026-11-28T18:04:17Z",
       "redirect": false
     },
     "0.17.1.1": {

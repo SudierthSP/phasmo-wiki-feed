@@ -1,6 +1,7 @@
 # Oni
-# revid 25263  2026-11-06T23:17:30Z  by Darkhooper
-# sha256 e9e0ecf0f50cba9d8046021b760504e1414727e73ab9f4de5f56ec45f9102a61  bytes 5608
+# revid 25423  2026-11-28T17:39:28Z  by Darkhooper
+# 备注: The Devil now forces chasing
+# sha256 1f270b5231818b5921dcfaa95f99e79cf969e990173bee52443de0796367bda7  bytes 5521
 # 源: https://phasmophobia.fandom.com/api.php
 
 {{Ghost
@@ -23,7 +24,7 @@ When there is at least one player within 6 metres or in the same room as the Oni
 
 When performing a [[ghost event]], the Oni:
 *Cannot perform the [[Ghost Event#Mist Form|mist form]] event, which involves a physical ball of fog moving towards the player, usually disappearing with a hiss sound upon collision. Note that chasing events can similarly cause a hiss.
-*Has a 40% chance of performing the [[Ghost Event#Chasing|chasing]] event instead of 20% for other ghosts. This chance is increased to 60% when drawing ''The Devil'' [[Tarot Cards|tarot card]].
+*Has a 40% chance of performing the [[Ghost Event#Chasing|chasing]] event instead of 20% for other ghosts.
 *Has a 2/3 chance to appear in its full form when manifesting instead of a shadow or translucent form.
 *Will have double the sanity drain of other ghosts when colliding with the target player in a ghost event (so 20% instead of 10%).
 

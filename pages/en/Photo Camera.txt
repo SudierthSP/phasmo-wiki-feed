@@ -1,6 +1,6 @@
 # Photo Camera
-# revid 25370  2026-11-24T17:44:44Z  by Darkhooper
-# sha256 56192f4ffe84fb3c20c3d6b078325fdd7b6acaef97630b7dfcd2a7881fe91633  bytes 6653
+# revid 25420  2026-11-28T14:12:02Z  by 405 M3th0d
+# sha256 6704ce402ffd465f595bc10b61ec2ab980ab66ba563648fb27905f4275717e14  bytes 6655
 # 源: https://phasmophobia.fandom.com/api.php
 
 {{Equipment Template
@@ -30,7 +30,7 @@ The '''photo camera''' is a piece of [[equipment]] in ''Phasmophobia''. It is a 
 
 ==Usage==
 [[File:Photocamera_active.png|right|300px|thumb|A held active tier II photo camera.]]
-The photo camera automatically turns on while held outside the truck. When a valid subject is in the camera's frame within 3.5 metres, or within 8 metres for the [[ghost]], the Tier I's red light indicator will turn green while a highlight frame will show on the Tiers II and III's screen, indicating that said subject can be taken in photo. If a subject is considered as a Duplicate, the Tier I's red light indicator will turn yellow and the Tier II and III's highlight frame's text will be faded.
+The photo camera automatically turns on while held outside the truck. When a valid subject is in the camera's frame within 3.5 metres, or within 5.9 metres for the [[ghost]], the Tier I's red light indicator will turn green while a highlight frame will show on the Tiers II and III's screen, indicating that said subject can be taken in photo. If a subject is considered as a Duplicate, the Tier I's red light indicator will turn yellow and the Tier II and III's highlight frame's text will be faded.
 
 Upon taking a picture, the flash will go off, and a photo preview will show up on the camera for Tier II and III cameras. Any pictures taken of a reflective surface will show the lens flash in the picture, such as a television, or the axe that one of the possible [[Ghost Model|ghost models]] wields. The cooldown between photos depends on the Tier of the photo camera (3 seconds for Tier I, 2 seconds for Tier II, and 1 second for Tier III).
 
