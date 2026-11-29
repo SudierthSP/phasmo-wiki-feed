@@ -1,7 +1,7 @@
 # Challenge Mode
-# revid 25425  2026-11-28T22:08:41Z  by Darkhooper
-# 备注: added dowsing rods
-# sha256 c3e5db310b3dfd6db8fe8dc28fc86cad613c2312c4bf37b7facf1b26b47b5789  bytes 44957
+# revid 25430  2026-11-29T16:40:29Z  by Darkhooper
+# 备注: Speedrun now has sound recorders
+# sha256 369235722fdbe5f44674cfa8f7e95608dd86759ac1043767b624d779a95e72ab  bytes 44979
 # 源: https://phasmophobia.fandom.com/api.php
 
 The '''Challenge Mode''' is a feature introduced in [[0.8.1.0]]. It allows players to take part in a curated custom [[difficulty]], often based on Professional, with predetermined rules and set of starter items. As players cannot bring their own items, [[Death|dying]] in a challenge does not carry any significant monetary risk, encouraging players to experiment with strategies.
@@ -240,8 +240,7 @@ There are 26 different standard challenges, which rotate each Monday at Midnight
 *Cursed Possessions: All
 ----
 <center>'''Equipment'''</center>
-*Available: [[File:HeadGear090 T3.png|30px|link=Head Gear]] [[File:Med090 T3.png|30px|link=Sanity Medication]] [[File:Igniter090 T3.png|30px|link=Igniter]] [[File:MotionSensor090 T3.png|30px|link=Motion Sensor]] [[File:FireLight090 T3.png|30px|link=Firelight]] [[File:Parabolic090 T3.png|30px|link=Parabolic Microphone]] [[File:Incense090 T3.png|30px|link=Incense]] [[File:Salt090 T3.png|30px|link=Salt]] [[File:Crucifix090 T3.png|30px|link=Crucifix]] [[File:SoundSensor090 T3.png|30px|link=Sound Sensor]] [[File:EMF090 T3.png|30px|link=EMF Reader]] [[File:PhotoCamera090 T3.png|30px|link=Photo Camera]] [[File:SpiritBox090 T3.png|30px|link=Spirit Box]] [[File:Thermometer090 T3.png|30px|link=Thermometer]] [[File:DowsingRods T3.png|30px|link=Dowsing Rods]] [[File:UV090 T3.png|30px|link=UV Light]] [[File:WritingBook090 T3.png|30px|link=Ghost Writing Book]] [[File:DOTS090 T3.png|30px|link=D.O.T.S. Projector]] [[File:Flash090 T3.png|30px|link=Flashlight]] [[File:VideoCamera090 T3.png|30px|link=Video Camera]] [[File:Tripod090 T3.png|30px|link=Tripod]]
-*<u>Missing:</u> sound recorders
+*Available: [[File:HeadGear090 T3.png|30px|link=Head Gear]] [[File:Med090 T3.png|30px|link=Sanity Medication]] [[File:Igniter090 T3.png|30px|link=Igniter]] [[File:MotionSensor090 T3.png|30px|link=Motion Sensor]] [[File:FireLight090 T3.png|30px|link=Firelight]] [[File:Parabolic090 T3.png|30px|link=Parabolic Microphone]] [[File:SoundRecorder T3.png|30px|link=Sound Recorder]] [[File:Incense090 T3.png|30px|link=Incense]] [[File:Salt090 T3.png|30px|link=Salt]] [[File:Crucifix090 T3.png|30px|link=Crucifix]] [[File:SoundSensor090 T3.png|30px|link=Sound Sensor]] [[File:EMF090 T3.png|30px|link=EMF Reader]] [[File:PhotoCamera090 T3.png|30px|link=Photo Camera]] [[File:SpiritBox090 T3.png|30px|link=Spirit Box]] [[File:Thermometer090 T3.png|30px|link=Thermometer]] [[File:DowsingRods T3.png|30px|link=Dowsing Rods]] [[File:UV090 T3.png|30px|link=UV Light]] [[File:WritingBook090 T3.png|30px|link=Ghost Writing Book]] [[File:DOTS090 T3.png|30px|link=D.O.T.S. Projector]] [[File:Flash090 T3.png|30px|link=Flashlight]] [[File:VideoCamera090 T3.png|30px|link=Video Camera]] [[File:Tripod090 T3.png|30px|link=Tripod]]
 |[[6 Tanglewood Drive]]
 |-
 |13

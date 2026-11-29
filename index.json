@@ -1,5 +1,5 @@
 {
-  "generated": "2026-11-29T01:40:04.652Z",
+  "generated": "2026-11-29T18:03:42.352Z",
   "counts": {
     "en": 324,
     "zh": 288
@@ -1500,8 +1500,8 @@
       {
         "t": "Challenge Mode",
         "f": "pages/en/Challenge Mode.txt",
-        "b": 45189,
-        "r": 25425,
+        "b": 45225,
+        "r": 25430,
         "x": "The '''Challenge Mode''' is a feature introduced in [[0.8.1.0]]. It allows players to take part in a curated custom [[difficulty]], often based on Professional, with predetermined rules and set of starter items. As playe"
       },
       {
@@ -1794,8 +1794,8 @@
       {
         "t": "Daily and Weekly Tasks/Rotation",
         "f": "pages/en/Daily and Weekly Tasks_Rotation.txt",
-        "b": 11594,
-        "r": 25427,
+        "b": 11685,
+        "r": 25429,
         "x": "The '''daily and weekly tasks''' given to the player are predetermined instead of being completely random. There are 31 predetermined groups of 4 daily tasks, and 52 predetermined groups of 4 weekly tasks. These groups a"
       },
       {
