@@ -1,6 +1,7 @@
 # Challenge Mode
-# revid 25311  2026-11-19T20:19:04Z  by VVSlavik
-# sha256 71ed95b6d5fcd2d829a26acf169a3e85d56b7105a4b5f252c35c006d2f6f7fde  bytes 43990
+# revid 25425  2026-11-28T22:08:41Z  by Darkhooper
+# 备注: added dowsing rods
+# sha256 c3e5db310b3dfd6db8fe8dc28fc86cad613c2312c4bf37b7facf1b26b47b5789  bytes 44957
 # 源: https://phasmophobia.fandom.com/api.php
 
 The '''Challenge Mode''' is a feature introduced in [[0.8.1.0]]. It allows players to take part in a curated custom [[difficulty]], often based on Professional, with predetermined rules and set of starter items. As players cannot bring their own items, [[Death|dying]] in a challenge does not carry any significant monetary risk, encouraging players to experiment with strategies.
@@ -31,7 +32,7 @@ There are 26 different standard challenges, which rotate each Monday at Midnight
 *Cursed Possessions: [[Music Box]]
 ----
 <center>'''Equipment'''</center>
-*Available: [[File:Med090 T1.png|30px|link=Sanity Medication]] [[File:Igniter090 T2.png|30px|link=Igniter]] [[File:FireLight090 T1.png|30px|link=Firelight]] [[File:Incense090 T1.png|30px|link=Incense]] [[File:Salt090 T1.png|30px|link=Salt]] [[File:Crucifix090 T1.png|30px|link=Crucifix]] [[File:EMF090 T2.png|30px|link=EMF Reader]] [[File:PhotoCamera090 T2.png|30px|link=Photo Camera]] [[File:SpiritBox090 T2.png|30px|link=Spirit Box]] [[File:Thermometer090 T2.png|30px|link=Thermometer]] [[File:UV090 T1.png|30px|link=UV Light]] [[File:WritingBook090 T2.png|30px|link=Ghost Writing Book]] [[File:DOTS090 T2.png|30px|link=D.O.T.S. Projector]] [[File:VideoCamera090 T1.png|30px|link=Video Camera]]
+*Available: [[File:Med090 T1.png|30px|link=Sanity Medication]] [[File:Igniter090 T2.png|30px|link=Igniter]] [[File:FireLight090 T1.png|30px|link=Firelight]] [[File:Incense090 T1.png|30px|link=Incense]] [[File:Salt090 T1.png|30px|link=Salt]] [[File:Crucifix090 T1.png|30px|link=Crucifix]] [[File:EMF090 T2.png|30px|link=EMF Reader]] [[File:PhotoCamera090 T2.png|30px|link=Photo Camera]] [[File:SpiritBox090 T2.png|30px|link=Spirit Box]] [[File:Thermometer090 T2.png|30px|link=Thermometer]] [[File:DowsingRods T1.png|30px|link=Dowsing Rods]] [[File:UV090 T1.png|30px|link=UV Light]] [[File:WritingBook090 T2.png|30px|link=Ghost Writing Book]] [[File:DOTS090 T2.png|30px|link=D.O.T.S. Projector]] [[File:VideoCamera090 T1.png|30px|link=Video Camera]]
 *<u>Missing:</u> [[Motion Sensor|motion sensors]], [[Parabolic Microphone|parabolic microphones]], [[Sound Recorder|sound recorders]], [[sound sensor]]s, 1 photo camera, [[flashlight]]s, [[tripod]]s
 
 |[[6 Tanglewood Drive]]
@@ -50,7 +51,7 @@ There are 26 different standard challenges, which rotate each Monday at Midnight
 *Cursed Possessions: [[Monkey Paw]]
 ----
 <center>'''Equipment'''</center>
-*Available: [[File:HeadGear090 T1.png|30px|link=Head Gear]] [[File:Med090 T1.png|30px|link=Sanity Medication]] [[File:FireLight090 T1.png|30px|link=Firelight]] [[File:Parabolic090 T2.png|30px|link=Parabolic Microphone]] [[File:SoundRecorder T2.png|30px|link=Sound Recorder]] [[File:Incense090 T1.png|30px|link=Incense]] [[File:Salt090 T1.png|30px|link=Salt]] [[File:Crucifix090 T2.png|30px|link=Crucifix]] [[File:SoundSensor090 T1.png|30px|link=Sound Sensor]] [[File:EMF090 T2.png|30px|link=EMF Reader]] [[File:PhotoCamera090 T2.png|30px|link=Photo Camera]] [[File:SpiritBox090 T2.png|30px|link=Spirit Box]] [[File:Thermometer090 T2.png|30px|link=Thermometer]] [[File:UV090 T2.png|30px|link=UV Light]] [[File:WritingBook090 T2.png|30px|link=Ghost Writing Book]] [[File:DOTS090 T2.png|30px|link=D.O.T.S. Projector]] [[File:Flash090 T2.png|30px|link=Flashlight]] [[File:VideoCamera090 T2.png|30px|link=Video Camera]] [[File:Tripod090 T1.png|30px|link=Tripod]]
+*Available: [[File:HeadGear090 T1.png|30px|link=Head Gear]] [[File:Med090 T1.png|30px|link=Sanity Medication]] [[File:FireLight090 T1.png|30px|link=Firelight]] [[File:Parabolic090 T2.png|30px|link=Parabolic Microphone]] [[File:SoundRecorder T2.png|30px|link=Sound Recorder]] [[File:Incense090 T1.png|30px|link=Incense]] [[File:Salt090 T1.png|30px|link=Salt]] [[File:Crucifix090 T2.png|30px|link=Crucifix]] [[File:SoundSensor090 T1.png|30px|link=Sound Sensor]] [[File:EMF090 T2.png|30px|link=EMF Reader]] [[File:PhotoCamera090 T2.png|30px|link=Photo Camera]] [[File:SpiritBox090 T2.png|30px|link=Spirit Box]] [[File:Thermometer090 T2.png|30px|link=Thermometer]] [[File:DowsingRods T3.png|30px|link=Dowsing Rods]] [[File:UV090 T2.png|30px|link=UV Light]] [[File:WritingBook090 T2.png|30px|link=Ghost Writing Book]] [[File:DOTS090 T2.png|30px|link=D.O.T.S. Projector]] [[File:Flash090 T2.png|30px|link=Flashlight]] [[File:VideoCamera090 T2.png|30px|link=Video Camera]] [[File:Tripod090 T1.png|30px|link=Tripod]]
 *<u>Missing:</u> igniters, motion sensors
 |[[Maple Lodge Campsite]]
 |-
@@ -68,6 +69,7 @@ There are 26 different standard challenges, which rotate each Monday at Midnight
 ----
 <center>'''Equipment'''</center>
 *Available: [[File:HeadGear090 T2.png|30px|link=Head Gear]] [[File:Med090 T1.png|30px|link=Sanity Medication]] [[File:Igniter090 T1.png|30px|link=Igniter]] [[File:MotionSensor090 T1.png|30px|link=Motion Sensor]] [[File:FireLight090 T1.png|30px|link=Firelight]] [[File:Parabolic090 T1.png|30px|link=Parabolic Microphone]] [[File:SoundRecorder T1.png|30px|link=Sound Recorder]] [[File:Incense090 T1.png|30px|link=Incense]] [[File:Salt090 T1.png|30px|link=Salt]] [[File:Crucifix090 T1.png|30px|link=Crucifix]] [[File:SoundSensor090 T1.png|30px|link=Sound Sensor]] [[File:EMF090 T1.png|30px|link=EMF Reader]] [[File:PhotoCamera090 T1.png|30px|link=Photo Camera]] [[File:SpiritBox090 T1.png|30px|link=Spirit Box]] [[File:Thermometer090 T1.png|30px|link=Thermometer]] [[File:UV090 T2.png|30px|link=UV Light]] [[File:WritingBook090 T1.png|30px|link=Ghost Writing Book]] [[File:DOTS090 T1.png|30px|link=D.O.T.S. Projector]] [[File:Flash090 T1.png|30px|link=Flashlight]] [[File:VideoCamera090 T1.png|30px|link=Video Camera]] [[File:Tripod090 T1.png|30px|link=Tripod]]
+*<u>Missing:</u> dowsing rods
 |[[42 Edgefield Road]]
 |-
 |4
@@ -86,7 +88,7 @@ There are 26 different standard challenges, which rotate each Monday at Midnight
 *Cursed Possessions: None
 ----
 <center>'''Equipment'''</center>
-*Available: [[File:HeadGear090 T3.png|30px|link=Head Gear]] [[File:Med090 T3.png|30px|link=Sanity Medication]] [[File:Igniter090 T3.png|30px|link=Igniter]] [[File:MotionSensor090 T3.png|30px|link=Motion Sensor]] [[File:FireLight090 T3.png|30px|link=Firelight]] [[File:Parabolic090 T1.png|30px|link=Parabolic Microphone]] [[File:SoundRecorder T3.png|30px|link=Sound Recorder]] [[File:Salt090 T3.png|30px|link=Salt]] [[File:SoundSensor090 T2.png|30px|link=Sound Sensor]] [[File:EMF090 T2.png|30px|link=EMF Reader]] [[File:PhotoCamera090 T3.png|30px|link=Photo Camera]] [[File:SpiritBox090 T2.png|30px|link=Spirit Box]] [[File:Thermometer090 T3.png|30px|link=Thermometer]] [[File:UV090 T3.png|30px|link=UV Light]] [[File:WritingBook090 T2.png|30px|link=Ghost Writing Book]] [[File:DOTS090 T3.png|30px|link=D.O.T.S. Projector]] [[File:Flash090 T3.png|30px|link=Flashlight]] [[File:VideoCamera090 T3.png|30px|link=Video Camera]] [[File:Tripod090 T2.png|30px|link=Tripod]]
+*Available: [[File:HeadGear090 T3.png|30px|link=Head Gear]] [[File:Med090 T3.png|30px|link=Sanity Medication]] [[File:Igniter090 T3.png|30px|link=Igniter]] [[File:MotionSensor090 T3.png|30px|link=Motion Sensor]] [[File:FireLight090 T3.png|30px|link=Firelight]] [[File:Parabolic090 T1.png|30px|link=Parabolic Microphone]] [[File:SoundRecorder T3.png|30px|link=Sound Recorder]] [[File:Salt090 T3.png|30px|link=Salt]] [[File:SoundSensor090 T2.png|30px|link=Sound Sensor]] [[File:EMF090 T2.png|30px|link=EMF Reader]] [[File:PhotoCamera090 T3.png|30px|link=Photo Camera]] [[File:SpiritBox090 T2.png|30px|link=Spirit Box]] [[File:Thermometer090 T3.png|30px|link=Thermometer]] [[File:DowsingRods T3.png|30px|link=Dowsing Rods]] [[File:UV090 T3.png|30px|link=UV Light]] [[File:WritingBook090 T2.png|30px|link=Ghost Writing Book]] [[File:DOTS090 T3.png|30px|link=D.O.T.S. Projector]] [[File:Flash090 T3.png|30px|link=Flashlight]] [[File:VideoCamera090 T3.png|30px|link=Video Camera]] [[File:Tripod090 T2.png|30px|link=Tripod]]
 *<u>Missing:</u> incense, crucifixes
 |[[Brownstone High School]]
 |-
@@ -111,7 +113,7 @@ There are 26 different standard challenges, which rotate each Monday at Midnight
 ----
 <center>'''Equipment'''</center>
 *Available: [[File:Med090 T1.png|30px|link=Sanity Medication]] [[File:Igniter090 T2.png|30px|link=Igniter]] [[File:MotionSensor090 T1.png|30px|link=Motion Sensor]] [[File:FireLight090 T3.png|30px|link=Firelight]] [[File:SoundRecorder T1.png|30px|link=Sound Recorder]] [[File:Incense090 T1.png|30px|link=Incense]] [[File:Salt090 T1.png|30px|link=Salt]] [[File:Crucifix090 T2.png|30px|link=Crucifix]] [[File:SoundSensor090 T1.png|30px|link=Sound Sensor]] [[File:EMF090 T2.png|30px|link=EMF Reader]] [[File:PhotoCamera090 T1.png|30px|link=Photo Camera]] [[File:SpiritBox090 T2.png|30px|link=Spirit Box]] [[File:Thermometer090 T2.png|30px|link=Thermometer]] [[File:UV090 T2.png|30px|link=UV Light]] [[File:WritingBook090 T2.png|30px|link=Ghost Writing Book]] [[File:DOTS090 T2.png|30px|link=D.O.T.S. Projector]] [[File:Flash090 T2.png|30px|link=Flashlight]] [[File:VideoCamera090 T1.png|30px|link=Video Camera]] [[File:Tripod090 T1.png|30px|link=Tripod]]
-*<u>Missing:</u> head gear, parabolic microphones
+*<u>Missing:</u> head gear, parabolic microphones, dowsing rods
 |[[Point Hope]]
 |-
 |6
@@ -130,7 +132,7 @@ There are 26 different standard challenges, which rotate each Monday at Midnight
 *Cursed Possessions: None
 ----
 <center>'''Equipment'''</center>
-*Available: [[File:HeadGear090 T1.png|30px|link=Head Gear]] [[File:Med090 T3.png|30px|link=Sanity Medication]] [[File:MotionSensor090 T1.png|30px|link=Motion Sensor]] [[File:Parabolic090 T1.png|30px|link=Parabolic Microphone]] [[File:SoundRecorder T1.png|30px|link=Sound Recorder]] [[File:Salt090 T1.png|30px|link=Salt]] [[File:Crucifix090 T2.png|30px|link=Crucifix]] [[File:SoundSensor090 T1.png|30px|link=Sound Sensor]] [[File:EMF090 T2.png|30px|link=EMF Reader]] [[File:PhotoCamera090 T1.png|30px|link=Photo Camera]] [[File:SpiritBox090 T2.png|30px|link=Spirit Box]] [[File:Thermometer090 T3.png|30px|link=Thermometer]] [[File:UV090 T2.png|30px|link=UV Light]] [[File:WritingBook090 T2.png|30px|link=Ghost Writing Book]] [[File:DOTS090 T2.png|30px|link=D.O.T.S. Projector]] [[File:Flash090 T2.png|30px|link=Flashlight]] [[File:VideoCamera090 T2.png|30px|link=Video Camera]] [[File:Tripod090 T1.png|30px|link=Tripod]]
+*Available: [[File:HeadGear090 T1.png|30px|link=Head Gear]] [[File:Med090 T3.png|30px|link=Sanity Medication]] [[File:MotionSensor090 T1.png|30px|link=Motion Sensor]] [[File:Parabolic090 T1.png|30px|link=Parabolic Microphone]] [[File:SoundRecorder T1.png|30px|link=Sound Recorder]] [[File:Salt090 T1.png|30px|link=Salt]] [[File:Crucifix090 T2.png|30px|link=Crucifix]] [[File:SoundSensor090 T1.png|30px|link=Sound Sensor]] [[File:EMF090 T2.png|30px|link=EMF Reader]] [[File:PhotoCamera090 T1.png|30px|link=Photo Camera]] [[File:SpiritBox090 T2.png|30px|link=Spirit Box]] [[File:Thermometer090 T3.png|30px|link=Thermometer]] [[File:DowsingRods T1.png|30px|link=Dowsing Rods]] [[File:UV090 T2.png|30px|link=UV Light]] [[File:WritingBook090 T2.png|30px|link=Ghost Writing Book]] [[File:DOTS090 T2.png|30px|link=D.O.T.S. Projector]] [[File:Flash090 T2.png|30px|link=Flashlight]] [[File:VideoCamera090 T2.png|30px|link=Video Camera]] [[File:Tripod090 T1.png|30px|link=Tripod]]
 *<u>Missing:</u> igniters, firelights, incense
 |[[Camp Woodwind]]
 |-
@@ -148,7 +150,7 @@ There are 26 different standard challenges, which rotate each Monday at Midnight
 *Cursed Possessions: All
 ----
 <center>'''Equipment'''</center>
-*Available: [[File:HeadGear090 T3.png|30px|link=Head Gear]] [[File:Med090 T3.png|30px|link=Sanity Medication]] [[File:Igniter090 T3.png|30px|link=Igniter]] [[File:MotionSensor090 T3.png|30px|link=Motion Sensor]] [[File:FireLight090 T3.png|30px|link=Firelight]] [[File:Parabolic090 T3.png|30px|link=Parabolic Microphone]] [[File:SoundRecorder T3.png|30px|link=Sound Recorder]] [[File:Incense090 T3.png|30px|link=Incense]] [[File:Salt090 T3.png|30px|link=Salt]] [[File:Crucifix090 T3.png|30px|link=Crucifix]] [[File:SoundSensor090 T3.png|30px|link=Sound Sensor]] [[File:EMF090 T3.png|30px|link=EMF Reader]] [[File:PhotoCamera090 T3.png|30px|link=Photo Camera]] [[File:SpiritBox090 T3.png|30px|link=Spirit Box]] [[File:Thermometer090 T3.png|30px|link=Thermometer]] [[File:UV090 T3.png|30px|link=UV Light]] [[File:WritingBook090 T3.png|30px|link=Ghost Writing Book]] [[File:DOTS090 T3.png|30px|link=D.O.T.S. Projector]] [[File:Flash090 T3.png|30px|link=Flashlight]] [[File:VideoCamera090 T3.png|30px|link=Video Camera]] [[File:Tripod090 T3.png|30px|link=Tripod]]
+*Available: [[File:HeadGear090 T3.png|30px|link=Head Gear]] [[File:Med090 T3.png|30px|link=Sanity Medication]] [[File:Igniter090 T3.png|30px|link=Igniter]] [[File:MotionSensor090 T3.png|30px|link=Motion Sensor]] [[File:FireLight090 T3.png|30px|link=Firelight]] [[File:Parabolic090 T3.png|30px|link=Parabolic Microphone]] [[File:SoundRecorder T3.png|30px|link=Sound Recorder]] [[File:Incense090 T3.png|30px|link=Incense]] [[File:Salt090 T3.png|30px|link=Salt]] [[File:Crucifix090 T3.png|30px|link=Crucifix]] [[File:SoundSensor090 T3.png|30px|link=Sound Sensor]] [[File:EMF090 T3.png|30px|link=EMF Reader]] [[File:PhotoCamera090 T3.png|30px|link=Photo Camera]] [[File:SpiritBox090 T3.png|30px|link=Spirit Box]] [[File:Thermometer090 T3.png|30px|link=Thermometer]] [[File:DowsingRods T3.png|30px|link=Dowsing Rods]] [[File:UV090 T3.png|30px|link=UV Light]] [[File:WritingBook090 T3.png|30px|link=Ghost Writing Book]] [[File:DOTS090 T3.png|30px|link=D.O.T.S. Projector]] [[File:Flash090 T3.png|30px|link=Flashlight]] [[File:VideoCamera090 T3.png|30px|link=Video Camera]] [[File:Tripod090 T3.png|30px|link=Tripod]]
 |[[Sunny Meadows Mental Institution|Sunny Meadows]]
 |-
 |8
@@ -161,7 +163,7 @@ There are 26 different standard challenges, which rotate each Monday at Midnight
 *Doors starting open: High
 ----
 <center>'''Equipment'''</center>
-*Available: [[File:HeadGear090 T1.png|30px|link=Head Gear]] [[File:Med090 T1.png|30px|link=Sanity Medication]] [[File:Igniter090 T1.png|30px|link=Igniter]] [[File:MotionSensor090 T1.png|30px|link=Motion Sensor]] [[File:FireLight090 T1.png|30px|link=Firelight]] [[File:Parabolic090 T1.png|30px|link=Parabolic Microphone]] [[File:SoundRecorder T1.png|30px|link=Sound Recorder]] [[File:Incense090 T1.png|30px|link=Incense]] [[File:Salt090 T1.png|30px|link=Salt]] [[File:Crucifix090 T1.png|30px|link=Crucifix]] [[File:SoundSensor090 T1.png|30px|link=Sound Sensor]] [[File:EMF090 T1.png|30px|link=EMF Reader]] [[File:PhotoCamera090 T1.png|30px|link=Photo Camera]] [[File:SpiritBox090 T1.png|30px|link=Spirit Box]] [[File:Thermometer090 T1.png|30px|link=Thermometer]] [[File:UV090 T2.png|30px|link=UV Light]] [[File:WritingBook090 T1.png|30px|link=Ghost Writing Book]] [[File:DOTS090 T1.png|30px|link=D.O.T.S. Projector]] [[File:Flash090 T1.png|30px|link=Flashlight]] [[File:VideoCamera090 T1.png|30px|link=Video Camera]] [[File:Tripod090 T1.png|30px|link=Tripod]]
+*Available: [[File:HeadGear090 T1.png|30px|link=Head Gear]] [[File:Med090 T1.png|30px|link=Sanity Medication]] [[File:Igniter090 T1.png|30px|link=Igniter]] [[File:MotionSensor090 T1.png|30px|link=Motion Sensor]] [[File:FireLight090 T1.png|30px|link=Firelight]] [[File:Parabolic090 T1.png|30px|link=Parabolic Microphone]] [[File:SoundRecorder T1.png|30px|link=Sound Recorder]] [[File:Incense090 T1.png|30px|link=Incense]] [[File:Salt090 T1.png|30px|link=Salt]] [[File:Crucifix090 T1.png|30px|link=Crucifix]] [[File:SoundSensor090 T1.png|30px|link=Sound Sensor]] [[File:EMF090 T1.png|30px|link=EMF Reader]] [[File:PhotoCamera090 T1.png|30px|link=Photo Camera]] [[File:SpiritBox090 T1.png|30px|link=Spirit Box]] [[File:Thermometer090 T1.png|30px|link=Thermometer]] [[File:DowsingRods T1.png|30px|link=Dowsing Rods]] [[File:UV090 T2.png|30px|link=UV Light]] [[File:WritingBook090 T1.png|30px|link=Ghost Writing Book]] [[File:DOTS090 T1.png|30px|link=D.O.T.S. Projector]] [[File:Flash090 T1.png|30px|link=Flashlight]] [[File:VideoCamera090 T1.png|30px|link=Video Camera]] [[File:Tripod090 T1.png|30px|link=Tripod]]
 |[[Bleasdale Farmhouse]]
 |-
 |9
@@ -178,7 +180,7 @@ There are 26 different standard challenges, which rotate each Monday at Midnight
 *Doors starting open: High
 ----
 <center>'''Equipment'''</center>
-*Available: [[File:HeadGear090 T2.png|30px|link=Head Gear]] [[File:Med090 T2.png|30px|link=Sanity Medication]] [[File:Igniter090 T2.png|30px|link=Igniter]] [[File:MotionSensor090 T2.png|30px|link=Motion Sensor]] [[File:FireLight090 T2.png|30px|link=Firelight]] [[File:Parabolic090 T2.png|30px|link=Parabolic Microphone]] [[File:SoundRecorder T2.png|30px|link=Sound Recorder]] [[File:Incense090 T2.png|30px|link=Incense]] [[File:Salt090 T2.png|30px|link=Salt]] [[File:Crucifix090 T2.png|30px|link=Crucifix]] [[File:SoundSensor090 T2.png|30px|link=Sound Sensor]] [[File:EMF090 T2.png|30px|link=EMF Reader]] [[File:PhotoCamera090 T2.png|30px|link=Photo Camera]] [[File:SpiritBox090 T2.png|30px|link=Spirit Box]] [[File:Thermometer090 T2.png|30px|link=Thermometer]] [[File:UV090 T1.png|30px|link=UV Light]] [[File:WritingBook090 T2.png|30px|link=Ghost Writing Book]] [[File:DOTS090 T2.png|30px|link=D.O.T.S. Projector]] [[File:Flash090 T2.png|30px|link=Flashlight]] [[File:VideoCamera090 T2.png|30px|link=Video Camera]] [[File:Tripod090 T2.png|30px|link=Tripod]]
+*Available: [[File:HeadGear090 T2.png|30px|link=Head Gear]] [[File:Med090 T2.png|30px|link=Sanity Medication]] [[File:Igniter090 T2.png|30px|link=Igniter]] [[File:MotionSensor090 T2.png|30px|link=Motion Sensor]] [[File:FireLight090 T2.png|30px|link=Firelight]] [[File:Parabolic090 T2.png|30px|link=Parabolic Microphone]] [[File:SoundRecorder T2.png|30px|link=Sound Recorder]] [[File:Incense090 T2.png|30px|link=Incense]] [[File:Salt090 T2.png|30px|link=Salt]] [[File:Crucifix090 T2.png|30px|link=Crucifix]] [[File:SoundSensor090 T2.png|30px|link=Sound Sensor]] [[File:EMF090 T2.png|30px|link=EMF Reader]] [[File:PhotoCamera090 T2.png|30px|link=Photo Camera]] [[File:SpiritBox090 T2.png|30px|link=Spirit Box]] [[File:Thermometer090 T2.png|30px|link=Thermometer]] [[File:DowsingRods T2.png|30px|link=Dowsing Rods]] [[File:UV090 T1.png|30px|link=UV Light]] [[File:WritingBook090 T2.png|30px|link=Ghost Writing Book]] [[File:DOTS090 T2.png|30px|link=D.O.T.S. Projector]] [[File:Flash090 T2.png|30px|link=Flashlight]] [[File:VideoCamera090 T2.png|30px|link=Video Camera]] [[File:Tripod090 T2.png|30px|link=Tripod]]
 *<u>Missing:</u> 2 firelights
 |[[Grafton Farmhouse]]
 |-
@@ -197,7 +199,7 @@ There are 26 different standard challenges, which rotate each Monday at Midnight
 *Fuse box at start of contract: Broken
 ----
 <center>'''Equipment'''</center>
-*Available: [[File:HeadGear090 T1.png|30px|link=Head Gear]] [[File:Med090 T1.png|30px|link=Sanity Medication]] [[File:Igniter090 T1.png|30px|link=Igniter]] [[File:MotionSensor090 T1.png|30px|link=Motion Sensor]] [[File:FireLight090 T1.png|30px|link=Firelight]] [[File:Parabolic090 T1.png|30px|link=Parabolic Microphone]] [[File:SoundRecorder T1.png|30px|link=Sound Recorder]] [[File:Salt090 T1.png|30px|link=Salt]] [[File:SoundSensor090 T1.png|30px|link=Sound Sensor]] [[File:EMF090 T1.png|30px|link=EMF Reader]] [[File:PhotoCamera090 T1.png|30px|link=Photo Camera]] [[File:SpiritBox090 T1.png|30px|link=Spirit Box]] [[File:Thermometer090 T1.png|30px|link=Thermometer]] [[File:UV090 T2.png|30px|link=UV Light]] [[File:WritingBook090 T1.png|30px|link=Ghost Writing Book]] [[File:DOTS090 T1.png|30px|link=D.O.T.S. Projector]] [[File:Flash090 T1.png|30px|link=Flashlight]] [[File:VideoCamera090 T1.png|30px|link=Video Camera]] [[File:Tripod090 T1.png|30px|link=Tripod]]
+*Available: [[File:HeadGear090 T1.png|30px|link=Head Gear]] [[File:Med090 T1.png|30px|link=Sanity Medication]] [[File:Igniter090 T1.png|30px|link=Igniter]] [[File:MotionSensor090 T1.png|30px|link=Motion Sensor]] [[File:FireLight090 T1.png|30px|link=Firelight]] [[File:Parabolic090 T1.png|30px|link=Parabolic Microphone]] [[File:SoundRecorder T1.png|30px|link=Sound Recorder]] [[File:Salt090 T1.png|30px|link=Salt]] [[File:SoundSensor090 T1.png|30px|link=Sound Sensor]] [[File:EMF090 T1.png|30px|link=EMF Reader]] [[File:PhotoCamera090 T1.png|30px|link=Photo Camera]] [[File:SpiritBox090 T1.png|30px|link=Spirit Box]] [[File:Thermometer090 T1.png|30px|link=Thermometer]] [[File:DowsingRods T1.png|30px|link=Dowsing Rods]] [[File:UV090 T2.png|30px|link=UV Light]] [[File:WritingBook090 T1.png|30px|link=Ghost Writing Book]] [[File:DOTS090 T1.png|30px|link=D.O.T.S. Projector]] [[File:Flash090 T1.png|30px|link=Flashlight]] [[File:VideoCamera090 T1.png|30px|link=Video Camera]] [[File:Tripod090 T1.png|30px|link=Tripod]]
 *<u>Missing:</u> 1 sound recorder, incense, crucifixes
 |[[Prison]]
 |-
@@ -218,7 +220,7 @@ There are 26 different standard challenges, which rotate each Monday at Midnight
 *Cursed Possessions: [[Tarot Cards]] and [[Voodoo Doll]]
 ----
 <center>'''Equipment'''</center>
-*Available: [[File:HeadGear090 T1.png|30px|link=Head Gear]] [[File:Med090 T1.png|30px|link=Sanity Medication]] [[File:Igniter090 T1.png|30px|link=Igniter]] [[File:MotionSensor090 T1.png|30px|link=Motion Sensor]] [[File:FireLight090 T2.png|30px|link=Firelight]] [[File:Parabolic090 T1.png|30px|link=Parabolic Microphone]] [[File:SoundRecorder T2.png|30px|link=Sound Recorder]] [[File:Salt090 T1.png|30px|link=Salt]] [[File:Crucifix090 T1.png|30px|link=Crucifix]] [[File:SoundSensor090 T1.png|30px|link=Sound Sensor]] [[File:EMF090 T1.png|30px|link=EMF Reader]] [[File:PhotoCamera090 T1.png|30px|link=Photo Camera]] [[File:SpiritBox090 T1.png|30px|link=Spirit Box]] [[File:Thermometer090 T1.png|30px|link=Thermometer]] [[File:UV090 T1.png|30px|link=UV Light]] [[File:WritingBook090 T1.png|30px|link=Ghost Writing Book]] [[File:DOTS090 T2.png|30px|link=D.O.T.S. Projector]] [[File:Flash090 T2.png|30px|link=Flashlight]] [[File:VideoCamera090 T1.png|30px|link=Video Camera]] [[File:Tripod090 T1.png|30px|link=Tripod]]
+*Available: [[File:HeadGear090 T1.png|30px|link=Head Gear]] [[File:Med090 T1.png|30px|link=Sanity Medication]] [[File:Igniter090 T1.png|30px|link=Igniter]] [[File:MotionSensor090 T1.png|30px|link=Motion Sensor]] [[File:FireLight090 T2.png|30px|link=Firelight]] [[File:Parabolic090 T1.png|30px|link=Parabolic Microphone]] [[File:SoundRecorder T2.png|30px|link=Sound Recorder]] [[File:Salt090 T1.png|30px|link=Salt]] [[File:Crucifix090 T1.png|30px|link=Crucifix]] [[File:SoundSensor090 T1.png|30px|link=Sound Sensor]] [[File:EMF090 T1.png|30px|link=EMF Reader]] [[File:PhotoCamera090 T1.png|30px|link=Photo Camera]] [[File:SpiritBox090 T1.png|30px|link=Spirit Box]] [[File:Thermometer090 T1.png|30px|link=Thermometer]] [[File:DowsingRods T2.png|30px|link=Dowsing Rods]] [[File:UV090 T1.png|30px|link=UV Light]] [[File:WritingBook090 T1.png|30px|link=Ghost Writing Book]] [[File:DOTS090 T2.png|30px|link=D.O.T.S. Projector]] [[File:Flash090 T2.png|30px|link=Flashlight]] [[File:VideoCamera090 T1.png|30px|link=Video Camera]] [[File:Tripod090 T1.png|30px|link=Tripod]]
 *<u>Missing:</u> 3 sanity medication, incense, 1 crucifix
 |[[10 Ridgeview Court]]
 |-
@@ -238,7 +240,7 @@ There are 26 different standard challenges, which rotate each Monday at Midnight
 *Cursed Possessions: All
 ----
 <center>'''Equipment'''</center>
-*Available: [[File:HeadGear090 T3.png|30px|link=Head Gear]] [[File:Med090 T3.png|30px|link=Sanity Medication]] [[File:Igniter090 T3.png|30px|link=Igniter]] [[File:MotionSensor090 T3.png|30px|link=Motion Sensor]] [[File:FireLight090 T3.png|30px|link=Firelight]] [[File:Parabolic090 T3.png|30px|link=Parabolic Microphone]] [[File:Incense090 T3.png|30px|link=Incense]] [[File:Salt090 T3.png|30px|link=Salt]] [[File:Crucifix090 T3.png|30px|link=Crucifix]] [[File:SoundSensor090 T3.png|30px|link=Sound Sensor]] [[File:EMF090 T3.png|30px|link=EMF Reader]] [[File:PhotoCamera090 T3.png|30px|link=Photo Camera]] [[File:SpiritBox090 T3.png|30px|link=Spirit Box]] [[File:Thermometer090 T3.png|30px|link=Thermometer]] [[File:UV090 T3.png|30px|link=UV Light]] [[File:WritingBook090 T3.png|30px|link=Ghost Writing Book]] [[File:DOTS090 T3.png|30px|link=D.O.T.S. Projector]] [[File:Flash090 T3.png|30px|link=Flashlight]] [[File:VideoCamera090 T3.png|30px|link=Video Camera]] [[File:Tripod090 T3.png|30px|link=Tripod]]
+*Available: [[File:HeadGear090 T3.png|30px|link=Head Gear]] [[File:Med090 T3.png|30px|link=Sanity Medication]] [[File:Igniter090 T3.png|30px|link=Igniter]] [[File:MotionSensor090 T3.png|30px|link=Motion Sensor]] [[File:FireLight090 T3.png|30px|link=Firelight]] [[File:Parabolic090 T3.png|30px|link=Parabolic Microphone]] [[File:Incense090 T3.png|30px|link=Incense]] [[File:Salt090 T3.png|30px|link=Salt]] [[File:Crucifix090 T3.png|30px|link=Crucifix]] [[File:SoundSensor090 T3.png|30px|link=Sound Sensor]] [[File:EMF090 T3.png|30px|link=EMF Reader]] [[File:PhotoCamera090 T3.png|30px|link=Photo Camera]] [[File:SpiritBox090 T3.png|30px|link=Spirit Box]] [[File:Thermometer090 T3.png|30px|link=Thermometer]] [[File:DowsingRods T3.png|30px|link=Dowsing Rods]] [[File:UV090 T3.png|30px|link=UV Light]] [[File:WritingBook090 T3.png|30px|link=Ghost Writing Book]] [[File:DOTS090 T3.png|30px|link=D.O.T.S. Projector]] [[File:Flash090 T3.png|30px|link=Flashlight]] [[File:VideoCamera090 T3.png|30px|link=Video Camera]] [[File:Tripod090 T3.png|30px|link=Tripod]]
 *<u>Missing:</u> sound recorders
 |[[6 Tanglewood Drive]]
 |-
@@ -262,7 +264,7 @@ There are 26 different standard challenges, which rotate each Monday at Midnight
 *Cursed Possessions: Monkey Paw
 ----
 <center>'''Equipment'''</center>
-*Available: [[File:HeadGear090 T1.png|30px|link=Head Gear]] [[File:Med090 T3.png|30px|link=Sanity Medication]] [[File:Igniter090 T2.png|30px|link=Igniter]] [[File:MotionSensor090 T2.png|30px|link=Motion Sensor]] [[File:FireLight090 T1.png|30px|link=Firelight]] [[File:Parabolic090 T2.png|30px|link=Parabolic Microphone]] [[File:SoundRecorder T2.png|30px|link=Sound Recorder]] [[File:Incense090 T1.png|30px|link=Incense]] [[File:Salt090 T1.png|30px|link=Salt]] [[File:Crucifix090 T1.png|30px|link=Crucifix]] [[File:SoundSensor090 T1.png|30px|link=Sound Sensor]] [[File:EMF090 T3.png|30px|link=EMF Reader]] [[File:PhotoCamera090 T2.png|30px|link=Photo Camera]] [[File:SpiritBox090 T1.png|30px|link=Spirit Box]] [[File:Flash090 T2.png|30px|link=Flashlight]]
+*Available: [[File:HeadGear090 T1.png|30px|link=Head Gear]] [[File:Med090 T3.png|30px|link=Sanity Medication]] [[File:Igniter090 T2.png|30px|link=Igniter]] [[File:MotionSensor090 T2.png|30px|link=Motion Sensor]] [[File:FireLight090 T1.png|30px|link=Firelight]] [[File:Parabolic090 T2.png|30px|link=Parabolic Microphone]] [[File:SoundRecorder T2.png|30px|link=Sound Recorder]] [[File:Incense090 T1.png|30px|link=Incense]] [[File:Salt090 T1.png|30px|link=Salt]] [[File:Crucifix090 T1.png|30px|link=Crucifix]] [[File:SoundSensor090 T1.png|30px|link=Sound Sensor]] [[File:EMF090 T3.png|30px|link=EMF Reader]] [[File:PhotoCamera090 T2.png|30px|link=Photo Camera]] [[File:SpiritBox090 T1.png|30px|link=Spirit Box]] [[File:DowsingRods T2.png|30px|link=Dowsing Rods]] [[File:Flash090 T2.png|30px|link=Flashlight]]
 *<u>Missing:</u> 2 sanity medication, thermometers, UV lights, ghost writing books, D.O.T.S. projectors, video cameras, tripods
 |[[42 Edgefield Road]]
 |-
@@ -286,7 +288,7 @@ There are 26 different standard challenges, which rotate each Monday at Midnight
 *Cursed Possessions: Ouija Board
 ----
 <center>'''Equipment'''</center>
-*Available: [[File:Igniter090 T1.png|30px|link=Igniter]] [[File:FireLight090 T2.png|30px|link=Firelight]] [[File:Incense090 T1.png|30px|link=Incense]] [[File:Salt090 T2.png|30px|link=Salt]] [[File:Crucifix090 T1.png|30px|link=Crucifix]] [[File:Thermometer090 T1.png|30px|link=Thermometer]] [[File:UV090 T1.png|30px|link=UV Light]] [[File:WritingBook090 T3.png|30px|link=Ghost Writing Book]]
+*Available: [[File:Igniter090 T1.png|30px|link=Igniter]] [[File:FireLight090 T2.png|30px|link=Firelight]] [[File:Incense090 T1.png|30px|link=Incense]] [[File:Salt090 T2.png|30px|link=Salt]] [[File:Crucifix090 T1.png|30px|link=Crucifix]] [[File:Thermometer090 T1.png|30px|link=Thermometer]] [[File:DowsingRods T1.png|30px|link=Dowsing Rods]] [[File:UV090 T1.png|30px|link=UV Light]] [[File:WritingBook090 T3.png|30px|link=Ghost Writing Book]]
 *<u>Missing:</u> headgear, sanity medication, motion sensors, parabolic microphones, sound recorders, sound sensors, EMF readers, photo cameras, spirit boxes, D.O.T.S. projectors, flashlights, video cameras, tripods
 |[[10 Ridgeview Court]]
 |-
@@ -301,7 +303,7 @@ There are 26 different standard challenges, which rotate each Monday at Midnight
 ----
 <center>'''Equipment'''</center>
 *Available: [[File:HeadGear090 T1.png|30px|link=Head Gear]] [[File:Igniter090 T1.png|30px|link=Igniter]] [[File:MotionSensor090 T1.png|30px|link=Motion Sensor]] [[File:FireLight090 T1.png|30px|link=Firelight]] [[File:Parabolic090 T1.png|30px|link=Parabolic Microphone]] [[File:Salt090 T1.png|30px|link=Salt]] [[File:SoundSensor090 T1.png|30px|link=Sound Sensor]] [[File:EMF090 T1.png|30px|link=EMF Reader]] [[File:PhotoCamera090 T1.png|30px|link=Photo Camera]] [[File:SpiritBox090 T1.png|30px|link=Spirit Box]] [[File:Thermometer090 T1.png|30px|link=Thermometer]] [[File:UV090 T2.png|30px|link=UV Light]] [[File:WritingBook090 T1.png|30px|link=Ghost Writing Book]] [[File:DOTS090 T1.png|30px|link=D.O.T.S. Projector]] [[File:Flash090 T1.png|30px|link=Flashlight]] [[File:VideoCamera090 T1.png|30px|link=Video Camera]] [[File:Tripod090 T1.png|30px|link=Tripod]]
-*<u>Missing:</u> sanity medication, 2 firelights, sound recorders, incense, crucifixes
+*<u>Missing:</u> sanity medication, 2 firelights, sound recorders, incense, crucifixes, dowsing rods
 |[[13 Willow Street]]
 |-
 |16
@@ -313,7 +315,7 @@ There are 26 different standard challenges, which rotate each Monday at Midnight
 ----
 <center>'''Equipment'''</center>
 *Available: [[File:HeadGear090 T1.png|30px|link=Head Gear]] [[File:Med090 T1.png|30px|link=Sanity Medication]] [[File:Igniter090 T1.png|30px|link=Igniter]] [[File:MotionSensor090 T1.png|30px|link=Motion Sensor]] [[File:FireLight090 T1.png|30px|link=Firelight]] [[File:Parabolic090 T1.png|30px|link=Parabolic Microphone]] [[File:SoundRecorder T1.png|30px|link=Sound Recorder]] [[File:Incense090 T1.png|30px|link=Incense]] [[File:Salt090 T1.png|30px|link=Salt]] [[File:Crucifix090 T1.png|30px|link=Crucifix]] [[File:SoundSensor090 T1.png|30px|link=Sound Sensor]] [[File:EMF090 T1.png|30px|link=EMF Reader]] [[File:PhotoCamera090 T1.png|30px|link=Photo Camera]] [[File:SpiritBox090 T1.png|30px|link=Spirit Box]] [[File:Thermometer090 T1.png|30px|link=Thermometer]] [[File:UV090 T2.png|30px|link=UV Light]] [[File:WritingBook090 T1.png|30px|link=Ghost Writing Book]] [[File:DOTS090 T1.png|30px|link=D.O.T.S. Projector]] [[File:Flash090 T1.png|30px|link=Flashlight]] [[File:VideoCamera090 T1.png|30px|link=Video Camera]] [[File:Tripod090 T1.png|30px|link=Tripod]]
-*<u>Missing:</u> all but 1 of every item
+*<u>Missing:</u> all but 1 of every item, dowsing rods
 |[[Brownstone High School]]
 |-
 |17
@@ -335,7 +337,7 @@ There are 26 different standard challenges, which rotate each Monday at Midnight
 ----
 <center>'''Equipment'''</center>
 *Available: [[File:HeadGear090 T1.png|30px|link=Head Gear]] [[File:Igniter090 T1.png|30px|link=Igniter]] [[File:MotionSensor090 T2.png|30px|link=Motion Sensor]] [[File:FireLight090 T2.png|30px|link=Firelight]] [[File:Parabolic090 T3.png|30px|link=Parabolic Microphone]] [[File:SoundRecorder T2.png|30px|link=Sound Recorder]] [[File:Incense090 T2.png|30px|link=Incense]] [[File:Salt090 T2.png|30px|link=Salt]] [[File:Crucifix090 T2.png|30px|link=Crucifix]] [[File:SoundSensor090 T3.png|30px|link=Sound Sensor]] [[File:EMF090 T2.png|30px|link=EMF Reader]] [[File:PhotoCamera090 T1.png|30px|link=Photo Camera]] [[File:SpiritBox090 T3.png|30px|link=Spirit Box]] [[File:WritingBook090 T2.png|30px|link=Ghost Writing Book]] [[File:DOTS090 T2.png|30px|link=D.O.T.S. Projector]] [[File:Flash090 T2.png|30px|link=Flashlight]]
-*<u>Missing:</u> sanity medication, 2 firelights, thermometers, UV lights, video cameras, tripods
+*<u>Missing:</u> sanity medication, 2 firelights, thermometers, dowsing rods, UV lights, video cameras, tripods
 |[[Bleasdale Farmhouse]]
 |-
 |18
@@ -348,7 +350,7 @@ There are 26 different standard challenges, which rotate each Monday at Midnight
 ----
 <center>'''Equipment'''</center>
 *Available: [[File:HeadGear090 T3.png|30px|link=Head Gear]] [[File:Med090 T3.png|30px|link=Sanity Medication]] [[File:MotionSensor090 T3.png|30px|link=Motion Sensor]] [[File:Parabolic090 T3.png|30px|link=Parabolic Microphone]] [[File:SoundRecorder T3.png|30px|link=Sound Recorder]] [[File:SoundSensor090 T3.png|30px|link=Sound Sensor]] [[File:EMF090 T3.png|30px|link=EMF Reader]] [[File:PhotoCamera090 T3.png|30px|link=Photo Camera]] [[File:SpiritBox090 T3.png|30px|link=Spirit Box]] [[File:Thermometer090 T3.png|30px|link=Thermometer]] [[File:UV090 T3.png|30px|link=UV Light]] [[File:DOTS090 T3.png|30px|link=D.O.T.S. Projector]] [[File:Flash090 T3.png|30px|link=Flashlight]] [[File:VideoCamera090 T3.png|30px|link=Video Camera]] [[File:Tripod090 T3.png|30px|link=Tripod]]
-*<u>Missing:</u> igniters, firelights, incense, salt, crucifixes, ghost writing books
+*<u>Missing:</u> igniters, firelights, incense, salt, crucifixes, dowsing rods, ghost writing books
 |[[Bleasdale Farmhouse]]
 |-
 |19
@@ -369,6 +371,7 @@ There are 26 different standard challenges, which rotate each Monday at Midnight
 ----
 <center>'''Equipment'''</center>
 *Available: [[File:HeadGear090 T1.png|30px|link=Head Gear]] [[File:Med090 T2.png|30px|link=Sanity Medication]] [[File:Igniter090 T2.png|30px|link=Igniter]] [[File:MotionSensor090 T2.png|30px|link=Motion Sensor]] [[File:FireLight090 T2.png|30px|link=Firelight]] [[File:Parabolic090 T1.png|30px|link=Parabolic Microphone]] [[File:SoundRecorder T2.png|30px|link=Sound Recorder]] [[File:Incense090 T2.png|30px|link=Incense]] [[File:Salt090 T2.png|30px|link=Salt]] [[File:Crucifix090 T2.png|30px|link=Crucifix]] [[File:SoundSensor090 T2.png|30px|link=Sound Sensor]] [[File:EMF090 T2.png|30px|link=EMF Reader]] [[File:PhotoCamera090 T2.png|30px|link=Photo Camera]] [[File:SpiritBox090 T2.png|30px|link=Spirit Box]] [[File:Thermometer090 T2.png|30px|link=Thermometer]] [[File:UV090 T1.png|30px|link=UV Light]] [[File:WritingBook090 T2.png|30px|link=Ghost Writing Book]] [[File:DOTS090 T2.png|30px|link=D.O.T.S. Projector]] [[File:Flash090 T2.png|30px|link=Flashlight]] [[File:VideoCamera090 T2.png|30px|link=Video Camera]] [[File:Tripod090 T2.png|30px|link=Tripod]]
+*<u>Missing:</u> dowsing rods
 |[[Grafton Farmhouse]]
 |-
 |20
@@ -396,7 +399,7 @@ There are 26 different standard challenges, which rotate each Monday at Midnight
 *Cursed Possessions: None
 ----
 <center>'''Equipment'''</center>
-*Available: [[File:HeadGear090 T3.png|30px|link=Head Gear]] [[File:Med090 T3.png|30px|link=Sanity Medication]] [[File:Igniter090 T3.png|30px|link=Igniter]] [[File:MotionSensor090 T3.png|30px|link=Motion Sensor]] [[File:FireLight090 T3.png|30px|link=Firelight]] [[File:Parabolic090 T3.png|30px|link=Parabolic Microphone]] [[File:SoundRecorder T3.png|30px|link=Sound Recorder]] [[File:Incense090 T3.png|30px|link=Incense]] [[File:Salt090 T3.png|30px|link=Salt]] [[File:Crucifix090 T3.png|30px|link=Crucifix]] [[File:SoundSensor090 T3.png|30px|link=Sound Sensor]] [[File:EMF090 T3.png|30px|link=EMF Reader]] [[File:PhotoCamera090 T3.png|30px|link=Photo Camera]] [[File:SpiritBox090 T3.png|30px|link=Spirit Box]] [[File:Thermometer090 T3.png|30px|link=Thermometer]] [[File:UV090 T3.png|30px|link=UV Light]] [[File:WritingBook090 T3.png|30px|link=Ghost Writing Book]] [[File:DOTS090 T3.png|30px|link=D.O.T.S. Projector]] [[File:Flash090 T3.png|30px|link=Flashlight]] [[File:VideoCamera090 T3.png|30px|link=Video Camera]] [[File:Tripod090 T3.png|30px|link=Tripod]]
+*Available: [[File:HeadGear090 T3.png|30px|link=Head Gear]] [[File:Med090 T3.png|30px|link=Sanity Medication]] [[File:Igniter090 T3.png|30px|link=Igniter]] [[File:MotionSensor090 T3.png|30px|link=Motion Sensor]] [[File:FireLight090 T3.png|30px|link=Firelight]] [[File:Parabolic090 T3.png|30px|link=Parabolic Microphone]] [[File:SoundRecorder T3.png|30px|link=Sound Recorder]] [[File:Incense090 T3.png|30px|link=Incense]] [[File:Salt090 T3.png|30px|link=Salt]] [[File:Crucifix090 T3.png|30px|link=Crucifix]] [[File:SoundSensor090 T3.png|30px|link=Sound Sensor]] [[File:EMF090 T3.png|30px|link=EMF Reader]] [[File:PhotoCamera090 T3.png|30px|link=Photo Camera]] [[File:SpiritBox090 T3.png|30px|link=Spirit Box]] [[File:Thermometer090 T3.png|30px|link=Thermometer]] [[File:DowsingRods T3.png|30px|link=Dowsing Rods]] [[File:UV090 T3.png|30px|link=UV Light]] [[File:WritingBook090 T3.png|30px|link=Ghost Writing Book]] [[File:DOTS090 T3.png|30px|link=D.O.T.S. Projector]] [[File:Flash090 T3.png|30px|link=Flashlight]] [[File:VideoCamera090 T3.png|30px|link=Video Camera]] [[File:Tripod090 T3.png|30px|link=Tripod]]
 |[[Sunny Meadows Mental Institution#Sunny Meadows Mental Institution - Restricted|Sunny Meadows Restricted]]
 |-
 |21
@@ -415,6 +418,7 @@ There are 26 different standard challenges, which rotate each Monday at Midnight
 ----
 <center>'''Equipment'''</center>
 *Available: [[File:HeadGear090 T1.png|30px|link=Head Gear]] [[File:Med090 T1.png|30px|link=Sanity Medication]] [[File:Igniter090 T1.png|30px|link=Igniter]] [[File:MotionSensor090 T1.png|30px|link=Motion Sensor]] [[File:FireLight090 T1.png|30px|link=Firelight]] [[File:Parabolic090 T1.png|30px|link=Parabolic Microphone]] [[File:SoundRecorder T1.png|30px|link=Sound Recorder]] [[File:Incense090 T1.png|30px|link=Incense]] [[File:Salt090 T1.png|30px|link=Salt]] [[File:Crucifix090 T1.png|30px|link=Crucifix]] [[File:SoundSensor090 T1.png|30px|link=Sound Sensor]] [[File:EMF090 T1.png|30px|link=EMF Reader]] [[File:PhotoCamera090 T1.png|30px|link=Photo Camera]] [[File:SpiritBox090 T1.png|30px|link=Spirit Box]] [[File:Thermometer090 T1.png|30px|link=Thermometer]] [[File:UV090 T2.png|30px|link=UV Light]] [[File:WritingBook090 T1.png|30px|link=Ghost Writing Book]] [[File:DOTS090 T1.png|30px|link=D.O.T.S. Projector]] [[File:Flash090 T1.png|30px|link=Flashlight]] [[File:VideoCamera090 T1.png|30px|link=Video Camera]] [[File:Tripod090 T1.png|30px|link=Tripod]]
+*<u>Missing:</u> dowsing rods
 |[[Camp Woodwind]]
 |-
 |22
@@ -436,7 +440,7 @@ There are 26 different standard challenges, which rotate each Monday at Midnight
 ----
 <center>'''Equipment'''</center>
 *Available: [[File:HeadGear090 T2.png|30px|link=Head Gear]] [[File:Igniter090 T3.png|30px|link=Igniter]] [[File:MotionSensor090 T3.png|30px|link=Motion Sensor]] [[File:FireLight090 T3.png|30px|link=Firelight]] [[File:Parabolic090 T2.png|30px|link=Parabolic Microphone]] [[File:SoundRecorder T3.png|30px|link=Sound Recorder]] [[File:SoundSensor090 T2.png|30px|link=Sound Sensor]] [[File:PhotoCamera090 T3.png|30px|link=Photo Camera]] [[File:SpiritBox090 T2.png|30px|link=Spirit Box]] [[File:UV090 T3.png|30px|link=UV Light]] [[File:WritingBook090 T1.png|30px|link=Ghost Writing Book]] [[File:DOTS090 T1.png|30px|link=D.O.T.S. Projector]] [[File:Flash090 T3.png|30px|link=Flashlight]] [[File:VideoCamera090 T3.png|30px|link=Video Camera]] [[File:Tripod090 T3.png|30px|link=Tripod]]
-*<u>Missing:</u> sanity medication, incense, salt, crucifixes, EMF readers, thermometers
+*<u>Missing:</u> sanity medication, incense, salt, crucifixes, EMF readers, thermometers, dowsing rods
 |[[Point Hope]]
 |-
 |23
@@ -462,7 +466,7 @@ There are 26 different standard challenges, which rotate each Monday at Midnight
 *Cursed Possessions: Monkey Paw
 ----
 <center>'''Equipment'''</center>
-*Available: [[File:HeadGear090 T1.png|30px|link=Head Gear]] [[File:Igniter090 T1.png|30px|link=Igniter]] [[File:MotionSensor090 T1.png|30px|link=Motion Sensor]] [[File:FireLight090 T1.png|30px|link=Firelight]] [[File:Parabolic090 T1.png|30px|link=Parabolic Microphone]] [[File:SoundRecorder T1.png|30px|link=Sound Recorder]] [[File:Salt090 T1.png|30px|link=Salt]] [[File:Crucifix090 T2.png|30px|link=Crucifix]] [[File:SoundSensor090 T1.png|30px|link=Sound Sensor]] [[File:EMF090 T2.png|30px|link=EMF Reader]] [[File:PhotoCamera090 T2.png|30px|link=Photo Camera]] [[File:SpiritBox090 T2.png|30px|link=Spirit Box]] [[File:Thermometer090 T2.png|30px|link=Thermometer]] [[File:WritingBook090 T1.png|30px|link=Ghost Writing Book]] [[File:DOTS090 T2.png|30px|link=D.O.T.S. Projector]] [[File:VideoCamera090 T1.png|30px|link=Video Camera]] [[File:Tripod090 T2.png|30px|link=Tripod]]
+*Available: [[File:HeadGear090 T1.png|30px|link=Head Gear]] [[File:Igniter090 T1.png|30px|link=Igniter]] [[File:MotionSensor090 T1.png|30px|link=Motion Sensor]] [[File:FireLight090 T1.png|30px|link=Firelight]] [[File:Parabolic090 T1.png|30px|link=Parabolic Microphone]] [[File:SoundRecorder T1.png|30px|link=Sound Recorder]] [[File:Salt090 T1.png|30px|link=Salt]] [[File:Crucifix090 T2.png|30px|link=Crucifix]] [[File:SoundSensor090 T1.png|30px|link=Sound Sensor]] [[File:EMF090 T2.png|30px|link=EMF Reader]] [[File:PhotoCamera090 T2.png|30px|link=Photo Camera]] [[File:SpiritBox090 T2.png|30px|link=Spirit Box]] [[File:Thermometer090 T2.png|30px|link=Thermometer]] [[File:DowsingRods T1.png|30px|link=Dowsing Rods]] [[File:WritingBook090 T1.png|30px|link=Ghost Writing Book]] [[File:DOTS090 T2.png|30px|link=D.O.T.S. Projector]] [[File:VideoCamera090 T1.png|30px|link=Video Camera]] [[File:Tripod090 T2.png|30px|link=Tripod]]
 *<u>Missing:</u> sanity medication, incense, UV lights, flashlights
 |[[Camp Woodwind]]
 |-
@@ -476,7 +480,7 @@ There are 26 different standard challenges, which rotate each Monday at Midnight
 ----
 <center>'''Equipment'''</center>
 *Available: [[File:HeadGear090 T1.png|30px|link=Head Gear]] [[File:Med090 T1.png|30px|link=Sanity Medication]] [[File:Igniter090 T1.png|30px|link=Igniter]] [[File:Parabolic090 T1.png|30px|link=Parabolic Microphone]] [[File:Incense090 T1.png|30px|link=Incense]] [[File:Salt090 T1.png|30px|link=Salt]] [[File:Crucifix090 T1.png|30px|link=Crucifix]] [[File:SoundSensor090 T1.png|30px|link=Sound Sensor]] [[File:EMF090 T1.png|30px|link=EMF Reader]] [[File:PhotoCamera090 T1.png|30px|link=Photo Camera]] [[File:SpiritBox090 T1.png|30px|link=Spirit Box]] [[File:Thermometer090 T1.png|30px|link=Thermometer]] [[File:UV090 T1.png|30px|link=UV Light]] [[File:WritingBook090 T1.png|30px|link=Ghost Writing Book]] [[File:DOTS090 T1.png|30px|link=D.O.T.S. Projector]]
-*<u>Missing:</u> motion sensors, firelights, sound recorders, flashlights, video cameras, tripods
+*<u>Missing:</u> motion sensors, firelights, sound recorders, dowsing rods, flashlights, video cameras, tripods
 |[[42 Edgefield Road]]
 |-
 |25
@@ -497,7 +501,7 @@ There are 26 different standard challenges, which rotate each Monday at Midnight
 ----
 <center>'''Equipment'''</center>
 *Available: [[File:HeadGear090 T1.png|30px|link=Head Gear]] [[File:Med090 T2.png|30px|link=Sanity Medication]] [[File:Igniter090 T2.png|30px|link=Igniter]] [[File:MotionSensor090 T1.png|30px|link=Motion Sensor]] [[File:FireLight090 T1.png|30px|link=Firelight]] [[File:Parabolic090 T1.png|30px|link=Parabolic Microphone]] [[File:Incense090 T2.png|30px|link=Incense]] [[File:Salt090 T1.png|30px|link=Salt]] [[File:Crucifix090 T2.png|30px|link=Crucifix]] [[File:SoundSensor090 T1.png|30px|link=Sound Sensor]] [[File:EMF090 T2.png|30px|link=EMF Reader]] [[File:PhotoCamera090 T2.png|30px|link=Photo Camera]] [[File:SpiritBox090 T2.png|30px|link=Spirit Box]] [[File:Thermometer090 T2.png|30px|link=Thermometer]] [[File:UV090 T2.png|30px|link=UV Light]] [[File:UV090 T1.png|30px|link=UV Light]]  [[File:WritingBook090 T2.png|30px|link=Ghost Writing Book]] [[File:Flash090 T1.png|30px|link=Flashlight]] [[File:VideoCamera090 T1.png|30px|link=Video Camera]] [[File:Tripod090 T1.png|30px|link=Tripod]]
-*<u>Missing:</u> 2 igniters, sound recorders, 1 salt, D.O.T.S. projectors
+*<u>Missing:</u> 2 igniters, sound recorders, 1 salt, dowsing rods, D.O.T.S. projectors
 |[[6 Tanglewood Drive]]
 |-
 |26
@@ -513,7 +517,7 @@ There are 26 different standard challenges, which rotate each Monday at Midnight
 *Cursed Possessions: None
 ----
 <center>'''Equipment'''</center>
-*Available: [[File:HeadGear090 T1.png|30px|link=Head Gear]] [[File:Med090 T1.png|30px|link=Sanity Medication]] [[File:Igniter090 T1.png|30px|link=Igniter]] [[File:MotionSensor090 T1.png|30px|link=Motion Sensor]] [[File:FireLight090 T1.png|30px|link=Firelight]] [[File:Parabolic090 T1.png|30px|link=Parabolic Microphone]] [[File:SoundRecorder T1.png|30px|link=Sound Recorder]] [[File:Incense090 T1.png|30px|link=Incense]] [[File:Salt090 T1.png|30px|link=Salt]] [[File:Crucifix090 T1.png|30px|link=Crucifix]] [[File:SoundSensor090 T1.png|30px|link=Sound Sensor]] [[File:EMF090 T1.png|30px|link=EMF Reader]] [[File:PhotoCamera090 T1.png|30px|link=Photo Camera]] [[File:SpiritBox090 T1.png|30px|link=Spirit Box]] [[File:Thermometer090 T1.png|30px|link=Thermometer]] [[File:UV090 T2.png|30px|link=UV Light]] [[File:WritingBook090 T1.png|30px|link=Ghost Writing Book]] [[File:DOTS090 T1.png|30px|link=D.O.T.S. Projector]] [[File:Flash090 T1.png|30px|link=Flashlight]] [[File:VideoCamera090 T1.png|30px|link=Video Camera]] [[File:Tripod090 T1.png|30px|link=Tripod]]
+*Available: [[File:HeadGear090 T1.png|30px|link=Head Gear]] [[File:Med090 T1.png|30px|link=Sanity Medication]] [[File:Igniter090 T1.png|30px|link=Igniter]] [[File:MotionSensor090 T1.png|30px|link=Motion Sensor]] [[File:FireLight090 T1.png|30px|link=Firelight]] [[File:Parabolic090 T1.png|30px|link=Parabolic Microphone]] [[File:SoundRecorder T1.png|30px|link=Sound Recorder]] [[File:Incense090 T1.png|30px|link=Incense]] [[File:Salt090 T1.png|30px|link=Salt]] [[File:Crucifix090 T1.png|30px|link=Crucifix]] [[File:SoundSensor090 T1.png|30px|link=Sound Sensor]] [[File:EMF090 T1.png|30px|link=EMF Reader]] [[File:PhotoCamera090 T1.png|30px|link=Photo Camera]] [[File:SpiritBox090 T1.png|30px|link=Spirit Box]] [[File:Thermometer090 T1.png|30px|link=Thermometer]] [[File:DowsingRods T2.png|30px|link=Dowsing Rods]] [[File:UV090 T2.png|30px|link=UV Light]] [[File:WritingBook090 T1.png|30px|link=Ghost Writing Book]] [[File:DOTS090 T1.png|30px|link=D.O.T.S. Projector]] [[File:Flash090 T1.png|30px|link=Flashlight]] [[File:VideoCamera090 T1.png|30px|link=Video Camera]] [[File:Tripod090 T1.png|30px|link=Tripod]]
 |[[Brownstone High School]]
 |}
 </table-progress-tracking>

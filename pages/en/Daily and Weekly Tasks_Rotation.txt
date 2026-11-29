@@ -1,7 +1,7 @@
 # Daily and Weekly Tasks/Rotation
-# revid 24251  2026-07-24T04:35:55Z  by VVSlavik
-# 备注: Added the corresponding Russian interlanguage link
-# sha256 abe1c7b4b25ad8191de80a7eff93f287dba8984f4907a4d74ae7a4f696d0dc6a  bytes 11179
+# revid 25427  2026-11-28T22:18:11Z  by Darkhooper
+# 备注: task 1 during seasonal events
+# sha256 f41d6a612ad53d3d023c71132ccc667394d5657ab3e76e6aae40f261e19156b6  bytes 11334
 # 源: https://phasmophobia.fandom.com/api.php
 
 The '''daily and weekly tasks''' given to the player are predetermined instead of being completely random. There are 31 predetermined groups of 4 daily tasks, and 52 predetermined groups of 4 weekly tasks. These groups are in a fixed order determined by the calendar.
@@ -155,13 +155,13 @@ In the following table, all 52 combinations of weekly tasks can be found.
 !52
 |-
 !Capture unique ghost media
-|||||||||||||||style="background:green"|X||||||style="background:green"|X||||||||||||||style="background:green"|X||||||||||||||style="background:green"|X||||||style="background:green"|X||||||||||||||style="background:green"|X||||||||||||||||||||style="background:green"|X|||||||||||||||
+|style="background:green"|X||||||||||||||style="background:green"|X||||||style="background:green"|X||||||||||||||style="background:green"|X||||||||||||||style="background:green"|X||||||style="background:green"|X||||||||||||||style="background:green"|X||||||||||||||style="background:green"|X||||||style="background:green"|X||||||||||||||style="background:green"|X
 |-
 !Capture unique media
-|||||||||style="background:green"|X||||||||||||||||||||||||||||||||||style="background:green"|X||||||||||||||style="background:green"|X||||||style="background:green"|X||||||||||||||style="background:green"|X||||||||||||||style="background:green"|X||||||style="background:green"|X|||||||
+|||||||||style="background:green"|X||||||||||||||||||||style="background:green"|X||||||||||||||style="background:green"|X||||||||||||||style="background:green"|X||||||style="background:green"|X||||||||||||||style="background:green"|X||||||||||||||style="background:green"|X||||||style="background:green"|X|||||||
 |-
 !Capture unique UV photos
-|||style="background:green"|X||||||||||||||style="background:green"|X||||||style="background:green"|X||||||||||||||style="background:green"|X||||||||||||||style="background:green"|X||||||||||||||||||||style="background:green"|X||||||||||||||||||||||||||||style="background:green"|X|||||
+|||style="background:green"|X||||||||||||||style="background:green"|X||||||style="background:green"|X||||||||||||||style="background:green"|X||||||||||||||style="background:green"|X||||||||||||||||||||style="background:green"|X||||||||||||||style="background:green"|X||||||||||||||style="background:green"|X|||||
 |-
 !Collect bones
 |||||style="background:green"|X||||||||style="background:green"|X||||||||||style="background:green"|X||||||||||style="background:green"|X||||||||style="background:green"|X||||||||||style="background:green"|X||||||||||style="background:green"|X||||||||style="background:green"|X||style="background:green"|X||||||||style="background:green"|X||||||||||style="background:green"|X||||||||style="background:green"|X||style="background:green"|X|||||
@@ -182,7 +182,7 @@ In the following table, all 52 combinations of weekly tasks can be found.
 |||||||style="background:green"|X||||||style="background:green"|X||||||||||||||style="background:green"|X||||||style="background:green"|X||||||style="background:green"|X||||||||style="background:green"|X||||||style="background:green"|X||||||style="background:green"|X||||||||style="background:green"|X||||||style="background:green"|X||||||style="background:green"|X||||||||style="background:green"|X||||||style="background:green"|X||||||style="background:green"|X|||||
 |-
 !Earn Perfect Investigation Bonuses on Nightmare or harder
-|||||||||||style="background:green"|X||||||||||||||style="background:green"|X||||||||||||||||||||style="background:green"|X||||||||||||||style="background:green"|X||||||style="background:green"|X||||||||||||||style="background:green"|X||||||||||||||style="background:green"|X|||||||||||
+|||||||||||style="background:green"|X||||||||||||||style="background:green"|X||||||style="background:green"|X||||||||||||||style="background:green"|X||||||||||||||style="background:green"|X||||||style="background:green"|X||||||||||||||style="background:green"|X||||||||||||||style="background:green"|X|||||||||||
 |-
 !Hear paranormal sounds with a Parabolic Microphone
 |||||style="background:green"|X||||||style="background:green"|X||||||||style="background:green"|X||||||style="background:green"|X||||||style="background:green"|X||||||||||||||style="background:green"|X||||||style="background:green"|X||||||||||||||style="background:green"|X||||||style="background:green"|X||||||||||||||style="background:green"|X||||||style="background:green"|X|||||||||||||
