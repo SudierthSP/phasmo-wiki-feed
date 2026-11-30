@@ -1,5 +1,5 @@
 {
-  "generated": "2026-11-29T18:03:42.352Z",
+  "generated": "2026-11-30T00:06:06.262Z",
   "counts": {
     "en": 324,
     "zh": 288
@@ -226,8 +226,8 @@
       {
         "t": "Shade",
         "f": "pages/en/Shade.txt",
-        "b": 7454,
-        "r": 25344,
+        "b": 7534,
+        "r": 25432,
         "x": "{{Ghost |image1=Shade Discovered.jpg |strength= *Harder to find due to it being generally less active |abiliti(es)= *Produces mist and shadow form ghost events more often |weakness(es)= *Has a low hunt sanity threshold *"
       },
       {
@@ -471,8 +471,8 @@
       {
         "t": "Ghost Event",
         "f": "pages/en/Ghost Event.txt",
-        "b": 10565,
-        "r": 25421,
+        "b": 10644,
+        "r": 25433,
         "x": "A '''ghost event''' is a manifestation of the [[ghost]] in the mortal world other than a [[hunt]] and which does not directly interact with the environment (unlike an [[interaction]]). Ghost events vary from full on phys"
       },
       {

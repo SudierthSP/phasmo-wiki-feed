@@ -1,7 +1,7 @@
 # Shade
-# revid 25344  2026-11-23T10:29:22Z  by Darkhooper
-# 备注: merged Inabilities section into Activity section
-# sha256 09f646de39aeeb7b79d3cd7a680b8c7e4535d6bd9ccbaf7cf7d8bcc88d341398  bytes 7202
+# revid 25432  2026-11-29T19:31:59Z  by Darkhooper
+# 备注: Shade can still interact through voice command
+# sha256 e2c81e2e276c642ba44374f9797d4b77dd3fd8c2ffc2a025b184122717de9951  bytes 7284
 # 源: https://phasmophobia.fandom.com/api.php
 
 {{Ghost
@@ -22,7 +22,7 @@
 ===Activity===
 In general, the Shade is less [[Activity|active]] than other ghosts.
 
-If at least one player is in the same room as a Shade, it will be unable to perform interactions (including the [[Fuse Box|fuse box]] and interactions forced through the [[Voodoo Doll]]), ghost events, or initiate hunts, regardless of average sanity<ref>[https://discord.com/channels/435431947963990026/1034831196674347088/1034837007756697650 Information from the #ghost-huntin-resources channel on Discord.]</ref>, and will enter a [[Ghost Room|favourite room]] state instead when trying to perform these actions.
+If at least one player is in the same room as a Shade, it will be unable to perform interactions (including the [[Fuse Box|fuse box]] and interactions forced through the [[Voodoo Doll]], but not interactions forced through [[Voice chat#Voice commands|voice commands]]), ghost events, or initiate hunts, regardless of average sanity<ref>[https://discord.com/channels/435431947963990026/1034831196674347088/1034837007756697650 Information from the #ghost-huntin-resources channel on Discord.]</ref>, and will enter a [[Ghost Room|favourite room]] state instead when trying to perform these actions.
 
 When performing an object throw, whether it be during or outside a hunt, the Shade cannot use the variant where the object levitates before being thrown towards a player.
 

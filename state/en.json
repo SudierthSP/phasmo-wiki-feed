@@ -1,6 +1,6 @@
 {
   "fmt": 2,
-  "updated": "2026-11-29T18:03:42.719Z",
+  "updated": "2026-11-30T00:06:06.920Z",
   "api": "https://phasmophobia.fandom.com/api.php",
   "pageCount": 381,
   "redirectCount": 57,
@@ -171,8 +171,8 @@
       "redirect": false
     },
     "Shade": {
-      "revid": 25344,
-      "ts": "2026-11-23T10:29:22Z",
+      "revid": 25432,
+      "ts": "2026-11-29T19:31:59Z",
       "redirect": false
     },
     "Demon": {
@@ -351,8 +351,8 @@
       "redirect": false
     },
     "Ghost Event": {
-      "revid": 25421,
-      "ts": "2026-11-28T17:37:18Z",
+      "revid": 25433,
+      "ts": "2026-11-29T19:39:44Z",
       "redirect": false
     },
     "Player": {

@@ -1,7 +1,7 @@
 # Ghost Event
-# revid 25421  2026-11-28T17:37:18Z  by Darkhooper
-# 备注: chasing is now forced when drawing The Devil
-# sha256 e83ac018d28b92dc91eb0f890c2e9733f2e070becd1ff40cd5cc291b48c2faa7  bytes 10310
+# revid 25433  2026-11-29T19:39:44Z  by Darkhooper
+# 备注: voice command
+# sha256 3f177d7484821c74faef1246b4931eff90b8df8b226fa310c24694d47707544e  bytes 10420
 # 源: https://phasmophobia.fandom.com/api.php
 
 A '''ghost event''' is a manifestation of the [[ghost]] in the mortal world other than a [[hunt]] and which does not directly interact with the environment (unlike an [[interaction]]). Ghost events vary from full on physical apparitions to mere balls of smoke and usually produce sound (hissing, moaning, chanting etc.) perceivable without the use of specialized [[equipment]].
@@ -164,6 +164,8 @@ Some ghosts have a preference for certain types of ghost events:
 <br>When manifesting, the Oni has a 2/3 chance to appear in its full form, while the Shade has a 2/3 chance to appear in its shadow form. For summoning and music box events, the Shade also has a 50% chance to use the shadow form.
 
 If ''The Devil'' tarot card is drawn, the ghost will be forced to perform a chasing event. This does not apply to the Kormos, which will still choose between a singing event and a standing event.
+
+A ghost event that is forced through [[Voice chat#Voice commands|voice commands]] keeps the regular chances.
 
 ===Non-ghost events===
 The following are ''not'' considered ghost events:
