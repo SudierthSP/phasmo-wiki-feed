@@ -1,6 +1,7 @@
 # Myling
-# revid 25244  2026-11-06T14:47:40Z  by AuthoritativeWoodpecker620
-# sha256 765c5dfe8200032d972e4897052fcaf8ca9ec9946ebe998e549900d94e68aa4f  bytes 5633
+# revid 25438  2026-11-30T15:33:45Z  by Darkhooper
+# 备注: added niche behavior with parabolic microphone's delay
+# sha256 b1b2d595e6a81141a6b28159713276af18158ce1ab03cc9efee0f3b94062ac19  bytes 6467
 # 源: https://phasmophobia.fandom.com/api.php
 
 {{Ghost
@@ -19,6 +20,8 @@
 ==Behaviour==
 ===Activity===
 The Myling produces a [[Paranormal Sound|paranormal sound]] on a [[Parabolic Microphone]] or a [[Sound Recorder]] every 64 - 127 seconds, instead of every 80 - 127 seconds for other ghosts.
+
+A paranormal sound that is created by a Myling will be picked up by a parabolic microphone 15 seconds after its creation, instead of 16 seconds for other ghosts, provided the player does not trigger the sound to play on a sound recorder.
 
 When a paranormal sound of a Myling is within range of a sound recorder, the static noise on the recorder starts 1 metre further away from the source (5m instead of 4m for Tier 1, 6.5m instead of 5.5m for Tier 2, and 7.5m instead of 6.5m for Tier 3), which matches the recorder's detection range.<ref>[https://youtu.be/kQt9q3js_1s The difference on a Sound Recorder between a non-Myling and a Myling (on YouTube). 1 October 2026.]</ref>
 
@@ -49,9 +52,11 @@ The best way to identify a Myling is taking advantage of the small difference be
 Note that the [[Raiju]] has a larger interference range (15m), which may create a similar effect. Use other methods (such as ghost speed) to eliminate the Raiju.
 
 ;Paranormal sounds
-If two paranormal sounds are picked up within 80 seconds on a Parabolic Microphone or a Sound Recorder, then it is a Myling.
+If two paranormal sounds are picked up within 80 seconds on a parabolic microphone or a sound recorder, then it is a Myling.
 
-When a paranormal sound is within detection range of the Sound Recorder, check if the static noise starts at the maximum distance at which the recorder can detect sounds or 1 metre closer to the sound's source. If it is the former, it is a Myling. If it is the latter, it is not a Myling. Note that this test is more easily done with a Tier 1 or Tier 3 recorder.
+The Myling can be identified through the parabolic microphone's delay before picking up a paranormal sound. One method is to wait for a sound to show on a sound recorder, while making sure to not be within the recording range, then time the delay between the sound showing and the parabolic microphone picking it up. Another method is to use a [[Voice chat#Voice commands|voice command]] and time the delay between the command being issued and the parabolic microphone picking the paranormal sound up. If the delay is 16 seconds, it is not a Myling. If the delay is 15 seconds, it is a Myling.
+
+When a paranormal sound is within detection range of the sound recorder, check if the static noise starts at the maximum distance at which the recorder can detect sounds or 1 metre closer to the sound's source. If it is the former, it is a Myling. If it is the latter, it is not a Myling. Note that this test is more easily done with a Tier 1 or Tier 3 recorder.
 
 ===Survival===
 On larger maps, especially in long hallways, it is prudent to visually look out for the ghost, as its reduced audible range gives it a mild advantage in catching a player off guard, while also gaining speed for longer if line-of-sight was achieved; alternatively, a Parabolic Microphone renders this a non-issue, as it will detect the ghost's footsteps and vocalizations if it is in range, regardless of whether it's a Myling or not.

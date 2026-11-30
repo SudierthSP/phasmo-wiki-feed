@@ -1,7 +1,6 @@
 # Ghost Event
-# revid 25433  2026-11-29T19:39:44Z  by Darkhooper
-# 备注: voice command
-# sha256 3f177d7484821c74faef1246b4931eff90b8df8b226fa310c24694d47707544e  bytes 10420
+# revid 25434  2026-11-30T13:33:04Z  by Darkhooper
+# sha256 76be47e068329da2834cf8c76d13cf01fcc00891e39360a14dc04124241ecb7a  bytes 10351
 # 源: https://phasmophobia.fandom.com/api.php
 
 A '''ghost event''' is a manifestation of the [[ghost]] in the mortal world other than a [[hunt]] and which does not directly interact with the environment (unlike an [[interaction]]). Ghost events vary from full on physical apparitions to mere balls of smoke and usually produce sound (hissing, moaning, chanting etc.) perceivable without the use of specialized [[equipment]].
@@ -68,7 +67,7 @@ The ghost manifests itself and chases the event's target player at the standard 
 All doors in the room where the event started will close (including exit doors, but without locking them), and the lights in that room will also turn off.
 
 ====Appear====
-A variant of the chasing event with a maximum duration of 3 seconds where the ghost does not produce vocalisations and where doors will not close. This event cannot start if the room has no main lights, and cannot be triggered by ''The Devil'' [[Tarot Cards|tarot card]].
+A variant of the chasing event with a maximum duration of 3 seconds where the ghost does not produce vocalisations and where doors will not close. This event cannot start if the room has no main lights.
 
 This event will end prematurely if all main lights in the room the event started in are turned on, or if all players leave the room the event started in.<ref>[https://youtu.be/kFDBL70QiUo An appear event test (on YouTube). 30 April 2024.]</ref>
 

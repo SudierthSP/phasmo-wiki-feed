@@ -1,7 +1,6 @@
 # Goryo
-# revid 25359  2026-11-24T15:54:40Z  by Darkhooper
-# 备注: 0.20 changes
-# sha256 0f9094c4ce36ace78672287a4add36ae33445d2616cdecca41ab3f0580dd9521  bytes 7431
+# revid 25436  2026-11-30T14:50:39Z  by Darkhooper
+# sha256 251f9b7c189cba3f5f3c3af475694b52b49314d4193eb24d03d0c7327f551865  bytes 7029
 # 源: https://phasmophobia.fandom.com/api.php
 
 {{Ghost
@@ -24,13 +23,11 @@ The Goryo is less likely to enter a [[roaming]] state compared to other ghosts. 
 When performing a roam, the Goryo can only perform short roams, rather than either short or long roams. Thus, it cannot change its favourite room in any difficulty. Using the sanity wish with the [[Monkey Paw]] will also not make it change its favourite room, contrary to all other ghosts.
 
 [[File:Gyo dawt.gif|thumb|259x259px|The Goryo's D.O.T.S. ability.]]
-The Goryo will only enter in a D.O.T.S. state if it is currently in its favourite room and if no players are in the same room as it. In addition, its D.O.T.S. silhouette is only visible through a [[Video Camera]], and cannot be seen with the naked eye. A Goryo will still manifest normally during [[ghost event]]s and [[hunt]]s.
+The Goryo will only enter in a D.O.T.S. state if it is currently in its favourite room and if no players are in the same room as it. In addition, its D.O.T.S. silhouette is only visible through a [[Video Camera|video camera]], and cannot be seen with the naked eye. A Goryo will still manifest normally during [[ghost event]]s and [[hunt]]s.
 
 The Goryo has a 2/3 chance to enter the D.O.T.S. state from the roaming state instead of a 1/3 chance for other ghosts.
 
 When choosing a [[Ghost Room|favourite room]] state, the Goryo has a 10% chance to enter a D.O.T.S. state instead, making it the only ghost that can enter a D.O.T.S. state while the roaming state is disabled due to "The Hermit" [[Tarot Cards|tarot card]] or the Monkey Paw's 'trap wish'.
-
-If there is a player inside the investigation area, the Goryo's D.O.T.S. state will make it move towards a random waypoint within 1 metre of it (instead of 2 metres for other ghosts), and that waypoint must be within the favourite room.
 
 {| class="mw-collapsible mw-collapsed fandom-table"
 !colspan="2"|Advanced mechanics
@@ -63,7 +60,7 @@ It is necessary to have a [[Video Camera]] either placed facing an active D.O.T.
 
 Ghost events only need the player to be ''somewhat'' near the ghost, and the ghost does not need to roam to perform them, only teleporting if applicable. Hence, having ghost events happening a relatively long distance away from the favorite room does not rule out the Goryo; if it is from an extremely far distance however, then the Goryo can usually be ruled out.
 
-If the player did not obtain D.O.T.S. Projector as one of the ghost's evidence types on reduced-evidence difficulties (1/2 evidence), then the Goryo can be safely ruled out. If the ghost is stubborn and does not want to show in D.O.T.S., consider having all players leave the investigation area, as the D.O.T.S. state will then generally last longer.
+If the player did not obtain D.O.T.S. Projector as one of the ghost's evidence types on reduced-evidence difficulties (1/2 evidence), then the Goryo can be safely ruled out.
 
 If the Monkey Paw is available, using the sanity wish can defitively identify the Goryo as it is the only ghost that will not change its favourite room through this wish.
 

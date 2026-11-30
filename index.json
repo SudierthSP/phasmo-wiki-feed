@@ -1,5 +1,5 @@
 {
-  "generated": "2026-11-30T00:06:06.262Z",
+  "generated": "2026-11-30T21:21:40.719Z",
   "counts": {
     "en": 324,
     "zh": 288
@@ -471,8 +471,8 @@
       {
         "t": "Ghost Event",
         "f": "pages/en/Ghost Event.txt",
-        "b": 10644,
-        "r": 25433,
+        "b": 10551,
+        "r": 25434,
         "x": "A '''ghost event''' is a manifestation of the [[ghost]] in the mortal world other than a [[hunt]] and which does not directly interact with the environment (unlike an [[interaction]]). Ghost events vary from full on phys"
       },
       {
@@ -688,15 +688,15 @@
       {
         "t": "Goryo",
         "f": "pages/en/Goryo.txt",
-        "b": 7647,
-        "r": 25359,
+        "b": 7222,
+        "r": 25436,
         "x": "{{Ghost |image1=Goryo Discovered.jpg |strength=*Shows itself in [[D.O.T.S. Projector (Evidence)|D.O.T.S.]] only on [[Video Camera|video cameras]] and when no players are nearby |weakness(es)=*Less likely to roam *Cannot "
       },
       {
         "t": "Myling",
         "f": "pages/en/Myling.txt",
-        "b": 5843,
-        "r": 25244,
+        "b": 6726,
+        "r": 25438,
         "x": "{{Ghost |image1=Myling Discovered.jpg |strength=*Has quieter footsteps and vocalizations during hunts when far away |abiliti(es)= |weakness(es)=*Produces paranormal sounds more often |Evidence1=[[File:EMFReader_Render.pn"
       },
       {
@@ -723,8 +723,8 @@
       {
         "t": "D.O.T.S. Projector (Evidence)",
         "f": "pages/en/D.O.T.S. Projector (Evidence).txt",
-        "b": 5838,
-        "r": 25417,
+        "b": 5735,
+        "r": 25435,
         "x": "{{Evidence_Infobox |title1=D.O.T.S Projector |image1=[[File:DOTS090_animation_videocamera.gif]] |detected_by=[[D.O.T.S. Projector]] |caption1=A ghostly sillhouette appearing on the video feed with Night Vision. }}{{Quote"
       },
       {
@@ -2123,8 +2123,8 @@
       {
         "t": "Paranormal Sound",
         "f": "pages/en/Paranormal Sound.txt",
-        "b": 3646,
-        "r": 24275,
+        "b": 4021,
+        "r": 25437,
         "x": "'''Paranormal sounds''' are normally inaudible sounds occasionally emitted by the [[ghost]]. ==Mechanics== Upon loading into the [[truck]] at the start of a [[contract]], the game will start a timer with a random duratio"
       },
       {
@@ -2510,8 +2510,8 @@
       {
         "t": "寒魔",
         "f": "pages/zh/寒魔.txt",
-        "b": 4877,
-        "r": 4126,
+        "b": 4876,
+        "r": 4333,
         "x": "{{Ghost |image1=发现寒魔.jpg |strength=* 獵殺期間在較冷的房間移動得更快 |abiliti(es)=* 獵殺時可能會散發出冰冷的氣息 |weakness(es)=* 獵殺期間在高溫的房間移動得緩慢 |Evidence1=[[File:Fingerprints_3.png|32x32px|alt=Fingerprints|link=指纹]] |Evidence2=[[File:GhostOrb_Sprite"
       },
       {

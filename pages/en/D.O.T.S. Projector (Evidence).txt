@@ -1,7 +1,7 @@
 # D.O.T.S. Projector (Evidence)
-# revid 25417  2026-11-27T23:24:45Z  by Darkhooper
-# 备注: the 150% limit for pathing distance has been removed for DOTS
-# sha256 26cb3bdb5040f3611df835e86c03d06c51f751f6af4ea4d5e9961486b85cd74b  bytes 5549
+# revid 25435  2026-11-30T14:48:41Z  by Darkhooper
+# 备注: forgot to remove this about the Goryo since the DOTS state is now either a roam towards player or a roam to favorite room waypoint
+# sha256 90407fcde719c1389f216f779b481d991eafdaccce57f8c7bb36c769a3e6d612  bytes 5377
 # 源: https://phasmophobia.fandom.com/api.php
 
 {{Evidence_Infobox
@@ -31,7 +31,6 @@ Dead players cannot see the D.O.T.S. state by any means.
 *The [[Banshee]] has a 2/3 chance to walk towards the hunt target if the latter is inside the investigation area.
 **If that chance fails or if the hunt target is not inside the investigation area, the Banshee will only move in D.O.T.S. towards a random waypoint within the favourite room.
 *The [[Goryo]] will not enter a D.O.T.S. state if it is not currently in its favourite room or if there is a player in the same room as it, and its silhouette will not be visible to the naked eye.
-*If there is a player inside the investigation area, the Goryo will set a random waypoint within 1 metre instead of 2, and that waypoint must be within the favourite room.
 *The [[Phantom]] will physically disappear if a photo or a video of it is taken while in a D.O.T.S state.
 
 ===Rewards===

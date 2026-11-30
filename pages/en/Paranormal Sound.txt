@@ -1,7 +1,7 @@
 # Paranormal Sound
-# revid 24275  2026-07-24T04:39:41Z  by VVSlavik
-# 备注: Added the corresponding Russian interlanguage link
-# sha256 b896bb6a35abc8cb820b107ce2c7df60a3433862356040df85d84125ad72d743  bytes 3383
+# revid 25437  2026-11-30T14:57:56Z  by Darkhooper
+# 备注: added info about voice commands and niche Myling tell
+# sha256 9eac2e9821cb558fbdaa28675968ebe44d5ed3248dab7cd49991b93b391070a0  bytes 3753
 # 源: https://phasmophobia.fandom.com/api.php
 
 '''Paranormal sounds''' are normally inaudible sounds occasionally emitted by the [[ghost]].
@@ -9,14 +9,17 @@
 ==Mechanics==
 Upon loading into the [[truck]] at the start of a [[contract]], the game will start a timer with a random duration between 80 and 127 seconds, at the end of which a paranormal sound will be created at the approximate location of the ghost. A new timer will then start.
 
-When a paranormal sound is created, the [[Sound Recorder|sound recorder]] has a time frame of 15 seconds plus the duration of the sound to record it. The [[Parabolic Microphone|parabolic microphone]] will pick up the sound 15 seconds after it has been created or when the player is actively hearing it through the sound recorder. However, if the player records the sound with a sound recorder, they will be unable to hear it again through the parabolic microphone.
+A paranormal sound that is forced through a [[Voice chat#Voice commands|voice command]] bypasses the timer and resets it.
+
+When a paranormal sound is created, the [[Sound Recorder|sound recorder]] has a time frame of 15 seconds plus the duration of the sound to record it. The [[Parabolic Microphone|parabolic microphone]] will pick up the sound 16 seconds after it has been created or when the player is actively hearing it through the sound recorder. However, if the player records the sound with a sound recorder, they will be unable to hear it again through the parabolic microphone.
 
 The emitted sound itself is randomly chosen among a list of possible sounds depending on the ghost's gender.
 
 ===Ghost-specific abilities===
 *The [[Banshee]] has a 33% chance to replace the paranormal sound with one of its unique screams.
-*The [[Moroi]] curses players who hear any paranormal sound through the parabolic microphone or record one with the sound recorder.
+*The [[Moroi]] curses players who hear any paranormal sound through the parabolic microphone or attempt to record one with the sound recorder.
 *The [[Myling]] has a timer with a random duration between 64 and 127 seconds instead of 80 and 127 seconds.
+*A paranormal sound will be picked up by a parabolic microphone 15 seconds after its creation if the ghost is a Myling, instead of 16 seconds for other ghosts, provided the player does not trigger the sound to play on a sound recorder.
 
 ==List of paranormal sounds==
 ===Paranormal Groaning===

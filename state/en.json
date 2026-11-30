@@ -1,6 +1,6 @@
 {
   "fmt": 2,
-  "updated": "2026-11-30T00:06:06.920Z",
+  "updated": "2026-11-30T21:21:41.054Z",
   "api": "https://phasmophobia.fandom.com/api.php",
   "pageCount": 381,
   "redirectCount": 57,
@@ -351,8 +351,8 @@
       "redirect": false
     },
     "Ghost Event": {
-      "revid": 25433,
-      "ts": "2026-11-29T19:39:44Z",
+      "revid": 25434,
+      "ts": "2026-11-30T13:33:04Z",
       "redirect": false
     },
     "Player": {
@@ -556,13 +556,13 @@
       "redirect": false
     },
     "Goryo": {
-      "revid": 25359,
-      "ts": "2026-11-24T15:54:40Z",
+      "revid": 25436,
+      "ts": "2026-11-30T14:50:39Z",
       "redirect": false
     },
     "Myling": {
-      "revid": 25244,
-      "ts": "2026-11-06T14:47:40Z",
+      "revid": 25438,
+      "ts": "2026-11-30T15:33:45Z",
       "redirect": false
     },
     "D.O.T.S. Projector": {
@@ -596,8 +596,8 @@
       "redirect": false
     },
     "D.O.T.S. Projector (Evidence)": {
-      "revid": 25417,
-      "ts": "2026-11-27T23:24:45Z",
+      "revid": 25435,
+      "ts": "2026-11-30T14:48:41Z",
       "redirect": false
     },
     "0.3.1.0": {
@@ -1801,8 +1801,8 @@
       "redirect": false
     },
     "Paranormal Sound": {
-      "revid": 24275,
-      "ts": "2026-07-24T04:39:41Z",
+      "revid": 25437,
+      "ts": "2026-11-30T14:57:56Z",
       "redirect": false
     },
     "Ball": {
