@@ -1,7 +1,7 @@
 {
-  "generated": "2026-11-30T21:21:40.719Z",
+  "generated": "2026-12-02T07:56:56.432Z",
   "counts": {
-    "en": 324,
+    "en": 325,
     "zh": 288
   },
   "langs": {
@@ -975,8 +975,8 @@
       {
         "t": "Planned updates and features",
         "f": "pages/en/Planned updates and features.txt",
-        "b": 2762,
-        "r": 25355,
+        "b": 2900,
+        "r": 25445,
         "x": "[[File:PhasmophobiaRoadmap2026-2.jpg|thumb|The updated 2026 ''Phasmophobia'' roadmap.]] This page lists '''planned updates and features''' to the game that have been announced or shown in development previews. A more ext"
       },
       {
@@ -1346,8 +1346,8 @@
       {
         "t": "Special events",
         "f": "pages/en/Special events.txt",
-        "b": 25306,
-        "r": 25071,
+        "b": 27472,
+        "r": 25446,
         "x": "This page lists '''special events''' that have occured within ''Phasmophobia''. Some events will give out trophies, which will be displayed in the [[lobby]]. ==2020== {| class=\"mw-collapsible mw-collapsed fandom-table\" s"
       },
       {
@@ -2263,8 +2263,8 @@
       {
         "t": "0.20.0",
         "f": "pages/en/0.20.0.txt",
-        "b": 24669,
-        "r": 25350,
+        "b": 24660,
+        "r": 25447,
         "x": "{{Infobox Version | image1=0.20.0.png | official_name=Resonance | release_date=23 November 2026 (Official Partners early access)<br>24 November 2026 (public release) | previous_major_version=[[0.19.0]] | previous_minor_v"
       },
       {
@@ -2273,6 +2273,13 @@
         "b": 4202,
         "r": 25400,
         "x": "{{Equipment Template | tier i img=DowsingRods_T1.png | tier ii img=DowsingRods_T2.png | tier iii img=DowsingRods_T3.png | price=$60 | maxamount=2 | uses= | starter=No | tier i level=45 | tier ii level=60 | tier iii level"
+      },
+      {
+        "t": "0.21.0",
+        "f": "pages/en/0.21.0.txt",
+        "b": 736,
+        "r": 25450,
+        "x": "{{Infobox Version | official_name=Edgefield Rework | planned_release_date=7 December 2026 (Official Partners early access)<br>8 December 2026 (public release) | previous_major_version=[[0.20.0]] | previous_minor_version="
       }
     ],
     "zh": [

@@ -1,7 +1,7 @@
 # Special events
-# revid 25071  2026-10-08T12:42:15Z  by Darkhooper
-# 备注: required points for Crimson Eye 2026
-# sha256 1da440e56893c68ec0f9e3076d0641da3d8251b197276ea026dbc8cac8bb2b73  bytes 25056
+# revid 25446  2026-12-01T15:43:18Z  by Darkhooper
+# 备注: added Holiday 2026
+# sha256 fa4a03a73c33523d498b97c2b452951d20d4c8ea1dd471dae162f7b6763399cb  bytes 27240
 # 源: https://phasmophobia.fandom.com/api.php
 
 This page lists '''special events''' that have occured within ''Phasmophobia''. Some events will give out trophies, which will be displayed in the [[lobby]].
@@ -358,6 +358,35 @@ Once a goal was completed, players would automatically receive the rewards upon 
 *Personal Goal 5: Trophy Upgrade III
 
 A total of 3,500 event points was required to complete all 5 personal goals. The cosmetics were obtained after collecting 200 points, then 100 more points were required to unlock the trophy, 700 more points for its first upgrade, 1,000 more points for its second, and 1,500 more points for its last one.
+|}
+
+{| class="mw-collapsible mw-collapsed fandom-table" style="width: 100%"
+!id="Holiday 2026"|Holiday 2026
+|-
+|
+The ''Winter's Jest'' event was brought back for Holiday 2026, lasting from 8 December 2026 until 5 January 2027.<!--
+
+Players could add progress to the community/personal goal by doing the following on event maps:
+*Identify ghosts correctly and survive (10 points per ghost with 1 additional point per difficulty multiplier)
+*Complete optional objectives (3 points per objective)
+*Open jack-in-the-boxes (2 points per box)
+*Drop items in Krampus' bag (10 points per completed list)
+Contracts with a difficulty multiplier below 1x would reward no points.
+
+When Krampus' list was completed, a small gift would also be rewarded, containing items that could only be used in that contract among either [[equipment]] of various tiers, cookies that restore [[sanity]] (working like the Tier 1 [[Sanity Medication]]), or the snowball gun from the [[#Holiday 2023|Holiday 2023 event]]. However, if an incorrect item was dropped in the bag, the list could no longer be completed, the small gift would reward coal, and the ghost would become 15% faster during hunts.
+
+Each day, four maps were chosen to host the event among: [[6 Tanglewood Drive]], [[10 Ridgeview Court]], [[13 Willow Street]], [[42 Edgefield Road]], [[Camp Woodwind]], [[Bleasdale Farmhouse]], [[Grafton Farmhouse]], [[Maple Lodge Campsite]], [[Point Hope]], and [[Nell's Diner]].
+
+Once a goal was completed, players would automatically receive the rewards upon login during the event window. The rewards for each goal were:
+*Community Goal 1: Krampus Watch ID Card
+*Community Goal 2: Animated Krampus Watch ID Card
+*Personal Goal 1: Winter's Jest Cosmetics
+*Personal Goal 2: Winter's Jest Trophy
+*Personal Goal 3: Trophy Upgrade I
+*Personal Goal 4: Trophy Upgrade II
+*Personal Goal 5: Trophy Upgrade III
+
+A total of 3,500 event points was required to complete all 5 personal goals. The cosmetics were obtained after collecting 200 points, then 100 more points were required to unlock the trophy, 700 more points for its first upgrade, 1,000 more points for its second, and 1,500 more points for its last one.-->
 |}
 
 ==See also==

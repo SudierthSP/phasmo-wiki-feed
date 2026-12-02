@@ -1,7 +1,7 @@
 # Planned updates and features
-# revid 25355  2026-11-24T15:36:23Z  by Darkhooper
-# 备注: Resonance has been released
-# sha256 d1fa939153e0cdaeefa5e1e49b94380bcaaabc1a50d0d8c3fe4c3a5611816d82  bytes 2508
+# revid 25445  2026-12-01T15:37:33Z  by Darkhooper
+# 备注: Player Character Visual Update merged with Edgefield Rework
+# sha256 1fd37180bb8278438728a59d61791d37ad7e9e70cbef61f501a7e10752d20985  bytes 2614
 # 源: https://phasmophobia.fandom.com/api.php
 
 [[File:PhasmophobiaRoadmap2026-2.jpg|thumb|The updated 2026 ''Phasmophobia'' roadmap.]]
@@ -11,11 +11,8 @@ A more extensive list of planned updates and features can be found on the [https
 
 ==Future updates==
 ===2026===
-====Player Character Visual Update====
-Planned for November 2026, this update aims to improve the character models and provide additional [[Cosmetics|cosmetic]] options to further personalize the characters. The [[shop]] UI will also be improved.
-
 ====Edgefield Rework====
-Planned for December 2026, this update will bring a reworked [[42 Edgefield Road]].
+Planned for 8 December 2026, this update will bring a reworked [[42 Edgefield Road]], improve [[Player|character]] models, and provide 50 additional [[Cosmetics|cosmetic]] options. The [[shop]] UI will also be improved.
 
 ===2027===
 ====Phasmophobia 1.0====
@@ -34,10 +31,13 @@ More adjustments to the progression rate and to the [[equipment]] tiers are plan
 *The photo-taking speed of the T2 [[Photo Camera]] will be increased.
 
 ===Maps===
-A new map is planned for 2027 while [[10 Ridgeview Court]] will get a rework. The [[Site Map]] for each of these maps will also be changed to match the style of that with newer maps (post-0.3).
+A new map is planned for 2027 while [[10 Ridgeview Court]], [[Brownstone High School]], and [[Prison]] will get a rework. The [[Site Map]] for each of these maps will also be changed to match the style of that with newer maps (post-0.3).
 
 ===Miscellaneous===
 *Keyboard, mouse, and additional language support for consoles.
+*A reworked [[lobby]].
+*A networking rework to allow rejoining games after disconnecting and a cross-platform friends list.
+*Changes to [[Challenge Mode|weekly challenges]].
 
 == References ==
 {{Reflist}}

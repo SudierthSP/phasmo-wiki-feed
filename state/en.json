@@ -1,8 +1,8 @@
 {
   "fmt": 2,
-  "updated": "2026-11-30T21:21:41.054Z",
+  "updated": "2026-12-02T07:56:56.879Z",
   "api": "https://phasmophobia.fandom.com/api.php",
-  "pageCount": 381,
+  "pageCount": 382,
   "redirectCount": 57,
   "pages": {
     "Main Page": {
@@ -786,8 +786,8 @@
       "redirect": false
     },
     "Planned updates and features": {
-      "revid": 25355,
-      "ts": "2026-11-24T15:36:23Z",
+      "revid": 25445,
+      "ts": "2026-12-01T15:37:33Z",
       "redirect": false
     },
     "The Mimic": {
@@ -1106,8 +1106,8 @@
       "redirect": false
     },
     "Special events": {
-      "revid": 25071,
-      "ts": "2026-10-08T12:42:15Z",
+      "revid": 25446,
+      "ts": "2026-12-01T15:43:18Z",
       "redirect": false
     },
     "0.7.1.2": {
@@ -1901,13 +1901,18 @@
       "redirect": false
     },
     "0.20.0": {
-      "revid": 25350,
-      "ts": "2026-11-24T12:14:07Z",
+      "revid": 25447,
+      "ts": "2026-12-01T16:15:41Z",
       "redirect": false
     },
     "Dowsing Rods": {
       "revid": 25400,
       "ts": "2026-11-26T03:14:41Z",
+      "redirect": false
+    },
+    "0.21.0": {
+      "revid": 25450,
+      "ts": "2026-12-01T16:36:22Z",
       "redirect": false
     }
   }

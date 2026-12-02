@@ -1,0 +1,14 @@
+# 0.21.0
+# revid 25450  2026-12-01T16:36:22Z  by Gstarmovez336
+# sha256 337900191cd665e458599055dc869900337b076a4ebb08f99235623db6c1f0d6  bytes 540
+# 源: https://phasmophobia.fandom.com/api.php
+
+{{Infobox Version
+| official_name=Edgefield Rework
+| planned_release_date=7 December 2026 (Official Partners early access)<br>8 December 2026 (public release)
+| previous_major_version=[[0.20.0]]
+| previous_minor_version=
+| next_minor_version=
+| next_major_version=
+}}
+'''0.21.0''', also known as the '''Edgefield Rework''' update, is a major update planned for 8th December 2026. This will be the final update for 2026. This update will also bring back the Winter’s Jest event, which will run from this update through to January 5th 2027.
