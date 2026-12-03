@@ -1,6 +1,6 @@
 {
   "fmt": 2,
-  "updated": "2026-12-02T07:56:56.879Z",
+  "updated": "2026-12-03T09:47:59.785Z",
   "api": "https://phasmophobia.fandom.com/api.php",
   "pageCount": 382,
   "redirectCount": 57,
@@ -21,8 +21,8 @@
       "redirect": false
     },
     "Evidence": {
-      "revid": 24466,
-      "ts": "2026-08-20T08:57:24Z",
+      "revid": 25451,
+      "ts": "2026-12-02T09:40:21Z",
       "redirect": false
     },
     "Spirit Box": {

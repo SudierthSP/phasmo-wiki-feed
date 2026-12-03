@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-02T07:56:56.432Z",
+  "generated": "2026-12-03T09:47:59.523Z",
   "counts": {
     "en": 325,
     "zh": 288
@@ -30,8 +30,8 @@
       {
         "t": "Evidence",
         "f": "pages/en/Evidence.txt",
-        "b": 5839,
-        "r": 24466,
+        "b": 5928,
+        "r": 25451,
         "x": "'''Evidence''' is used to determine which [[ghost]] is haunting the [[map|location]]. Each ghost has a unique combination of three pieces of evidence that determines which ghost is present. Each player can record pieces "
       },
       {

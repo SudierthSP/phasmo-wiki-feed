@@ -1,7 +1,7 @@
 # Evidence
-# revid 24466  2026-08-20T08:57:24Z  by Zombeebear
-# 备注: /* Trivia */
-# sha256 7612361bb8406ec3c77137da07b0f53594a980d0528b31e2a23bf8fb7c0ea28e  bytes 5620
+# revid 25451  2026-12-02T09:40:21Z  by AgreeableTrout109
+# 备注: Added Deildegast to the list
+# sha256 86bb288022b0bfb6e1f2288628113e5b9e33b3c6380c747742e7c96adf4de38c  bytes 5686
 # 源: https://phasmophobia.fandom.com/api.php
 
 '''Evidence''' is used to determine which [[ghost]] is haunting the [[map|location]]. Each ghost has a unique combination of three pieces of evidence that determines which ghost is present. Each player can record pieces of evidence that has been uncovered in the [[Journal]] to thin down the possible ghosts, and determine the ghost once all three piece of evidence are collected. 
@@ -48,6 +48,11 @@ By default, each ghost can give 3 types of evidence. On Nightmare [[difficulty]]
 |-
 |[[Dayan]]
 |EMF Level 5||Ghost Orb||Spirit Box
+|-
+|[[Deildegast]]
+|D.O.T.S Projector
+|Ghost Writing
+|EMF Level 5
 |-
 |[[Demon]]
 |Ghost Writing||Ultraviolet||Freezing Temperatures
