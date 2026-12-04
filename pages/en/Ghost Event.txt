@@ -1,6 +1,7 @@
 # Ghost Event
-# revid 25434  2026-11-30T13:33:04Z  by Darkhooper
-# sha256 76be47e068329da2834cf8c76d13cf01fcc00891e39360a14dc04124241ecb7a  bytes 10351
+# revid 25452  2026-12-03T22:42:23Z  by Darkhooper
+# 备注: in rooms with multiple main lights, only one of them will end the appear event / details for singing event
+# sha256 0579239c5e1fa5e4fa582dacd8e1c2ad73a032a3f44892ae6bf1143238c25be0  bytes 10603
 # 源: https://phasmophobia.fandom.com/api.php
 
 A '''ghost event''' is a manifestation of the [[ghost]] in the mortal world other than a [[hunt]] and which does not directly interact with the environment (unlike an [[interaction]]). Ghost events vary from full on physical apparitions to mere balls of smoke and usually produce sound (hissing, moaning, chanting etc.) perceivable without the use of specialized [[equipment]].
@@ -52,9 +53,11 @@ Regardless of the variant, the lights in the room cannot be toggled during the e
 If the target player for the ghost event is in a room with broken lights, the ghost will fail to perform the standing event though it can still choose it among all ghost event types.
 
 ====Singing====
+The ghost manifests itself and sings in one spot. If after 2 seconds the event's target player gets within 3 metres of the ghost (or within 1 metre if the player is not looking at the ghost), it will disappear and end the event prematurely. Otherwise, it will disappear once the song has been fully sung.
+
 [[File:Male_singing_event.mp3|right|300px|thumb|Vocalisation during singing events for male ghosts.]]
 [[File:Female_singing_event.mp3|right|300px|thumb|Vocalisation during singing events for female ghosts.]]
-The ghost manifests itself and sings in one spot. Male ghosts will hum an unknown, low-tone tune<!-- Note to editors: this has been confirmed by Heather (Lead QA at Kinetic Games) to neither be "One, Two, Buckle My Shoe" nor "One, Two, Freddy's Coming For You" (source: https://imgur.com/a/35MUDLR)-->, while female ghosts will sing ''[[wikipedia:Ring a Ring o' Roses|Ring a Ring o' Roses]]''.
+Male ghosts will hum an unknown, low-tone tune<!-- Note to editors: this has been confirmed by Heather (Lead QA at Kinetic Games) to neither be "One, Two, Buckle My Shoe" nor "One, Two, Freddy's Coming For You" (source: https://imgur.com/a/35MUDLR)-->, while female ghosts will sing ''[[wikipedia:Ring a Ring o' Roses|Ring a Ring o' Roses]]''.
 *For the Krampus model during the [[Special events#Holiday 2024|Winter's Jest event]], this was another ~30-second tune.<br>[[File:Krampus_singing.ogg]]
 *For the forest spirit model during Easter events, this was the female vocalisation played backwards.<br>[[File:Forest_spirit_singing.ogg]]
 *For the snowman model during the [[Special events#Holiday 2023|Holiday 2023 event]], this was a variation of Jingle Bells.<br>[[File:Snowman_singing.ogg]]
@@ -69,7 +72,7 @@ All doors in the room where the event started will close (including exit doors, 
 ====Appear====
 A variant of the chasing event with a maximum duration of 3 seconds where the ghost does not produce vocalisations and where doors will not close. This event cannot start if the room has no main lights.
 
-This event will end prematurely if all main lights in the room the event started in are turned on, or if all players leave the room the event started in.<ref>[https://youtu.be/kFDBL70QiUo An appear event test (on YouTube). 30 April 2024.]</ref>
+This event will end prematurely if a main light in the room the event started in is turned on, or if all players leave the room the event started in.<ref>[https://youtu.be/kFDBL70QiUo An appear event test (on YouTube). 30 April 2024.]</ref>
 
 ====Mist Form====
 All lights in the target player's room will turn off and a small white cloud will appear and begin floating toward the player. If after 2 seconds the cloud reaches the player, it will disappear and cause a sharp hissing sound, in which the pitch and duration is always the same. If the player keeps their distance from the cloud, it will eventually vanish without hissing (or draining any sanity) after 5 to 10 seconds.

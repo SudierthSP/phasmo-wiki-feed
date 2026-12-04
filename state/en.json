@@ -1,6 +1,6 @@
 {
   "fmt": 2,
-  "updated": "2026-12-03T09:47:59.785Z",
+  "updated": "2026-12-04T07:03:01.372Z",
   "api": "https://phasmophobia.fandom.com/api.php",
   "pageCount": 382,
   "redirectCount": 57,
@@ -351,8 +351,8 @@
       "redirect": false
     },
     "Ghost Event": {
-      "revid": 25434,
-      "ts": "2026-11-30T13:33:04Z",
+      "revid": 25452,
+      "ts": "2026-12-03T22:42:23Z",
       "redirect": false
     },
     "Player": {
