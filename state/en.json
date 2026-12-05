@@ -1,6 +1,6 @@
 {
   "fmt": 2,
-  "updated": "2026-12-04T07:03:01.372Z",
+  "updated": "2026-12-05T13:16:15.470Z",
   "api": "https://phasmophobia.fandom.com/api.php",
   "pageCount": 382,
   "redirectCount": 57,
@@ -166,8 +166,8 @@
       "redirect": false
     },
     "Banshee": {
-      "revid": 25422,
-      "ts": "2026-11-28T17:38:43Z",
+      "revid": 25453,
+      "ts": "2026-12-05T12:15:37Z",
       "redirect": false
     },
     "Shade": {

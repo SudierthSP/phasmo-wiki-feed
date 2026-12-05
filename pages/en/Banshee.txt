@@ -1,7 +1,6 @@
 # Banshee
-# revid 25422  2026-11-28T17:38:43Z  by Darkhooper
-# 备注: The Devil now forces a chasing event
-# sha256 3fb67bf5ceb3264b104068d71bf82992164401e82607782ca3b24f1b8285a19f  bytes 14204
+# revid 25453  2026-12-05T12:15:37Z  by Darkhooper
+# sha256 e075e2980e211edf24851df00b95a1ae6b0273ba8f096f51c76d9a550b5dafc4  bytes 14204
 # 源: https://phasmophobia.fandom.com/api.php
 
 {{Ghost
@@ -47,7 +46,7 @@ When the Banshee performs a short roam, if the hunt target is inside the investi
 
 While in [[D.O.T.S. Projector (Evidence)|D.O.T.S. state]], the Banshee has a 2/3 chance to walk to the hunt target. If that chance fails or if the hunt target is not inside the investigation area, the Banshee will only move in D.O.T.S. towards a random waypoint within its favourite room.
 
-The ability, whether a short roam or a D.O.T.S. state, fails if the [[roaming#Mechanics|short roam conditions]] are not fulfilled (e.g. waypoint not on same floor, pathing distance greater than 150% direct distance).<ref group="note">There is a bug where the "Abilities used" statistic does not increase when the Banshee uses its ability. It will only increase if the Banshee fails the ability and instantly chooses to perform a long roam with the ''Changing favourite room'' difficulty setting not set to None, or if the Banshee reaches the D.O.T.S. state's limit of 6 seconds.</ref>
+The ability, whether a short roam or a D.O.T.S. state, fails if the [[roaming#Mechanics|short roam conditions]] are not fulfilled (e.g. waypoint not on same floor, pathing distance greater than 150% direct distance).<ref group="note">There is a bug where the "Abilities used" statistic does not increase when the Banshee uses its ability. It will only increase if the Banshee fails the ability and instantly chooses to perform a long roam with the ''Changing favourite room'' difficulty setting not set to None, or if the Banshee reaches the D.O.T.S. state's limit of 4 seconds.</ref>
 
 ===Hunt===
 The Banshee's hunt threshold is 50%, but it only checks the ''target's'' sanity when trying to hunt, rather than the ''average'' sanity like other ghost types, meaning that only the target needs to be at or below 50% sanity for it to attempt to hunt. As a result, the Banshee can appear to start hunting from as high as 87% average sanity, or as low as 12% average sanity, on the [[Sanity Monitor]], depending on the target's current sanity and number of other players.
