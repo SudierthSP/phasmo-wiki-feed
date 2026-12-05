@@ -1,6 +1,6 @@
 {
   "fmt": 2,
-  "updated": "2026-12-05T13:16:15.470Z",
+  "updated": "2026-12-05T21:22:38.640Z",
   "api": "https://phasmophobia.fandom.com/api.php",
   "pageCount": 382,
   "redirectCount": 57,
@@ -156,8 +156,8 @@
       "redirect": false
     },
     "Poltergeist": {
-      "revid": 25357,
-      "ts": "2026-11-24T15:43:30Z",
+      "revid": 25454,
+      "ts": "2026-12-05T16:57:02Z",
       "redirect": false
     },
     "UV Light": {

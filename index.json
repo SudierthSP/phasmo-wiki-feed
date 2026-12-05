@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-05T13:16:15.132Z",
+  "generated": "2026-12-05T21:22:38.159Z",
   "counts": {
     "en": 325,
     "zh": 288
@@ -205,8 +205,8 @@
       {
         "t": "Poltergeist",
         "f": "pages/en/Poltergeist.txt",
-        "b": 7845,
-        "r": 25357,
+        "b": 8461,
+        "r": 25454,
         "x": "{{Ghost |image1=Poltergeist Discovered.jpg |strength=*Sanity decrease stacks up during multithrow interactions |abiliti(es)=*Can throw multiple objects at once *Can throw a single object farther with great force |weaknes"
       },
       {

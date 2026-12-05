@@ -1,7 +1,7 @@
 # Poltergeist
-# revid 25357  2026-11-24T15:43:30Z  by Darkhooper
-# 备注: 0.20 changes
-# sha256 134f973e3137d81fda1d8eb0852b92ee7392c9efa12f60a4b0afaad2bbfdf55f  bytes 7623
+# revid 25454  2026-12-05T16:57:02Z  by Darkhooper
+# 备注: voice command behavior
+# sha256 b0a97369417310ad75f7a5644a4c13d8b18a9560fdf8d19d3cc05f79f3b9be41  bytes 8229
 # 源: https://phasmophobia.fandom.com/api.php
 
 {{Ghost
@@ -21,6 +21,8 @@
 ==Behaviour==
 ===Activity===
 When [[Interaction|interacting]] with a [[prop]], the Poltergeist first has a 20% chance to throw it, provided the prop can be thrown. This makes it more likely to throw props than other ghosts.
+
+If the "Throw something" [[Voice chat#Voice commands|voice command]] succeeds, the Poltergeist has a 10% chance to throw two items instead of one.
 
 The Poltergeist throws items with a stronger force than with other ghosts:
 {| class="fandom-table"
@@ -79,6 +81,8 @@ It is important to be prudent when suspecting a Poltergeist, and not simply imme
 *Conversely, turning on lights may help with noticing its ability, as a Poltergeist can use it to throw items even when lights are on, while other ghosts cannot throw items in lit rooms; noticing items getting thrown in lit rooms, especially multiple at once, is a strong indicator of a Poltergeist. With that being said however, certain factors may cause red herrings when observing for this phenomenon, especially if only one object is affected:
 **Due to the range-based mechanic of ghost interactions, ghosts are technically capable of throwing objects through walls. This means that any ghost in a dark room can throw an item in an adjacent lit room if it is within its interaction range. Players should consider this and verify the ghost's current location before jumping to conclusions.
 **Make sure that the affected object came from a lit room, and was not thrown in from a neighboring unlit room. This is particularly important in rooms with no clear physical boundaries, such as the exterior areas of [[Camp Woodwind]].
+
+If the ghost throws two items instead of one after issuing the "Throw something" voice command, it definitively confirms a Poltergeist. Keep in mind that this phenomenon is rare to begin with, as a voice command has a 21% chance to succeed in singleplayer and 11% in multiplayer, and the double throw further has a 10% chance of happening, making the overall chance about 2% or 1% per voice command, so not witnessing it does not eliminate the Poltergeist.
 
 The Poltergeist can also be identified during a hunt. By scattering multiple objects in the investigation area, one can witness the ghost's throwing strength and frequency. Witnessing a throw every 0.5 seconds may indicate a Poltergeist, and it will also throw items with a much stronger force, usually throwing items at high speeds across entire rooms or even between rooms; in Camp Woodwind for example, it is capable of throwing items near the entrance directly into the truck!
 
