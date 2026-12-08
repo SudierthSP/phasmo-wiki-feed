@@ -1,7 +1,6 @@
 # Special events
-# revid 25446  2026-12-01T15:43:18Z  by Darkhooper
-# 备注: added Holiday 2026
-# sha256 fa4a03a73c33523d498b97c2b452951d20d4c8ea1dd471dae162f7b6763399cb  bytes 27240
+# revid 25459  2026-12-08T14:09:17Z  by Darkhooper
+# sha256 9445dd6e72905753fc81d9fe3884ce37287590530ce4b51aa56db23894ce9a4f  bytes 27260
 # 源: https://phasmophobia.fandom.com/api.php
 
 This page lists '''special events''' that have occured within ''Phasmophobia''. Some events will give out trophies, which will be displayed in the [[lobby]].
@@ -364,7 +363,7 @@ A total of 3,500 event points was required to complete all 5 personal goals. The
 !id="Holiday 2026"|Holiday 2026
 |-
 |
-The ''Winter's Jest'' event was brought back for Holiday 2026, lasting from 8 December 2026 until 5 January 2027.<!--
+The ''Winter's Jest'' event was brought back for Holiday 2026, lasting from 8 December 2026 until 5 January 2027.
 
 Players could add progress to the community/personal goal by doing the following on event maps:
 *Identify ghosts correctly and survive (10 points per ghost with 1 additional point per difficulty multiplier)
@@ -378,15 +377,15 @@ When Krampus' list was completed, a small gift would also be rewarded, containin
 Each day, four maps were chosen to host the event among: [[6 Tanglewood Drive]], [[10 Ridgeview Court]], [[13 Willow Street]], [[42 Edgefield Road]], [[Camp Woodwind]], [[Bleasdale Farmhouse]], [[Grafton Farmhouse]], [[Maple Lodge Campsite]], [[Point Hope]], and [[Nell's Diner]].
 
 Once a goal was completed, players would automatically receive the rewards upon login during the event window. The rewards for each goal were:
-*Community Goal 1: Krampus Watch ID Card
-*Community Goal 2: Animated Krampus Watch ID Card
+*Community Goal 1: Doom Sleigher ID Card
+*Community Goal 2: Winter's Jest 2026 Charm & Animated Doom Sleigher ID Card
 *Personal Goal 1: Winter's Jest Cosmetics
 *Personal Goal 2: Winter's Jest Trophy
 *Personal Goal 3: Trophy Upgrade I
 *Personal Goal 4: Trophy Upgrade II
 *Personal Goal 5: Trophy Upgrade III
 
-A total of 3,500 event points was required to complete all 5 personal goals. The cosmetics were obtained after collecting 200 points, then 100 more points were required to unlock the trophy, 700 more points for its first upgrade, 1,000 more points for its second, and 1,500 more points for its last one.-->
+A total of 3,500 event points was required to complete all 5 personal goals. The cosmetics were obtained after collecting 200 points, then 100 more points were required to unlock the trophy, 700 more points for its first upgrade, 1,000 more points for its second, and 1,500 more points for its last one.
 |}
 
 ==See also==

@@ -1,8 +1,8 @@
 {
-  "generated": "2026-12-05T21:22:38.159Z",
+  "generated": "2026-12-08T20:43:19.120Z",
   "counts": {
     "en": 325,
-    "zh": 288
+    "zh": 289
   },
   "langs": {
     "en": [
@@ -408,9 +408,9 @@
       {
         "t": "42 Edgefield Road",
         "f": "pages/en/42 Edgefield Road.txt",
-        "b": 6971,
-        "r": 25167,
-        "x": "{{Location |img=Edgefield first floor hallway.png |imgcaption=A view from the first floor hallway. |mapsize=Small |unlocklevel=2 |floors=3 |rooms=16 (Total) *2F: 8 *1F: 7 *B: 1 |exits=1 |faucets=4 |videofeeds=1 |keys=Fro"
+        "b": 5192,
+        "r": 25565,
+        "x": "{{MessageBox|text='''This page is under construction.'''}} {{Location |img=Edgefield first floor hallway.png |imgcaption=A view from the first floor hallway. |mapsize=Small |unlocklevel=2 |floors=3 |rooms=16 (Total) *2F:"
       },
       {
         "t": "Bleasdale Farmhouse",
@@ -597,8 +597,8 @@
       {
         "t": "Ghost Model",
         "f": "pages/en/Ghost Model.txt",
-        "b": 3954,
-        "r": 24260,
+        "b": 3864,
+        "r": 25562,
         "x": "Ghost model is the appearance of a [[ghost]]. There are currently seven male and four female ghost models in ''Phasmophobia'', totalling 11 different ghost models. Each model can also appear as a shadowy or translucent v"
       },
       {
@@ -1297,8 +1297,8 @@
       {
         "t": "Shop",
         "f": "pages/en/Shop.txt",
-        "b": 5586,
-        "r": 24483,
+        "b": 5560,
+        "r": 25461,
         "x": "The '''shop''' is used to buy and sell items, add them to the [[contract]], create item loadouts, and customize the character. ==Usage== The shop can be accessed from the main menu by navigating using the keyboard arrow "
       },
       {
@@ -1346,8 +1346,8 @@
       {
         "t": "Special events",
         "f": "pages/en/Special events.txt",
-        "b": 27472,
-        "r": 25446,
+        "b": 27463,
+        "r": 25459,
         "x": "This page lists '''special events''' that have occured within ''Phasmophobia''. Some events will give out trophies, which will be displayed in the [[lobby]]. ==2020== {| class=\"mw-collapsible mw-collapsed fandom-table\" s"
       },
       {
@@ -1836,9 +1836,9 @@
       {
         "t": "Event Board",
         "f": "pages/en/Event Board.txt",
-        "b": 4274,
-        "r": 24569,
-        "x": "[[ru:Доска событий]] [[File:Event board winter.jpg|300px|thumb|right|The Event Board during the Winter's Jest event.]] The '''event board''', in the [[lobby]], allows the player to view their progression in various chall"
+        "b": 4505,
+        "r": 25564,
+        "x": "[[File:EventBoard-WintersJest.png|300px|thumb|right|The Event Board during the Winter's Jest event.]] The '''event board''', in the [[lobby]], allows the player to view their progression in various challenges and [[Speci"
       },
       {
         "t": "0.11.0.1",
@@ -2144,8 +2144,8 @@
       {
         "t": "Cosmetics",
         "f": "pages/en/Cosmetics.txt",
-        "b": 17670,
-        "r": 25077,
+        "b": 35003,
+        "r": 25561,
         "x": "'''Cosmetics''' allow players to customize their [[Player#Player models|character model]]. Cosmetics can be purchased with [[money]] and equipped from the [[Shop]]'s Customization tab. They serve no actual gameplay purpo"
       },
       {
@@ -2270,16 +2270,16 @@
       {
         "t": "Dowsing Rods",
         "f": "pages/en/Dowsing Rods.txt",
-        "b": 4202,
-        "r": 25400,
+        "b": 4185,
+        "r": 25474,
         "x": "{{Equipment Template | tier i img=DowsingRods_T1.png | tier ii img=DowsingRods_T2.png | tier iii img=DowsingRods_T3.png | price=$60 | maxamount=2 | uses= | starter=No | tier i level=45 | tier ii level=60 | tier iii level"
       },
       {
         "t": "0.21.0",
         "f": "pages/en/0.21.0.txt",
-        "b": 736,
-        "r": 25450,
-        "x": "{{Infobox Version | official_name=Edgefield Rework | planned_release_date=7 December 2026 (Official Partners early access)<br>8 December 2026 (public release) | previous_major_version=[[0.20.0]] | previous_minor_version="
+        "b": 9922,
+        "r": 25458,
+        "x": "{{Infobox Version | image1=0.21.0.png | official_name=Edgefield Rework | release_date=7 December 2026 (Official Partners early access)<br>8 December 2026 (public release) | previous_major_version=[[0.20.0]] | previous_mi"
       }
     ],
     "zh": [
@@ -2419,9 +2419,9 @@
       {
         "t": "埃奇菲尔德街房屋",
         "f": "pages/zh/埃奇菲尔德街房屋.txt",
-        "b": 3166,
-        "r": 2840,
-        "x": "{{Location |img=Edgefield Street House.jpg |imgcaption=房屋外观 |teamsize=2 |mapsize=小型 |floors=3 |rooms=19（总） *7 (1F) *11 (2F) *1 (B) |exits=1 |faucets=7 |videofeeds=1 |keys=出口门钥匙、车钥匙 }}'''埃奇菲尔德路42号'''（英：'''42 Edgefield Roa"
+        "b": 3827,
+        "r": 4355,
+        "x": "{{Location |img=Edgefield Street House.jpg |imgcaption=房屋外观 |teamsize=2 |mapsize=小型 |floors=3 |rooms=19（总） *7 (1F) *11 (2F) *1 (B) |exits=2 |faucets=7 |videofeeds=1 |keys=出口门钥匙、車庫钥匙、地下室鑰匙 }}'''埃奇菲尔德路42号'''（英：'''42 Edgefi"
       },
       {
         "t": "厢式货车",
@@ -4288,8 +4288,8 @@
       {
         "t": "术语库",
         "f": "pages/zh/术语库.txt",
-        "b": 5595,
-        "r": 4326,
+        "b": 5136,
+        "r": 4356,
         "x": "{{术语库 | 游戏 = 恐鬼症（Phasmophobia） | 数据来源 = localisation_cn_merged_gameshape.txt（游戏内 zh-CN 列） | 用途 = 更新日志 / 维基条目 / 补丁说明的译名统一 }} 本页是《恐鬼症》的译名对照表，英文与简体中文均取自游戏内本地化数据（`localisation_cn_merged_gameshape.txt` 的 `en` 与 `zh-CN` 列）。同一英"
       },
       {
@@ -4298,6 +4298,13 @@
         "b": 2534,
         "r": 4332,
         "x": "{{Equipment Template | tier i img=DowsingRods_T1.png | tier ii img=DowsingRods_T2.png | tier iii img=DowsingRods_T3.png | price=$60 | maxamount=2 | uses= | starter=否 | tier i level=45 | tier ii level=60 | tier iii level="
+      },
+      {
+        "t": "0.21.0",
+        "f": "pages/zh/0.21.0.txt",
+        "b": 7530,
+        "r": 4358,
+        "x": "{{Infobox Version | image1=0.21.0.png | official_name=埃奇菲尔德重制 | release_date=2026年12月7日（官方合作伙伴抢先体验）<br>2026年12月8日（公开发布） | previous_major_version=[[0.20.0]] | previous_minor_version= | next_minor_version= | next_major_ver"
       }
     ]
   }

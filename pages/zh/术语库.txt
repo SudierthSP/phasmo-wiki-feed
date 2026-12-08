@@ -1,7 +1,7 @@
 # 术语库
-# revid 4326  2026-11-25T13:42:40Z  by Qsefthuopq
-# 备注: 创建页面，内容为“{{术语库 | 游戏 = 恐鬼症（Phasmophobia） | 数据来源 = localisation_cn_merged_gameshape.txt（游戏内 zh-CN 列） | 用途 = 更新日志 / 维基条目 / 补丁说明的译名统一 }}  本页是《恐鬼症》的译名对照表，英文与简体中文均取自游戏内本地化数据（`localisation_cn_merged_gameshape.txt` 的 `en` 与 `zh-CN` 列）。同一英文存在多种官方写法时，取用情况见各行备注。  == 鬼魂类型 =…”
-# sha256 71130eac73c6dc34cc6f8ce5dfbf4a79dee9b9aaf23a42810e967f9fc8bea557  bytes 4887
+# revid 4356  2026-12-08T15:11:01Z  by Fanta1109
+# 备注: /* 鬼魂类型 */
+# sha256 8e4d3cbfda91ec5add2146624eb28cc5e8e34183f07617efbddd07c27b101b4c  bytes 4909
 # 源: https://phasmophobia.fandom.com/zh/api.php
 
 {{术语库
@@ -74,7 +74,7 @@
 |-
 | Kormos || 盲灵 ||
 |-
-| Deildegast || 界灵 ||
+| Deildegast || 界灵 || 繁中名為擾物靈
 |}
 
 == 装备 ==

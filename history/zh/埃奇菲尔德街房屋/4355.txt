@@ -1,0 +1,98 @@
+# 埃奇菲尔德街房屋
+# revid 4355  2026-12-08T15:06:33Z  by Fanta1109
+# sha256 0cf9d8dcba071f7f6ae22fe09da71a2822675688fe6f469902181aa515450ceb  bytes 3614
+# 源: https://phasmophobia.fandom.com/zh/api.php
+
+{{Location
+|img=Edgefield Street House.jpg
+|imgcaption=房屋外观
+|teamsize=2
+|mapsize=小型
+|floors=3
+|rooms=19（总）
+*7 (1F)
+*11 (2F)
+*1 (B)
+|exits=2
+|faucets=7
+|videofeeds=1
+|keys=出口门钥匙、車庫钥匙、地下室鑰匙
+}}'''埃奇菲尔德路42号'''（英：'''42 Edgefield Road'''）是恐鬼症里的一张[[地图]]。这是一栋'''六室六卫'''的双层住宅，还有一个小车库和一个地下室。埃奇菲尔德是一个拥挤、幽闭恐怖的环境，并且它逼仄的走廊常让玩家难以看到过去的同伴调查员。尽管如此，这里有充足的躲藏点以供度过 [[猎杀]]，因为藏身的房间经常只有几步远。
+
+
+===*註 現版本為重製過後 有些資訊還需做些更正===
+
+
+== 结构 ==
+埃奇菲尔德街房屋包括六间卧室、六间浴室、一个车库和一个地下室，以及其他房间。它还包括一只在婴儿房的泰迪熊。
+
+*重製版本後的車庫大門可以互動開關，獵殺時與主大門一樣會瞬間關上
+
+<div class="mw-collapsible-content"><gallery widths="185">
+keys2.png|車庫鑰匙 點擊滑鼠左鍵以進行互動
+
+</gallery></div>
+=== 结构提示 ===
+* 地下室的整体算一个房间。
+* 二楼每间的卧室包括卧室本身和相邻浴室。
+
+详见 [https://www.phasmophobia-matrix.com/zh-CN/maps/edgefield Phasmophobia Matrix] 可仔细研究地图结构。
+
+=== 关键躲藏点与技巧 ===
+在这间房子内有6个衣柜、2组储物柜和几个自然躲藏点。根据难度，有些衣柜、储物柜和自然躲藏点会装满物品，使玩家无法躲在里面。 
+* 业余: 无
+* 中级: 最多 6 个
+* 专家: 最多 7 个
+* 噩梦: 最多 8 个
+* 三人游戏: 多 1 个可躲的躲藏点
+* 四人游戏: 多 2 个可躲的躲藏点
+
+自定义难度躲藏点设为无不会有躲藏点，无论多人游戏是否。 
+
+== 骨头位置 ==
+[[骨头证据|骨头]]生成点相当随机，但通常偏房间的中间。
+
+;示例
+<div class="mw-collapsible-content"><gallery widths="185">
+Bone edgefield utility 埃奇菲尔德洗衣间骨头.png|洗衣间地毯里的骨头，小型骨头可能更容易错过
+Bone edgefield smallbluebedroom 埃奇菲尔德小蓝房骨头.png|小蓝房的骨头
+</gallery></div>
+
+
+
+== 鑰匙位置 ==
+重製過後的 [[埃奇菲尔德街房屋]]由於詛咒道具位置大翻新，所以 [[召唤阵]]位置被移置地下室下樓右側鎖起的小房間。
+
+=== 小房間的鑰匙位於二樓書房中的電腦桌旁的小箱子上方 ===
+<div class="mw-collapsible-content"><gallery widths="300">
+keys.png|箱上的小房間鑰匙
+</gallery></div>
+
+== [[电闸]]位置 ==
+重製過後的 [[电闸]]位置位於車庫(團練室)和地下室左側的小隔間
+
+
+<div class="mw-collapsible-content"><gallery widths="185">
+ZAP.png|位於車庫(團練室)中角落的[[电闸]]
+ZAP2.png|位於地下室小隔間中的[[电闸]]
+
+</gallery></div>
+
+== [[诅咒之物]]位置 ==
+<div class="mw-collapsible-content"><gallery widths="185">
+Jinzi.png|二樓的粉色房櫃子上的[[闹鬼魔镜]]
+Music.png|二樓書房桌上的[[八音盒]]
+Wujibo.webp|廚房餐桌上的[[通灵板]]
+Zaohz.png|地下室鎖起小房間的[[召唤阵]]
+taro.png|客廳火爐上的[[塔罗牌]]
+wududo.png|二樓嬰兒房的[[巫毒娃娃]]
+paw.png|二樓灰色電腦房裡披薩盒中的[[猴爪]]
+</gallery></div>
+
+== 逸闻轶事 ==
+* 紫色房间厕所曾经未提供水槽，那么使用厕所的人要怎么洗手呢?
+* 曾经有一个游戏漏洞，对门口外的垃圾桶拍照会获得尸体照。
+
+{{Loc nav}}
+[[Category:地图]]
+[[Category:小型地图]]

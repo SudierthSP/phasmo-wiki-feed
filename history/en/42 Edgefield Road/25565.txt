@@ -1,0 +1,162 @@
+# 42 Edgefield Road
+# revid 25565  2026-12-08T20:24:09Z  by Darkhooper
+# 备注: 0.21 under construction
+# sha256 0c2f54f2b3ce2e6eb29bde5b8bdf81321ebb6a6f1babefd2499f3fa6d2b3c305  bytes 4953
+# 源: https://phasmophobia.fandom.com/api.php
+
+{{MessageBox|text='''This page is under construction.'''}}
+{{Location
+|img=Edgefield first floor hallway.png
+|imgcaption=A view from the first floor hallway.
+|mapsize=Small
+|unlocklevel=2
+|floors=3
+|rooms=16 (Total)
+*2F: 8
+*1F: 7
+*B: 1
+|exits=1
+|faucets=4
+|videofeeds=1
+|keys=Front Door Key, Car Key
+|img rooms=Rooms Edgefield.png
+|img sanity=Sanity Edgefield.png
+|img temperatures=Temperatures Edgefield.png
+}}
+{{Quote
+|speaker=Loading blurb
+|quote=This cozy house turned into something much more than a home for the living.
+}}'''42 Edgefield Road''' (or simply '''Edgefield''') is a small [[map]] in ''Phasmophobia''. It is a two story, six-bedroom house with a basement, with a congested, claustrophobic environment. Despite the thin hallways, there are plenty of hiding spaces during a [[hunt]], as a room to hide in is always a few paces away.
+
+Its tight hallways can often make it difficult to see past fellow investigators, and a team member may be encouraged to set up [[Video Camera]]s and observe key investigative details from the [[truck]].
+
+==Structure==
+Edgefield contains six bedrooms (including a nursery), a dining room, a garage, and a basement, among other rooms.
+
+===Layout tips===
+The following rooms allow short [[Roaming|roams]] to another floor to be completed:
+*Basement
+
+Depending on the "Doors starting open" [[difficulty]] parameter, a certain number of [[door]]s will be opened at the beginning of the [[contract]]:
+{| class="article-table"
+!Parameter
+!None
+!Low
+!Medium
+!High
+|-
+!Number
+|0
+|?
+|?
+|?
+|}
+
+===Key hiding spots and strategies===
+{| class="fandom-table mw-collapsible-content mw-collapsible mw-collapsed"
+! colspan="3" |List of all ? official [[Hiding Spots|hiding spots]]
+|-
+!Room
+!Unavailable ❌
+!Available ✅
+|-
+|Utility
+|[[File:Edgefield Utility unavailable.png|200px]]
+|[[File:Edgefield Utility available.png|200px]]
+|-
+|Garage
+|[[File:Edgefield Garage unavailable.png|200px]]
+|[[File:Edgefield Garage available.png|200px]]
+|-
+|Upstairs Hallway
+|[[File:Edgefield Upstairs Hallway 1 unavailable.png|200px]]
+|[[File:Edgefield Upstairs Hallway 1 available.png|200px]]
+|-
+|Upstairs Hallway
+|[[File:Edgefield Upstairs Hallway 2 unavailable.png|200px]]
+|[[File:Edgefield Upstairs Hallway 2 available.png|200px]]
+|-
+|Small Blue Bedroom
+|[[File:Edgefield Small Blue Bedroom unavailable.png|200px]]
+|[[File:Edgefield Small Blue Bedroom available.png|200px]]
+|-
+|Large Blue Bedroom
+|[[File:Edgefield Large Blue Bedroom unavailable.png|200px]]
+|[[File:Edgefield Large Blue Bedroom available.png|200px]]
+|-
+|Master Bedroom
+|[[File:Edgefield Master Bedroom 1 unavailable.png|200px]]
+|[[File:Edgefield Master Bedroom 1 available.png|200px]]
+|-
+|Master Bedroom
+|[[File:Edgefield Master Bedroom 2 unavailable.png|200px]]
+|[[File:Edgefield Master Bedroom 2 available.png|200px]]
+|-
+|Basement
+|[[File:Edgefield Basement unavailable.png|200px]]
+|[[File:Edgefield Basement available.png|200px]]
+|}
+<br>Depending on the [[difficulty]], a certain number of official hiding spots will be available:
+{| class="article-table"
+!Difficulty
+!Number of available hiding spots
+!Other modifiers
+|-
+|Amateur<br>Number of hiding places: ''Very High''
+|colspan="2"|?
+|-
+|Intermediate<br>Number of hiding places: ''High''
+|?
+|rowspan="3"|
+*3-player game: +1 available hiding spot
+*4-player game: +2 available hiding spots
+|-
+|Professional<br>Number of hiding places: ''Medium''
+|?
+|-
+|Nightmare<br>Insanity<br>Number of hiding places: ''Low''
+|?
+|-
+|Number of hiding places: ''None''
+|colspan="2"|0
+|}
+
+[[Guides/Surviving a hunt#Looping%20the%20ghost|Looping]] the ghost is possible around the living room couch.
+
+==Bone locations==
+Bones spawn randomly, but will only spawn in areas that a ghost can also walk on.
+
+==Cursed Possession locations==
+<gallery>
+Edgefield Mirror.png|The [[Haunted Mirror]] spawns in front of the stairs leading up to the second floor in the Hallway.
+Edgefield Music.png|The [[Music Box]] spawns on the table with a lamp in the Living Room.
+Edgefield Ouija.png|The [[Ouija Board]] spawns under a metal rack in the Utility.
+Edgefield Summoning.png|The [[Summoning Circle]] spawns in the segmented room of the Basement.
+Edgefield Tarot.png|The [[Tarot Cards]] spawn on the table at the front of the Foyer.
+Edgefield Voodoo.png|The [[Voodoo Doll]] spawns on the bed in the Large Blue Bedroom.
+Edgefield Monkey.png|The [[Monkey Paw]] spawns in the Nursery on top of the blue dresser.
+</gallery>
+
+==History==
+{| class="fandom-table"
+! colspan="2" |Early Access Alpha
+|-
+!19 March 2020
+|Split the basement into two rooms mechanic-wise.
+|-
+!?
+|Converted the basement back into a single room.
+|-
+! colspan="2" |Early Access
+|-
+![[0.7.0]]
+|Renamed Edgefield Street House to 42 Edgefield Road.
+|-
+![[0.21.0]]
+|Complete visual overhaul with all new assets, interactable props to play with, and secrets to discover.
+|}<br>
+{{MapNav}}
+[[Category:Maps]]
+[[Category:Small Map]]
+[[fr:42 Edgefield Road]]
+[[ru:42 Edgefield Road]]

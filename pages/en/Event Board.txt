@@ -1,11 +1,10 @@
 # Event Board
-# revid 24569  2026-08-26T23:14:33Z  by Darkhooper
-# 备注: similarly to Sunny Meadows Survival, the Lighthouse Keeper challenge can be completed on Point Hope Restricted
-# sha256 9d725bf76041b027e54c1bbbfdf31ffaa741e37a6b35edd6d031e6196dd3b9c5  bytes 3954
+# revid 25564  2026-12-08T18:35:33Z  by Darkhooper
+# 备注: 0.21
+# sha256 059cfbaa02f151fa12774240c521fff40be96d8f888023f0869e45ce6cc3fa77  bytes 4291
 # 源: https://phasmophobia.fandom.com/api.php
 
-[[ru:Доска событий]]
-[[File:Event board winter.jpg|300px|thumb|right|The Event Board during the Winter's Jest event.]]
+[[File:EventBoard-WintersJest.png|300px|thumb|right|The Event Board during the Winter's Jest event.]]
 The '''event board''', in the [[lobby]], allows the player to view their progression in various challenges and [[Special events|events]], as well as getting information on how to complete them.
 
 ==Challenges==
@@ -56,6 +55,12 @@ The '''event board''', in the [[lobby]], allows the player to view their progres
 |Identify the ghost 50 times and survive, on a difficulty above 0x, on [[13 Willow Street]].
 |
 *''Sun Seeker'' badge and ID card
+|-
+|Edgefield Encore
+|Echoes of something discordant roams the rooms of 42 Edgefield Road. Sift through the grunge, and see what lies in wait...
+|Identify the ghost 50 times and survive, on a difficulty above 0x, on [[42 Edgefield Road]].
+|
+*''Unknown Artist'' badge and ID card
 |-
 |Apocalypse Challenge I
 |The Apocalypse has begun, show how skilled you really are!
@@ -115,7 +120,11 @@ The '''event board''', in the [[lobby]], allows the player to view their progres
 |Event board map leaflets are now spread over multiple pages
 |-
 |Added the Artist's Retreat challenge.
+|-
+![[0.21.0]]
+|Added the Edgefield Encore challenge.
 |}
 
 [[Category:Gameplay]]
 [[fr:Panneau d'événements]]
+[[ru:Доска событий]]

@@ -1,8 +1,8 @@
 {
   "fmt": 2,
-  "updated": "2026-12-05T21:22:41.681Z",
+  "updated": "2026-12-08T20:43:22.254Z",
   "api": "https://phasmophobia.fandom.com/zh/api.php",
-  "pageCount": 330,
+  "pageCount": 331,
   "redirectCount": 42,
   "pages": {
     "恐鬼症 Wiki": {
@@ -121,8 +121,8 @@
       "redirect": false
     },
     "埃奇菲尔德街房屋": {
-      "revid": 2840,
-      "ts": "2023-03-11T04:17:54Z",
+      "revid": 4355,
+      "ts": "2026-12-08T15:06:33Z",
       "redirect": false
     },
     "厢式货车": {
@@ -1641,8 +1641,8 @@
       "redirect": false
     },
     "术语库": {
-      "revid": 4326,
-      "ts": "2026-11-25T13:42:40Z",
+      "revid": 4356,
+      "ts": "2026-12-08T15:11:01Z",
       "redirect": false
     },
     "寻龙尺": {
@@ -1654,6 +1654,11 @@
       "revid": 4331,
       "ts": "2026-11-25T14:01:38Z",
       "redirect": true
+    },
+    "0.21.0": {
+      "revid": 4358,
+      "ts": "2026-12-08T17:03:36Z",
+      "redirect": false
     }
   }
 }
