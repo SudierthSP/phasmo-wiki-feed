@@ -1,6 +1,7 @@
 # ID Card
-# revid 25312  2026-11-19T20:19:07Z  by VVSlavik
-# sha256 e6cc6fb138df3cc5df9183c26ccad4663d35be9771306ccfdf5d67ee6e6343ce  bytes 24376
+# revid 25578  2026-12-08T22:18:35Z  by Darkhooper
+# 备注: 0.21
+# sha256 0658f890484f8e901ae99a07ff21b5889cab511fae84540289fd74bc7280be98  bytes 25103
 # 源: https://phasmophobia.fandom.com/api.php
 
 The ID Card is a cosmetic that shows the player's in-game progress.
@@ -171,6 +172,11 @@ Special badges are assigned to certain members of the community either through m
 |Complete the 'Artist's Retreat' challenge on the Event Board
 | -
 |-
+|Unknown Artist
+|[[File:Unknown Artist Badge.png|50px]]
+|Complete the 'Edgfield Encore' challenge on the Event Board
+| -
+|-
 |Moneybags
 |[[File:Moneybags Badge.png|50px]]
 |Spend $100,000
@@ -298,6 +304,11 @@ Special badges are assigned to certain members of the community either through m
 |[[File:Beholder Badge.png|50px]]
 |Complete Community Goal #1 during [[Special events#Halloween 2026|Halloween 2026]]
 |Complete Community Goal #2 during Halloween 2026
+|-
+|Doom Sleigher
+|[[File:Doom Sleigher Badge.png|50px]]
+|Complete Community Goal #1 during [[Special events#Holiday 2026|Holiday 2026]]
+|Complete Community Goal #2 during Holiday 2026
 |}
 
 ====Twitch Drops====
@@ -535,6 +546,12 @@ Special badges are assigned to certain members of the community either through m
 |Complete the 'Artist's Retreat' challenge on the Event Board
 | -
 |-
+|Unknown Artist
+|<!--[[File:Unknown-artist-id-card.png|220px]]-->
+| -
+|Complete the 'Edgefield Encore' challenge on the Event Board
+| -
+|-
 |Moneybags
 |[[File:Moneybags-id-card.png|220px]]
 | -
@@ -688,6 +705,12 @@ Special badges are assigned to certain members of the community either through m
 |[[File:Beholder-foil-id-card.gif|220px]]
 |Complete Community Goal #1 during Halloween 2026
 |Complete Community Goal #2 during Halloween 2026
+|-
+|Doom Sleigher
+|<!--[[File:Doom-sleigher-id-card.png|220px]]-->
+|<!--[[File:Doom-sleigher-foil-id-card.gif|220px]]-->
+|Complete Community Goal #1 during Holiday 2026
+|Complete Community Goal #2 during Holiday 2026
 |}
 
 ===Twitch Drops===
@@ -885,6 +908,9 @@ File:Ghost Huntin' Director ID Card -New.png|220px|Director ID Card with old bac
 |-
 ![[0.19.1.0]]
 |Added Beholder role.
+|-
+![[0.21.0]]
+|Added Unknown Artist and Doom Sleigher roles.
 |}
 [[Category:Gameplay]]
 [[fr:Carte d'identité]]

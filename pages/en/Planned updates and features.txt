@@ -1,7 +1,7 @@
 # Planned updates and features
-# revid 25445  2026-12-01T15:37:33Z  by Darkhooper
-# 备注: Player Character Visual Update merged with Edgefield Rework
-# sha256 1fd37180bb8278438728a59d61791d37ad7e9e70cbef61f501a7e10752d20985  bytes 2614
+# revid 25587  2026-12-09T01:10:10Z  by Darkhooper
+# 备注: Edgefield Rework released
+# sha256 15bfc40cd757c53e814632ee38d922fd0a28d6dcefdc962e476b41be282117c0  bytes 2357
 # 源: https://phasmophobia.fandom.com/api.php
 
 [[File:PhasmophobiaRoadmap2026-2.jpg|thumb|The updated 2026 ''Phasmophobia'' roadmap.]]
@@ -10,10 +10,6 @@ This page lists '''planned updates and features''' to the game that have been an
 A more extensive list of planned updates and features can be found on the [https://trello.com/b/9QrnqQ1j/phasmophobia Trello page].
 
 ==Future updates==
-===2026===
-====Edgefield Rework====
-Planned for 8 December 2026, this update will bring a reworked [[42 Edgefield Road]], improve [[Player|character]] models, and provide 50 additional [[Cosmetics|cosmetic]] options. The [[shop]] UI will also be improved.
-
 ===2027===
 ====Phasmophobia 1.0====
 Expected for release in the second half of 2027, the Phasmophobia 1.0 update, originally called the Horror 2.0 update, is planned to be the full release of the game and the end of its early access. It will mainly focus on existing mechanics related to the [[ghost]] such as [[hunt]]s, [[ghost event]]s, [[interaction]]s, and will update the game's lore.

@@ -1,7 +1,7 @@
 # Kinetic Games
-# revid 25067  2026-10-07T11:53:38Z  by Darkhooper
-# 备注: new KG members
-# sha256 4f8237a6d6cd4f24eb5a6e997ec26a406dfc9ad542b9f8f04cb98326baae4a5b  bytes 8524
+# revid 25574  2026-12-08T21:51:38Z  by Darkhooper
+# 备注: new members
+# sha256 e39c9e1c5ae5da08f72beb0a7663dd510ba9d46467e3620401384b3de5d3e01d  bytes 9005
 # 源: https://phasmophobia.fandom.com/api.php
 
 {{Infobox Studio
@@ -16,11 +16,12 @@
 }}'''Kinetic Games''' is a British indie game studio based in Southampton, UK. The studio is dedicated to crafting distinctive, genre-defining experiences, and has created the 4-player co-op horror game ''[[Phasmophobia]]''.
 
 ==Members==
-Kinetic Games currently has 60 members:
+Kinetic Games currently has 66 members:
 <div style="-moz-column-count:2; -webkit-column-count:2; column-count:2;">
 *Daniel Knight (Dknighter) - CEO & Game Director
 
-*Pete Johnson - Development Director
+*Mark Simmons - Development Director
+*Pete Johnson - Production Manager
 *Ryan Wolfe (Wolfe) - Senior Producer
 *Hannah Wrigley - Associate Producer
 
@@ -34,7 +35,9 @@ Kinetic Games currently has 60 members:
 *Paulina Melon (Paulina) - Programmer
 *Stephen Arnold - Multiplayer Programmer
 *Ashley Stanley-Webb - Junior Programmer
+*Ben Leach - Junior Programmer
 *Billy Barber - Junior Programmer
+*Daniel Lord - Technical Artist
 
 *Corey J. Dixon (cjdxn) - Art Director
 *Jack Skinner (Skinner) - Art Lead
@@ -49,6 +52,7 @@ Kinetic Games currently has 60 members:
 *Alona Stupak - Character Artist
 *Ethan Lewis (Ethan) - Character Artist
 *Tadas Sadauskas - Character Artist
+*Joe James-Rikona - Senior Gameplay Animator
 
 *Oli Grant (oli) - Senior Audio Lead
 *Christina Stanley-Webb (Christina) - Sound Designer
@@ -67,6 +71,7 @@ Kinetic Games currently has 60 members:
 *Talisha Mahmood - QA
 *Aaron McGee - Junior QA
 *Alfie Manning - Junior QA
+*Ben Jackson - Junior QA
 *Jess Gardner - Junior QA
 *Jessica Hudson - Junior QA
 *Niall Selby - Junior QA
@@ -78,6 +83,7 @@ Kinetic Games currently has 60 members:
 *Imogen Beckhelling (Immy) - Lead Marketing Manager
 
 *Rebecca Knight (Becca) - Player Experience Lead
+*Katie Little - Player Experience Specialist
 *Mark Smyth - Player Experience Specialist
 
 *Eren Mustafa - Head of Finance and Operations
@@ -167,7 +173,7 @@ On 8 January 2026, Kinetic Games has announced the launch of '''Kinetic Publishi
 *Liam Evans as a Marketing Artist
 *Mark Smyth as a Player Experience Specialist
 *Imogen Beckhelling (Immy) as the Lead Marketing Manager
-*Pete Johnson as a Development Director
+*Pete Johnson as a Development Director, later became a Production Manager
 *Veronique Lacloche as an Environment Artist
 *Tadas Sadauskas as a Character Artist
 *Charlie Hutchinson as a Senior Level Designer
@@ -194,6 +200,12 @@ On 8 January 2026, Kinetic Games has announced the launch of '''Kinetic Publishi
 *Jess Gardner as a Junior QA
 *Jessica Hudson as a Junior QA
 *Maddison Austin as a HR Operations Assistant
+*Mark Simmons as a Development Director
+*Ben Leach as a Junior Programmer
+*Daniel Lord as a Technical Artist
+*Joe James-Rikona as a Senior Gameplay Animator
+*Ben Jackson as a Junior QA
+*Katie Little as a Player Experience Specialist
 |}
 
 ==References==

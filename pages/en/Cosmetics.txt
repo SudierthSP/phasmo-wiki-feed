@@ -1,7 +1,7 @@
 # Cosmetics
-# revid 25561  2026-12-08T18:21:16Z  by Darkhooper
-# 备注: new cosmetics
-# sha256 4f1aa16013e5dc8af2b21d3562b44100b077aa39edac26eff9d9d16f939c9db6  bytes 34781
+# revid 25575  2026-12-08T21:59:37Z  by Darkhooper
+# 备注: order
+# sha256 13a1ba313e4823857f07f69bac70d413dc35c8f78be83d65a26b502ca4a52aaf  bytes 34781
 # 源: https://phasmophobia.fandom.com/api.php
 
 '''Cosmetics''' allow players to customize their [[Player#Player models|character model]].
@@ -515,15 +515,15 @@ Cosmetics can be purchased with [[money]] and equipped from the [[Shop]]'s Custo
 |
 |Watching a ''Phasmophobia'' stream for 2 hours between 8 October 2026 and 15 October 2026<br>'''(Twitch Drop)'''
 |-
-|[[File:Sweater WJ26.png|100px]]<br>Festive Sweater
-| -
-|
-|Watching a ''Phasmophobia'' stream for 2 hours between 8 December 2026 and 15 December 2026<br>'''(Twitch Drop)'''
-|-
 |[[File:T-Shirt WJ26.png|100px]]<br>Winter's Jest 2026 T-Shirt
 | -
 |
 |Complete Personal Goal #1 of the [[Special events#Holiday 2026|Holiday 2026 event]]
+|-
+|[[File:Sweater WJ26.png|100px]]<br>Festive Sweater
+| -
+|
+|Watching a ''Phasmophobia'' stream for 2 hours between 8 December 2026 and 15 December 2026<br>'''(Twitch Drop)'''
 |}
 
 ===Pants===

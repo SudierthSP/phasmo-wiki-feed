@@ -1,6 +1,6 @@
 {
   "fmt": 2,
-  "updated": "2026-12-08T20:43:19.443Z",
+  "updated": "2026-12-09T05:05:25.517Z",
   "api": "https://phasmophobia.fandom.com/api.php",
   "pageCount": 382,
   "redirectCount": 57,
@@ -306,8 +306,8 @@
       "redirect": false
     },
     "42 Edgefield Road": {
-      "revid": 25565,
-      "ts": "2026-12-08T20:24:09Z",
+      "revid": 25604,
+      "ts": "2026-12-09T03:53:20Z",
       "redirect": false
     },
     "Bleasdale Farmhouse": {
@@ -406,8 +406,8 @@
       "redirect": true
     },
     "Kinetic Games": {
-      "revid": 25067,
-      "ts": "2026-10-07T11:53:38Z",
+      "revid": 25574,
+      "ts": "2026-12-08T21:51:38Z",
       "redirect": false
     },
     "Dirty water": {
@@ -786,8 +786,8 @@
       "redirect": false
     },
     "Planned updates and features": {
-      "revid": 25445,
-      "ts": "2026-12-01T15:37:33Z",
+      "revid": 25587,
+      "ts": "2026-12-09T01:10:10Z",
       "redirect": false
     },
     "The Mimic": {
@@ -1141,8 +1141,8 @@
       "redirect": false
     },
     "ID Card": {
-      "revid": 25312,
-      "ts": "2026-11-19T20:19:07Z",
+      "revid": 25578,
+      "ts": "2026-12-08T22:18:35Z",
       "redirect": false
     },
     "Smudge sticks": {
@@ -1816,8 +1816,8 @@
       "redirect": false
     },
     "Cosmetics": {
-      "revid": 25561,
-      "ts": "2026-12-08T18:21:16Z",
+      "revid": 25575,
+      "ts": "2026-12-08T21:59:37Z",
       "redirect": false
     },
     "Watch": {
