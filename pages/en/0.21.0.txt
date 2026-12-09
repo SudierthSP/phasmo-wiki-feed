@@ -1,7 +1,7 @@
 # 0.21.0
-# revid 25458  2026-12-08T13:58:04Z  by Darkhooper
-# 备注: updated patch notes
-# sha256 0d11875049915d1cfa3ab13a893a0aee4169b0a06dc44378416da4ef871b8a7d  bytes 9698
+# revid 25605  2026-12-09T17:27:10Z  by Darkhooper
+# 备注: next version
+# sha256 5a3b652ec422cd36fb99b7455a333d2a64ab1571058a3f999596eae17d2f3d44  bytes 9710
 # 源: https://phasmophobia.fandom.com/api.php
 
 {{Infobox Version
@@ -10,7 +10,7 @@
 | release_date=7 December 2026 (Official Partners early access)<br>8 December 2026 (public release)
 | previous_major_version=[[0.20.0]]
 | previous_minor_version=
-| next_minor_version=
+| next_minor_version=[[0.21.0.1]]
 | next_major_version=
 }}'''0.21.0''', also known as the '''Edgefield Rework''' update, is a major update released on 8 December 2026.<ref>[https://www.kineticgames.co.uk/news/phasmophobia-v02100-december-update-patch-notes ''Phasmophobia v0.21.0.0 - December Update Patch Notes''. 8 December 2026.]</ref><ref group="note">Official Kinetic Games Partners were given early access keys on 7 December 2026.</ref> This update brings the rework for [[42 Edgefield Road]] and adds new [[cosmetics]].
 

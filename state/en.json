@@ -1,8 +1,8 @@
 {
   "fmt": 2,
-  "updated": "2026-12-09T05:05:25.517Z",
+  "updated": "2026-12-09T18:54:33.392Z",
   "api": "https://phasmophobia.fandom.com/api.php",
-  "pageCount": 382,
+  "pageCount": 383,
   "redirectCount": 57,
   "pages": {
     "Main Page": {
@@ -1911,8 +1911,13 @@
       "redirect": false
     },
     "0.21.0": {
-      "revid": 25458,
-      "ts": "2026-12-08T13:58:04Z",
+      "revid": 25605,
+      "ts": "2026-12-09T17:27:10Z",
+      "redirect": false
+    },
+    "0.21.0.1": {
+      "revid": 25607,
+      "ts": "2026-12-09T17:35:23Z",
       "redirect": false
     }
   }

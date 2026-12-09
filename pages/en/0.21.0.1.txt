@@ -1,0 +1,25 @@
+# 0.21.0.1
+# revid 25607  2026-12-09T17:35:23Z  by Darkhooper
+# 备注: new version
+# sha256 ab8c0beeb4ea7d5980038ebbdcde174f426fee661f66ff291b387b7e7d6b618a  bytes 783
+# 源: https://phasmophobia.fandom.com/api.php
+
+{{Infobox Version
+| release_date=9 December 2026
+| previous_major_version=[[0.21.0]]
+| previous_minor_version=
+| next_minor_version=
+| next_major_version=
+}}'''0.21.0.1''' is a minor hotfix released on 9 December 2026.<ref>[https://kineticgames.co.uk/news/phasmophobia-hotfix-v0.21.0.1 ''Phasmophobia - Hotfix v0.21.0.1''. 9 December 2026.]</ref> It fixes three issues.
+
+==Fixes==
+*Fixed an issue on Xbox where FPS was lower than intended.
+*Fixed an issue where players would gain 0 Event points if the 'maps event toggle' was turned off in multiplayer.
+*Fixed a black screen issue affecting Steam players with Eye Adaption enabled on graphics cards that do not support DirectX 11.1.
+
+==References==
+{{Reflist}}
+{{VersionNav}}
+[[Category:Development]]
+[[fr:0.21.0.1]]
+[[ru:0.21.0.1]]

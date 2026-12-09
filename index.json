@@ -1,7 +1,7 @@
 {
-  "generated": "2026-12-09T05:05:25.168Z",
+  "generated": "2026-12-09T18:54:33.087Z",
   "counts": {
-    "en": 325,
+    "en": 326,
     "zh": 289
   },
   "langs": {
@@ -2277,9 +2277,16 @@
       {
         "t": "0.21.0",
         "f": "pages/en/0.21.0.txt",
-        "b": 9922,
-        "r": 25458,
+        "b": 9927,
+        "r": 25605,
         "x": "{{Infobox Version | image1=0.21.0.png | official_name=Edgefield Rework | release_date=7 December 2026 (Official Partners early access)<br>8 December 2026 (public release) | previous_major_version=[[0.20.0]] | previous_mi"
+      },
+      {
+        "t": "0.21.0.1",
+        "f": "pages/en/0.21.0.1.txt",
+        "b": 1000,
+        "r": 25607,
+        "x": "{{Infobox Version | release_date=9 December 2026 | previous_major_version=[[0.21.0]] | previous_minor_version= | next_minor_version= | next_major_version= }}'''0.21.0.1''' is a minor hotfix released on 9 December 2026.<r"
       }
     ],
     "zh": [
