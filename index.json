@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-09T18:54:33.087Z",
+  "generated": "2026-12-10T07:59:29.380Z",
   "counts": {
     "en": 326,
     "zh": 289
@@ -9,8 +9,8 @@
       {
         "t": "Main Page",
         "f": "pages/en/Main Page.txt",
-        "b": 6195,
-        "r": 24618,
+        "b": 6224,
+        "r": 25645,
         "x": "<mainpage-leftcolumn-start /> <div style=\"text-align:center; font-family:'October Crow'; font-size:15px\">Welcome to</div> <div style=\"text-align:center; font-family:'October Crow'; font-size:100px\">Phasmopedia</div> <div"
       },
       {
@@ -408,8 +408,8 @@
       {
         "t": "42 Edgefield Road",
         "f": "pages/en/42 Edgefield Road.txt",
-        "b": 4968,
-        "r": 25604,
+        "b": 5326,
+        "r": 25641,
         "x": "{{Location |img=Edgefield first floor hallway.png |imgcaption=A view from the first floor hallway. |mapsize=Small |unlocklevel=2 |floors=3 |rooms=17 (Total) *2F: 8 *1F: 7 *B: 2 |exits=2 |faucets=4 |videofeeds=1 |keys=Fro"
       },
       {
@@ -709,8 +709,8 @@
       {
         "t": "Toy",
         "f": "pages/en/Toy.txt",
-        "b": 3164,
-        "r": 25158,
+        "b": 3168,
+        "r": 25640,
         "x": "'''Toys''' are props which the [[ghost]] can interact with. ==Mechanics== [[File:Teddy Bear.png|right|120x120px|thumb|A Teddy bear in [[Sunny Meadows Mental Institution|Sunny Meadows]].]] ;Teddy bears When a ghost [[Inte"
       },
       {
@@ -1038,8 +1038,8 @@
       {
         "t": "Cursed Possession",
         "f": "pages/en/Cursed Possession.txt",
-        "b": 4587,
-        "r": 22758,
+        "b": 4619,
+        "r": 25642,
         "x": "'''Cursed possessions''' are a group of seven powerful, supernatural items that are used to directly interface with the ghost. They can make the ghost appear or provide information, generally at the cost of [[sanity]]. T"
       },
       {
@@ -1927,8 +1927,8 @@
       {
         "t": "Mannequin",
         "f": "pages/en/Mannequin.txt",
-        "b": 2813,
-        "r": 25159,
+        "b": 2549,
+        "r": 25643,
         "x": "'''Mannequins''' are props that the [[ghost]] can interact with. They are most commonly found in garages and basements. ==Mechanics== Players cannot interact with or move dress forms/mannequins in any way. ;Dress Form Dr"
       },
       {
@@ -1941,8 +1941,8 @@
       {
         "t": "Media",
         "f": "pages/en/Media.txt",
-        "b": 10117,
-        "r": 25201,
+        "b": 10339,
+        "r": 25638,
         "x": "During the investigation, players can record '''media''' for additional money and experience rewards. Recorded media can be seen in the Media tab in the [[journal]]. ==Mechanics== During a [[contract]], when a subject of"
       },
       {
@@ -2144,8 +2144,8 @@
       {
         "t": "Cosmetics",
         "f": "pages/en/Cosmetics.txt",
-        "b": 34995,
-        "r": 25575,
+        "b": 29974,
+        "r": 25639,
         "x": "'''Cosmetics''' allow players to customize their [[Player#Player models|character model]]. Cosmetics can be purchased with [[money]] and equipped from the [[Shop]]'s Customization tab. They serve no actual gameplay purpo"
       },
       {

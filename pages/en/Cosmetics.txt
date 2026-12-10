@@ -1,7 +1,7 @@
 # Cosmetics
-# revid 25575  2026-12-08T21:59:37Z  by Darkhooper
-# 备注: order
-# sha256 13a1ba313e4823857f07f69bac70d413dc35c8f78be83d65a26b502ca4a52aaf  bytes 34781
+# revid 25639  2026-12-10T05:21:32Z  by Darkhooper
+# 备注: adjusted price for accessories and piercings
+# sha256 e27297de1a7273385c933e990208c8a2b3ba1f1db2936941afe0eac1b0d2ac04  bytes 29721
 # 源: https://phasmophobia.fandom.com/api.php
 
 '''Cosmetics''' allow players to customize their [[Player#Player models|character model]].
@@ -17,62 +17,62 @@ Cosmetics can be purchased with [[money]] and equipped from the [[Shop]]'s Custo
 !Requirements
 |-
 |[[File:Male1 Hair.png|100px]]<br>High Taper Fade<br>'''(Amir Kelly)'''
-|<div style="background:#171717;">#171717</div><br><div style="background:#b99c43;">#b99c43</div><br><div style="background:#55290f;">#55290f</div><br><div style="background:#b36731;">#b36731</div><br><div style="background:#6e6e6e;">#6e6e6e</div>
+|{{Colorbox|171717}}{{Colorbox|b99c43}}{{Colorbox|55290f}}{{Colorbox|b36731}}{{Colorbox|6e6e6e}}
 |A taper fade with buzz cut.
 | -
 |-
 |[[File:Male2 Hair.png|100px]]<br>Soft Layered Cut<br>'''(Nic Karlsen)'''
-|<div style="background:#171717;">#171717</div><br><div style="background:#b99c43;">#b99c43</div><br><div style="background:#55290f;">#55290f</div><br><div style="background:#b36731;">#b36731</div><br><div style="background:#6e6e6e;">#6e6e6e</div>
+|{{Colorbox|171717}}{{Colorbox|b99c43}}{{Colorbox|55290f}}{{Colorbox|b36731}}{{Colorbox|6e6e6e}}
 |A medium cut hairstyle with soft layers.
 | -
 |-
 |[[File:Male3 Hair.png|100px]]<br>Classic Slick Black<br>'''(Vince Ravenhill)'''
-|<div style="background:#171717;">#171717</div><br><div style="background:#b99c43;">#b99c43</div><br><div style="background:#55290f;">#55290f</div><br><div style="background:#b36731;">#b36731</div><br><div style="background:#6e6e6e;">#6e6e6e</div>
+|{{Colorbox|171717}}{{Colorbox|b99c43}}{{Colorbox|55290f}}{{Colorbox|b36731}}{{Colorbox|6e6e6e}}
 |A classic slick back hairstyle.
 | -
 |-
 |[[File:Male4 Hair.png|100px]]<br>Layered Shaggy Cut<br>'''(Robin Byrne)'''
-|<div style="background:#171717;">#171717</div><br><div style="background:#b99c43;">#b99c43</div><br><div style="background:#55290f;">#55290f</div><br><div style="background:#b36731;">#b36731</div><br><div style="background:#6e6e6e;">#6e6e6e</div>
+|{{Colorbox|171717}}{{Colorbox|b99c43}}{{Colorbox|55290f}}{{Colorbox|b36731}}{{Colorbox|6e6e6e}}
 |A layered shaggy hairstyle with bangs.
 | -
 |-
 |[[File:Male5 Hair.png|100px]]<br>Buzz Cut Grade 0<br>'''(Bryce Noble)'''
-|<div style="background:#171717;">#171717</div><br><div style="background:#b99c43;">#b99c43</div><br><div style="background:#55290f;">#55290f</div><br><div style="background:#b36731;">#b36731</div><br><div style="background:#6e6e6e;">#6e6e6e</div>
+|{{Colorbox|171717}}{{Colorbox|d0b76c}}{{Colorbox|6e5240}}{{Colorbox|934f25}}{{Colorbox|565656}}
 |A very, very close shave.
 | -
 |-
 |[[File:Male6 Hair.png|100px]]<br>Modern Slick Black<br>'''(Dustin Park)'''
-|<div style="background:#171717;">#171717</div><br><div style="background:#b99c43;">#b99c43</div><br><div style="background:#55290f;">#55290f</div><br><div style="background:#b36731;">#b36731</div><br><div style="background:#6e6e6e;">#6e6e6e</div>
+|{{Colorbox|171717}}{{Colorbox|b99c43}}{{Colorbox|55290f}}{{Colorbox|b36731}}{{Colorbox|6e6e6e}}
 |A modern slick back hairstyle.
 | -
 |-
 |[[File:Female1 Hair.png|100px]]<br>Side-part Twist Out<br>'''(Winona Fields)'''
-|<div style="background:#171717;">#171717</div><br><div style="background:#b99c43;">#b99c43</div><br><div style="background:#55290f;">#55290f</div><br><div style="background:#b36731;">#b36731</div><br><div style="background:#6e6e6e;">#6e6e6e</div>
+|{{Colorbox|171717}}{{Colorbox|b99c43}}{{Colorbox|55290f}}{{Colorbox|b36731}}{{Colorbox|6e6e6e}}
 |A side-parted twist out hairstyle.
 | -
 |-
 |[[File:Female2 Hair.png|100px]]<br>Side Swept Bangs<br>'''(Kira Calçada)'''
-|<div style="background:#171717;">#171717</div><br><div style="background:#b99c43;">#b99c43</div><br><div style="background:#55290f;">#55290f</div><br><div style="background:#b36731;">#b36731</div><br><div style="background:#6e6e6e;">#6e6e6e</div>
+|{{Colorbox|171717}}{{Colorbox|b99c43}}{{Colorbox|55290f}}{{Colorbox|b36731}}{{Colorbox|6e6e6e}}
 |A shoulder-length hairstyle with side swept bangs.
 | -
 |-
 |[[File:Female3 Hair.png|100px]]<br>Low Braid<br>'''(Grace Xu)'''
-|<div style="background:#171717;">#171717</div><br><div style="background:#b99c43;">#b99c43</div><br><div style="background:#55290f;">#55290f</div><br><div style="background:#b36731;">#b36731</div><br><div style="background:#6e6e6e;">#6e6e6e</div>
+|{{Colorbox|171717}}{{Colorbox|b99c43}}{{Colorbox|55290f}}{{Colorbox|b36731}}{{Colorbox|6e6e6e}}
 |A low braided hairstyle.
 | -
 |-
 |[[File:Female4 Hair.png|100px]]<br>Cropped Bob<br>'''(Evie Petrova)'''
-|<div style="background:#171717;">#171717</div><br><div style="background:#b99c43;">#b99c43</div><br><div style="background:#55290f;">#55290f</div><br><div style="background:#b36731;">#b36731</div><br><div style="background:#6e6e6e;">#6e6e6e</div>
+|{{Colorbox|171717}}{{Colorbox|b99c43}}{{Colorbox|55290f}}{{Colorbox|b36731}}{{Colorbox|6e6e6e}}
 |A cropped bob hairstyle.
 | -
 |-
 |[[File:Female5 Hair.png|100px]]<br>Tousled Long Bob<br>'''(Meg Marrs)'''
-|<div style="background:#000000;">#000000</div><br><div style="background:#b99c43;">#b99c43</div><br><div style="background:#55290f;">#55290f</div><br><div style="background:#b36731;">#b36731</div><br><div style="background:#6e6e6e;">#6e6e6e</div>
+|{{Colorbox|000000}}{{Colorbox|b99c43}}{{Colorbox|55290f}}{{Colorbox|b36731}}{{Colorbox|6e6e6e}}
 |A slightly tousled long bob hairstyle.
 | -
 |-
 |[[File:Female6 Hair.png|100px]]<br>Tuckled Back Bob<br>'''(Zara Doshi)'''
-|<div style="background:#171717;">#171717</div><br><div style="background:#b99c43;">#b99c43</div><br><div style="background:#55290f;">#55290f</div><br><div style="background:#b36731;">#b36731</div><br><div style="background:#6e6e6e;">#6e6e6e</div>
+|{{Colorbox|171717}}{{Colorbox|b99c43}}{{Colorbox|55290f}}{{Colorbox|b36731}}{{Colorbox|6e6e6e}}
 |A middle-parted hairstyle tucked behind the ears.
 | -
 |}
@@ -85,7 +85,7 @@ Cosmetics can be purchased with [[money]] and equipped from the [[Shop]]'s Custo
 !Requirements
 |-
 |[[File:Male5 Facial Hair.png|100px]]<br>Medium Beard
-|<div style="background:#171717;">#171717</div><br><div style="background:#b99c43;">#b99c43</div><br><div style="background:#55290f;">#55290f</div><br><div style="background:#b36731;">#b36731</div><br><div style="background:#6e6e6e;">#6e6e6e</div>
+|{{Colorbox|171818}}{{Colorbox|bda64d}}{{Colorbox|582b12}}{{Colorbox|b56b2c}}{{Colorbox|656564}}
 |A full beard with trimmed sides.
 | -
 |}
@@ -98,44 +98,44 @@ Cosmetics can be purchased with [[money]] and equipped from the [[Shop]]'s Custo
 !Requirements
 |-
 |[[File:Earring Plug.png|100px]]<br>Plug Ear Piercing
-|<div style="background:#855a2b;">#855a2b</div><br><div style="background:#d4d4d4;">#d4d4d4</div><br><div style="background:#0b0b0b;">#0b0b0b</div>
+|{{Colorbox|855a2b}}{{Colorbox|d6d6d6}}{{Colorbox|020202}}
 |An everyday plug piercing.
-|$2,500
+|$500
 |-
 |[[File:Earring Ring.png|100px]]<br>Hoop Ear Piercing
-|<div style="background:#d3a721;">#d3a721</div><br><div style="background:#dc815f;">#dc815f</div><br><div style="background:#d4d4d4;">#d4d4d4</div><br><div style="background:#0b0b0b;">#0b0b0b</div>
+|{{Colorbox|d9bd40}}{{Colorbox|dd9b72}}{{Colorbox|d6d6d6}}{{Colorbox|020202}}
 |A classic hoop piercing.
-|$2,500
+|$500
 |-
 |[[File:Earring Stud.png|100px]]<br>Stud Ear Piercing
-|<div style="background:#d3a721;">#d3a721</div><br><div style="background:#dc815f;">#dc815f</div><br><div style="background:#d4d4d4;">#d4d4d4</div><br><div style="background:#0b0b0b;">#0b0b0b</div>
+|{{Colorbox|d9bd40}}{{Colorbox|dd9b72}}{{Colorbox|d6d6d6}}{{Colorbox|020202}}
 |A standard stud piercing.
-|$2,500
+|$500
 |-
 |[[File:Eyebrow Ring.png|100px]]<br>Ring Brow Piercing
-|<div style="background:#d3a721;">#d3a721</div><br><div style="background:#dc815f;">#dc815f</div><br><div style="background:#d4d4d4;">#d4d4d4</div><br><div style="background:#0b0b0b;">#0b0b0b</div>
+|{{Colorbox|d9bd40}}{{Colorbox|dd9b72}}{{Colorbox|d6d6d6}}{{Colorbox|020202}}
 |Raise some brows with this ring piercing.
-|$2,500
+|$500
 |-
 |[[File:Eyebrow Stud.png|100px]]<br>Barbell Brow Piercing
-|<div style="background:#d3a721;">#d3a721</div><br><div style="background:#dc815f;">#dc815f</div><br><div style="background:#d4d4d4;">#d4d4d4</div><br><div style="background:#0b0b0b;">#0b0b0b</div>
+|{{Colorbox|d9bd40}}{{Colorbox|dd9b72}}{{Colorbox|d6d6d6}}{{Colorbox|020202}}
 |Raise the bar with this barbell piercing.
-|$2,500
+|$500
 |-
 |[[File:Lip Stud.png|100px]]<br>Stud Lip Piercing
-|<div style="background:#d3a721;">#d3a721</div><br><div style="background:#dc815f;">#dc815f</div><br><div style="background:#d4d4d4;">#d4d4d4</div><br><div style="background:#0b0b0b;">#0b0b0b</div>
+|{{Colorbox|d9bd40}}{{Colorbox|dd9b72}}{{Colorbox|d6d6d6}}{{Colorbox|020202}}
 |Embody the 'cool' Investigator with a lip piercing.
-|$2,500
+|$500
 |-
 |[[File:Nose Ring.png|100px]]<br>Ring Nose Piercing
-|<div style="background:#d3a721;">#d3a721</div><br><div style="background:#dc815f;">#dc815f</div><br><div style="background:#d4d4d4;">#d4d4d4</div><br><div style="background:#0b0b0b;">#0b0b0b</div>
+|{{Colorbox|d9bd40}}{{Colorbox|dd9b72}}{{Colorbox|d6d6d6}}{{Colorbox|020202}}
 |Show those ghosts your sense of style with a nose piercing... or two!
-|$2,500
+|$500
 |-
 |[[File:Nose Stud.png|100px]]<br>Stud Nose Piercing
-|<div style="background:#d3a721;">#d3a721</div><br><div style="background:#dc815f;">#dc815f</div><br><div style="background:#d4d4d4;">#d4d4d4</div><br><div style="background:#0b0b0b;">#0b0b0b</div>
+|{{Colorbox|d9bd40}}{{Colorbox|dd9b72}}{{Colorbox|d6d6d6}}{{Colorbox|020202}}
 |Add this for a small but impactful addition to your style!
-|$2,500
+|$500
 |}
 
 ===Accessories===
@@ -148,68 +148,67 @@ Cosmetics can be purchased with [[money]] and equipped from the [[Shop]]'s Custo
 |[[File:Solid Glasses.png|100px]]<br>Full-rimmed Square Glasses
 | -
 |Brings everything into focus.
-|$5,000
+|$500
 |-
 |[[File:Horn Rimmed Glasses.png|100px]]<br>Semi-rimless Rounded Glasses
 | -
 |Glasses with a practical style.
-|$5,000
+|$500
 |-
 |[[File:Round Glasses.png|100px]]<br>Slim-framed Round Glasses
 | -
 |Glasses with a studious style.
-|$5,000
+|$500
 |-
 |[[File:Round Glasses 2.png|100px]]<br>Slim-framed Aviator Glasses
 | -
 |Glasses with a classic style.
-|$5,000
+|$500
 |-
 |[[File:Ring 1 Gold.png|100px]]<br>Plain Band
-|<div style="background:#d3a721;">#d3a721</div><br><div style="background:#dc815f;">#dc815f</div><br><div style="background:#d4d4d4;">#d4d4d4</div><br><div style="background:#0b0b0b;">#0b0b0b</div>
+|{{Colorbox|d3a721}}{{Colorbox|dc815f}}{{Colorbox|d4d4d4}}{{Colorbox|0a0a0a}}
 |A clean, minimalist band.
-|$2,500
+|$500
 |-
 |[[File:Ring 2 gold.png|100px]]<br>Emerald Ring
-|<div style="background:#d3a721;">#d3a721</div><br><div style="background:#dc815f;">#dc815f</div><br><div style="background:#d4d4d4;">#d4d4d4</div><br><div style="background:#0b0b0b;">#0b0b0b</div>
+|{{Colorbox|d3a721}}{{Colorbox|dc815f}}{{Colorbox|d4d4d4}}{{Colorbox|0a0a0a}}
 |A plain band, set with a square-cut emerald.
-|$2,500
+|$500
 |-
 |[[File:Ring 3 gold.png|100px]]<br>Ruby Ring
-|<div style="background:#d3a721;">#d3a721</div><br><div style="background:#dc815f;">#dc815f</div><br><div style="background:#d4d4d4;">#d4d4d4</div><br><div style="background:#0b0b0b;">#0b0b0b</div>
+|{{Colorbox|d3a721}}{{Colorbox|dc815f}}{{Colorbox|d4d4d4}}{{Colorbox|0a0a0a}}
 |A plain band, set with an oval-cut ruby.
-|$2,500
+|$500
 |-
 |[[File:Ring 4 gold.png|100px]]<br>Celtic Band
-|<div style="background:#d3a721;">#d3a721</div><br><div style="background:#dc815f;">#dc815f</div><br><div style="background:#d4d4d4;">#d4d4d4</div><br><div style="background:#0b0b0b;">#0b0b0b</div>
+|{{Colorbox|d3a721}}{{Colorbox|dc815f}}{{Colorbox|d4d4d4}}{{Colorbox|0a0a0a}}
 |A classic band engraved with an ornate Celtic knot.
-|$2,500
+|$500
 |-
 |[[File:Ring braid gold.png|100px]]<br>Braided Band
-|<div style="background:#d3a721;">#d3a721</div><br><div style="background:#dc815f;">#dc815f</div><br><div style="background:#d4d4d4;">#d4d4d4</div><br><div style="background:#0b0b0b;">#0b0b0b</div>
+|{{Colorbox|d3a721}}{{Colorbox|dc815f}}{{Colorbox|d4d4d4}}{{Colorbox|0a0a0a}}
 |A refined ring with twisted design.
-|$2,500
+|$500
 |-
 |[[File:Ring flower gold.png|100px]]<br>Leaf Motif Ring
-|<div style="background:#d3a721;">#d3a721</div><br><div style="background:#dc815f;">#dc815f</div><br><div style="background:#d4d4d4;">#d4d4d4</div><br><div style="background:#0b0b0b;">#0b0b0b</div>
+|{{Colorbox|d3a721}}{{Colorbox|dc815f}}{{Colorbox|d4d4d4}}{{Colorbox|0a0a0a}}
 |A delicate ring with an oak leaf motif.
-|$2,500
+|$500
 |-
 |[[File:Ring knot gold.png|100px]]<br>Curved Bypass Ring
-|<div style="background:#d3a721;">#d3a721</div><br><div style="background:#dc815f;">#dc815f</div><br><div style="background:#d4d4d4;">#d4d4d4</div><br><div style="background:#0b0b0b;">#0b0b0b</div>
+|{{Colorbox|d3a721}}{{Colorbox|dc815f}}{{Colorbox|d4d4d4}}{{Colorbox|0a0a0a}}
 |A thin band with looping edges.
-|$2,500
+|$500
 |-
 |[[File:Ring snake gold.png|100px]]<br>Wavy Band
-|<div style="background:#d3a721;">#d3a721</div><br><div style="background:#dc815f;">#dc815f</div><br><div style="background:#d4d4d4;">#d4d4d4</div><br><div style="background:#0b0b0b;">#0b0b0b</div>
+|{{Colorbox|d3a721}}{{Colorbox|dc815f}}{{Colorbox|d4d4d4}}{{Colorbox|0a0a0a}}
 |A whimsical ring with a subtle wavy shape and light texture across the surface.
-|$2,500
+|$500
 |-
-|[[File:Firefly Necklace.png|50px]]<br>Cursed Hollow 2026 Necklace
+|[[File:Firefly Necklace.png|100px]]<br>Cursed Hollow 2026 Necklace
 | -
 |
-|$2,500
-----+ Complete Personal Goal #1 of the [[Special events#Easter 2026|Easter 2026 event]]
+|Complete Personal Goal #1 of the [[Special events#Easter 2026|Easter 2026 event]]
 |}
 
 ===Hats===
@@ -220,7 +219,7 @@ Cosmetics can be purchased with [[money]] and equipped from the [[Shop]]'s Custo
 !Requirements
 |-
 |[[File:GHD Hat.png|100px]]<br>GHD Cap
-|<div style="background:#1e2e53;">#1e2e53</div><br><div style="background:#000000;">#000000</div><br><div style="background:#dedede;">#dedede</div><br><div style="background:#deca43;">#deca43</div>
+|{{Colorbox|1e2e53}}{{Colorbox|000000}}{{Colorbox|dedede}}{{Colorbox|deca43}}
 |There's no such thing as a bad hair day once you've got a cap.
 | -
 |-
@@ -240,57 +239,57 @@ Cosmetics can be purchased with [[money]] and equipped from the [[Shop]]'s Custo
 |Watching a ''Phasmophobia'' stream for 2 hours between 14 August 2026 and 16 August 2026 or for 1 hour on 17 August 2026<br>'''(Twitch Drop)'''
 |-
 |[[File:Flat Cap.png|100px]]<br>Flat Cap
-|<!--<div style="background:#1e2e53;">#1e2e53</div><br><div style="background:#000000;">#000000</div><br><div style="background:#dedede;">#dedede</div><br><div style="background:#deca43;">#deca43</div>-->
+|{{Colorbox|534135}}{{Colorbox|5c5858}}{{Colorbox|8e8176}}{{Colorbox|703527}}
 |A rounded cap with a tapered front.
 |$3,000
 |-
 |[[File:Flat Cap Pattern.png|100px]]<br>Tweed Flat Cap
-|<!--<div style="background:#1e2e53;">#1e2e53</div><br><div style="background:#000000;">#000000</div><br><div style="background:#dedede;">#dedede</div><br><div style="background:#deca43;">#deca43</div>-->
+|{{Colorbox|594132}}{{Colorbox|605236}}{{Colorbox|2e2b35}}{{Colorbox|7889a8}}
 |A rounded cap with a tapered front.
 |$3,000
 |-
 |[[File:Cowboy Hat.png|100px]]<br>Cowboy Hat
-|<!--<div style="background:#1e2e53;">#1e2e53</div><br><div style="background:#000000;">#000000</div><br><div style="background:#dedede;">#dedede</div><br><div style="background:#deca43;">#deca43</div>-->
+|{{Colorbox|3c3c3c}}{{Colorbox|332528}}{{Colorbox|371f20}}{{Colorbox|383428}}{{Colorbox|423b41}}{{Colorbox|b8ac9f}}{{Colorbox|865c3e}}{{Colorbox|9d9b9d}}
 |A curved hat with a wide brim. Lets others know the sheriff is back in town.
 |$3,000
 |-
 |[[File:Beanie.png|100px]]<br>Beanie
-|<!--<div style="background:#1e2e53;">#1e2e53</div><br><div style="background:#000000;">#000000</div><br><div style="background:#dedede;">#dedede</div><br><div style="background:#deca43;">#deca43</div>-->
+|{{Colorbox|2d2f32}}{{Colorbox|00155a}}{{Colorbox|1a310a}}{{Colorbox|5a5b5a}}{{Colorbox|9d6711}}{{Colorbox|e286c1}}{{Colorbox|d60a28}}{{Colorbox|bbbbbb}}
 |A staple for colder weather.
 |$3,000
 |-
 |[[File:Fedora.png|100px]]<br>Fedora
-|<!--<div style="background:#1e2e53;">#1e2e53</div><br><div style="background:#000000;">#000000</div><br><div style="background:#dedede;">#dedede</div><br><div style="background:#deca43;">#deca43</div>-->
+|{{Colorbox|312f2a}}{{Colorbox|0a1a3c}}{{Colorbox|453121}}{{Colorbox|46444c}}{{Colorbox|8badbd}}{{Colorbox|340615}}{{Colorbox|432f21}}{{Colorbox|6c0a1b}}{{Colorbox|ae8d5b}}
 |For the investigator who wishes they were actually a noir detective.*<br><br>*Note: if you are interested in a career change, please speak to your Manager first to discuss any possible opportunities or incentives within GHD.
 |$3,000
 |-
 |[[File:Bandana Plain.png|100px]]<br>Bandana
-|<!--<div style="background:#1e2e53;">#1e2e53</div><br><div style="background:#000000;">#000000</div><br><div style="background:#dedede;">#dedede</div><br><div style="background:#deca43;">#deca43</div>-->
+|{{Colorbox|2f2f34}}{{Colorbox|0e134c}}{{Colorbox|0a4018}}{{Colorbox|322729}}{{Colorbox|80251c}}{{Colorbox|6d1017}}{{Colorbox|5c5d5e}}{{Colorbox|88621c}}
 |The stylish way to keep your hair out of your face.
 |$3,000
 |-
 |[[File:Bandana.png|100px]]<br>Patterned Bandana
-|<!--<div style="background:#1e2e53;">#1e2e53</div><br><div style="background:#000000;">#000000</div><br><div style="background:#dedede;">#dedede</div><br><div style="background:#deca43;">#deca43</div>-->
+|{{Colorbox|5f5c5a}}{{Colorbox|55244d}}{{Colorbox|057d1e}}{{Colorbox|ac6426}}{{Colorbox|810807}}{{Colorbox|170e64}}{{Colorbox|050404}}{{Colorbox|66040c}}
 |The stylish way to keep your hair out of your face... Now in various prints!
 |$3,000
 |-
 |[[File:Trapper Hat.png|100px]]<br>Trapper Hat
-|<!--<div style="background:#1e2e53;">#1e2e53</div><br><div style="background:#000000;">#000000</div><br><div style="background:#dedede;">#dedede</div><br><div style="background:#deca43;">#deca43</div>-->
+|{{Colorbox|341f0f}}{{Colorbox|112a51}}{{Colorbox|201d1d}}{{Colorbox|203b1d}}{{Colorbox|3a3a3a}}{{Colorbox|a59f96}}{{Colorbox|646161}}{{Colorbox|a6235f}}
 |A thick hat with ear flaps, lined to protect you from the coldest of temperatures.
 |$3,000
 |-
 |[[File:Boater.png|100px]]<br>Boater
-|<!--<div style="background:#1e2e53;">#1e2e53</div><br><div style="background:#000000;">#000000</div><br><div style="background:#dedede;">#dedede</div><br><div style="background:#deca43;">#deca43</div>-->
+|{{Colorbox|372214}}{{Colorbox|553d10}}{{Colorbox|2e155c}}{{Colorbox|ad545c}}{{Colorbox|005148}}{{Colorbox|a5801b}}{{Colorbox|00397f}}{{Colorbox|a2084d}}
 |A stiff hat with protruding brim and ribbon accross the middle.
 |$3,000
 |-
 |[[File:Beret.png|100px]]<br>Beret
-|<!--<div style="background:#1e2e53;">#1e2e53</div><br><div style="background:#000000;">#000000</div><br><div style="background:#dedede;">#dedede</div><br><div style="background:#deca43;">#deca43</div>-->
+|{{Colorbox|252731}}{{Colorbox|612632}}{{Colorbox|145a31}}{{Colorbox|604a3d}}{{Colorbox|131e33}}{{Colorbox|b03624}}{{Colorbox|de98a0}}{{Colorbox|bc0014}}
 |A soft, flat-topped hat that will make you look magnifique.
 |$3,000
 |-
 |[[File:Cloche.png|100px]]<br>Cloche
-|<!--<div style="background:#1e2e53;">#1e2e53</div><br><div style="background:#000000;">#000000</div><br><div style="background:#dedede;">#dedede</div><br><div style="background:#deca43;">#deca43</div>-->
+|{{Colorbox|4e4b47}}{{Colorbox|3c007b}}{{Colorbox|d97c9c}}{{Colorbox|1252aa}}{{Colorbox|ddc149}}{{Colorbox|9c041d}}{{Colorbox|006f3b}}{{Colorbox|c2ac8d}}
 |A bell-shaped hat that exudes chic 20s style.
 |$3,000
 |}
@@ -303,22 +302,22 @@ Cosmetics can be purchased with [[money]] and equipped from the [[Shop]]'s Custo
 !Requirements
 |-
 |[[File:GHD Jacket.png|100px]]<br>GHD Jacket
-|<div style="background:#383838;">#383838</div><br><div style="background:#000000;">#000000</div><br><div style="background:#e2dd62;">#e2dd62</div><br><div style="background:#e4e4e4;">#e4e4e4</div>
+|{{Colorbox|383838}}{{Colorbox|000000}}{{Colorbox|e2dd62}}{{Colorbox|e4e4e4}}
 |GHD has no strict uniform policy... But they do believe this jacket makes you look cool.
 | -
 |-
 |[[File:LeatherJacket Icon.png|100px]]<br>Leather Bomber Jacket
-|<div style="background:#77381e;">#77381e</div><br><div style="background:#000000;">#000000</div><br><div style="background:#ca875a;">#ca875a</div>
+|{{Colorbox|77381e}}{{Colorbox|000000}}{{Colorbox|ca875a}}
 |A jacket that goes with everything.
 |$10,000
 |-
 |[[File:DenimJacket Icon.png|100px]]<br>Hooded Denim Jacket
-|<div style="background:#415cda;">#415cda</div><br><div style="background:#b0b6d2;">#b0b6d2</div><br><div style="background:#000000;">#000000</div>
+|{{Colorbox|415cda}}{{Colorbox|afb5d1}}{{Colorbox|000000}}
 |Combine this with Jeans for the full Denim Tuxedo.
 |$10,000
 |-
 |[[File:Raincoat Icon.png|100px]]<br>Raincoat
-|<div style="background:#000000;">#000000</div><br><div style="background:#031d54;">#031d54</div><br><div style="background:#383838;">#383838</div><br><div style="background:#d9cb43;">#d9cb43</div>
+|{{Colorbox|000000}}{{Colorbox|031d54}}{{Colorbox|393939}}{{Colorbox|d9ca42}}
 |For hunting ghosts come rain or shine.
 |$10,000
 |-
@@ -333,32 +332,42 @@ Cosmetics can be purchased with [[money]] and equipped from the [[Shop]]'s Custo
 |Complete Personal Goal #3 of the 'Phasmophobia by Alan Wake' event
 |-
 |[[File:Jacket Flight.png|100px]]<br>Aviator Jacket
-|<!--<div style="background:#77381e;">#77381e</div><br><div style="background:#000000;">#000000</div><br><div style="background:#ca875a;">#ca875a</div>-->
+|{{Colorbox|000000}}{{Colorbox|031d54}}{{Colorbox|290700}}{{Colorbox|c74907}}
 |For when you're feeling fly.
 |$10,000
 |-
 |[[File:Cardigan.png|100px]]<br>Cardigan
-|<!--<div style="background:#77381e;">#77381e</div><br><div style="background:#000000;">#000000</div><br><div style="background:#ca875a;">#ca875a</div>-->
+|{{Colorbox|22272e}}{{Colorbox|003c7b}}{{Colorbox|003528}}{{Colorbox|312f32}}{{Colorbox|993b18}}{{Colorbox|ab7974}}{{Colorbox|b23960}}{{Colorbox|1e0b3a}}{{Colorbox|83051a}}{{Colorbox|187959}}{{Colorbox|828486}}{{Colorbox|ab8525}}
 |A piece of knitwear that embodies the spirit of fall.
 |$10,000
 |-
 |[[File:Cardigan Pattern.png|100px]]<br>Patterned Cardigan
-|<!--<div style="background:#77381e;">#77381e</div><br><div style="background:#000000;">#000000</div><br><div style="background:#ca875a;">#ca875a</div>-->
+|
+<gallery spacing="small" widths="20px">
+File:Patterned Cardigan color1.png
+File:Patterned Cardigan color2.png
+File:Patterned Cardigan color3.png
+File:Patterned Cardigan color4.png
+File:Patterned Cardigan color5.png
+File:Patterned Cardigan color6.png
+File:Patterned Cardigan color7.png
+File:Patterned Cardigan color8.png
+</gallery>
 |Why go with one color when you can have for?
 |$10,000
 |-
 |[[File:Flannel Overshirt.png|100px]]<br>Flannel Shirt
-|<!--<div style="background:#77381e;">#77381e</div><br><div style="background:#000000;">#000000</div><br><div style="background:#ca875a;">#ca875a</div>-->
+|{{Colorbox|5a8a3a}}{{Colorbox|d1d0d0}}{{Colorbox|bd1824}}{{Colorbox|c46328}}{{Colorbox|797979}}{{Colorbox|460d06}}{{Colorbox|6776b7}}{{Colorbox|2f211e}}
 |It's hard to go wrong with a trusty flannel.
 |$10,000
 |-
 |[[File:ZipHoodie.png|100px]]<br>Zip Up Hoodie
-|<!--<div style="background:#77381e;">#77381e</div><br><div style="background:#000000;">#000000</div><br><div style="background:#ca875a;">#ca875a</div>-->
+|{{Colorbox|4d4e4e}}{{Colorbox|323333}}{{Colorbox|1374af}}{{Colorbox|053424}}{{Colorbox|b45e12}}{{Colorbox|b68d85}}{{Colorbox|ae4060}}{{Colorbox|3d1051}}{{Colorbox|991727}}{{Colorbox|196955}}{{Colorbox|a4a1a1}}{{Colorbox|b2982b}}
 |If you're going to risk your life hunting ghosts, you may as well be comfortable while you do it.
 |$10,000
 |-
 |[[File:High Vis.png|100px]]<br>Hi-vis Jacket
-|<!--<div style="background:#77381e;">#77381e</div><br><div style="background:#000000;">#000000</div><br><div style="background:#ca875a;">#ca875a</div>-->
+|{{Colorbox|b6b844}}{{Colorbox|2457a3}}{{Colorbox|4eb247}}{{Colorbox|b6492b}}{{Colorbox|aa2f51}}{{Colorbox|963138}}{{Colorbox|9b9c9b}}{{Colorbox|4384b8}}
 |For when you want to stand out from the crowd.
 |$10,000
 |}
@@ -371,67 +380,73 @@ Cosmetics can be purchased with [[money]] and equipped from the [[Shop]]'s Custo
 !Requirements
 |-
 |[[File:T-Shirt Plain.png|100px]]<br>Plain T-Shirt
-|<div style="background:#e6e6e6;">#e6e6e6</div><br><div style="background:#6fadb7;">#6fadb7</div><br><div style="background:#9ec9a0;">#9ec9a0</div><br><div style="background:#e1c6dd;">#e1c6dd</div><br><div style="background:#c14f4c;">#c14f4c</div><br><div style="background:#e4e19a;">#e4e19a</div><br><div style="background:#606060;">#606060</div>
+|{{Colorbox|e6e5e5}}{{Colorbox|6fadb7}}{{Colorbox|9ec9a0}}{{Colorbox|e1c6dd}}{{Colorbox|c14f4c}}{{Colorbox|e4e19a}}{{Colorbox|606161}}{{Colorbox|5116b8}}
 |A plain T-Shirt that will go with anything.
 | -
 |-
 |[[File:Sweater Pattern.png|100px]]<br>Knitted Sweater
-|<div style="background:#151827;">#151827</div><br><div style="background:#000000;">#000000</div><br><div style="background:#dba526;">#dba526</div><br><div style="background:#153f77;">#153f77</div>
+|
+<gallery spacing="small" widths="20px">
+File:Knitted Sweater color1.png
+File:Knitted Sweater color2.png
+File:Knitted Sweater color3.png
+File:Knitted Sweater color4.png
+</gallery>
 |Keep it cosy while you're investigating.
 |$10,000
 |-
 |[[File:Sweater Plain.png|100px]]<br>Lightweight Sweater
-|<div style="background:#867343;">#867343</div><br><div style="background:#050805;">#050805</div><br><div style="background:#342016;">#342016</div>
+|{{Colorbox|838381}}{{Colorbox|3a3a3a}}{{Colorbox|918153}}{{Colorbox|321f15}}
 |A flat knit with breathable material, so you don't break a sweat even when ghosts are on the hunt.
 |$10,000
 |-
 |[[File:Blouse.png|100px]]<br>Blouse
-|<!--<div style="background:#867343;">#867343</div><br><div style="background:#050805;">#050805</div><br><div style="background:#342016;">#342016</div>-->
+|{{Colorbox|4f799e}}{{Colorbox|5b9e54}}{{Colorbox|c6a3bf}}{{Colorbox|d8a360}}{{Colorbox|eca7d0}}{{Colorbox|be85d6}}{{Colorbox|6d0111}}{{Colorbox|000000}}
 |A billowy shirt with a Peter Pan collar.
 |$10,000
 |-
 |[[File:Blouse Pattern.png|100px]]<br>Patterned Blouse
-|<!--<div style="background:#867343;">#867343</div><br><div style="background:#050805;">#050805</div><br><div style="background:#342016;">#342016</div>-->
+|{{Colorbox|73aed7}}{{Colorbox|98ce85}}{{Colorbox|15665b}}{{Colorbox|0011e3}}{{Colorbox|d6641a}}{{Colorbox|8c0c25}}{{Colorbox|633e12}}{{Colorbox|000000}}
 |A billowy shirt with a Peter Pan collar... Now in a variety of patterns!
 |$10,000
 |-
 |[[File:TankTop.png|100px]]<br>Tank Top
-|<!--<div style="background:#867343;">#867343</div><br><div style="background:#050805;">#050805</div><br><div style="background:#342016;">#342016</div>-->
+|{{Colorbox|7c7d7e}}{{Colorbox|62c066}}{{Colorbox|de7817}}{{Colorbox|d5c245}}{{Colorbox|bb152e}}{{Colorbox|8f3ecc}}{{Colorbox|d6b3a8}}{{Colorbox|e4e3e4}}
 |Ideal for warmer weather, or layering.
 |$10,000
 |-
 |[[File:Shirt BTN T.png|100px]]<br>Tucked-in Shirt
-|<!--<div style="background:#867343;">#867343</div><br><div style="background:#050805;">#050805</div><br><div style="background:#342016;">#342016</div>-->
+|{{Colorbox|d4d3d2}}{{Colorbox|e7e0b4}}{{Colorbox|969696}}{{Colorbox|89a2bf}}{{Colorbox|8c5da1}}{{Colorbox|451639}}{{Colorbox|680f20}}{{Colorbox|d4b6da}}
 |Even if you don't have your stuff together, this shirt makes it look like you do.
 |$10,000
 |-
 |[[File:Shirt BTN U.png|100px]]<br>Button-up Shirt
-|<!--<div style="background:#867343;">#867343</div><br><div style="background:#050805;">#050805</div><br><div style="background:#342016;">#342016</div>-->
+|{{Colorbox|d4d3d2}}{{Colorbox|e7e0b4}}{{Colorbox|969696}}{{Colorbox|89a2bf}}{{Colorbox|8c5da1}}{{Colorbox|451639}}{{Colorbox|680f20}}{{Colorbox|cea9da}}
 |A lightweight button-up that keeps you looking effortlessly put-together.
 |$10,000
 |-
 |[[File:Classic Vest.png|100px]]<br>Classic Vest
-|<!--<div style="background:#867343;">#867343</div><br><div style="background:#050805;">#050805</div><br><div style="background:#342016;">#342016</div>-->
+|{{Colorbox|3d4717}}{{Colorbox|1a6774}}{{Colorbox|404455}}{{Colorbox|005a96}}{{Colorbox|4d4220}}{{Colorbox|238aa3}}{{Colorbox|5b6161}}{{Colorbox|34365d}}
 |Keep things suave with a button-down vest.
 |$10,000
 |-
 |[[File:Sweater Tucked.png|100px]]<br>Sweater With Suspenders
-|<!--<div style="background:#867343;">#867343</div><br><div style="background:#050805;">#050805</div><br><div style="background:#342016;">#342016</div>-->
+|{{Colorbox|c56728}}{{Colorbox|daccb5}}{{Colorbox|372d1c}}{{Colorbox|adacab}}{{Colorbox|7c6643}}{{Colorbox|a3413a}}
 |A look inspired by the isles of Point Hope.
 |$10,000
 |-
 |[[File:Shirt Henley.png|100px]]<br>Henley Shirt
-|<!--<div style="background:#867343;">#867343</div><br><div style="background:#050805;">#050805</div><br><div style="background:#342016;">#342016</div>-->
+|{{Colorbox|464b0c}}{{Colorbox|998460}}{{Colorbox|d6d5d5}}{{Colorbox|003488}}{{Colorbox|000000}}{{Colorbox|cc9927}}{{Colorbox|c59592}}{{Colorbox|371e0f}}
 |A collarless shirt with button detail that keeps you looking relaxed even when your Sanity has reached zero.
 |$10,000
 |-
 |[[File:Long Sleeve Thermal.png|100px]]<br>Long Sleeve Thermal Top
-|<!--<div style="background:#867343;">#867343</div><br><div style="background:#050805;">#050805</div><br><div style="background:#342016;">#342016</div>-->
+|{{Colorbox|c6c4c5}}{{Colorbox|505052}}{{Colorbox|2e2d2e}}{{Colorbox|60829e}}{{Colorbox|648985}}{{Colorbox|01332f}}{{Colorbox|b5a1a1}}{{Colorbox|a46f88}}{{Colorbox|261533}}{{Colorbox|a88f30}}{{Colorbox|b0752d}}{{Colorbox|410910}}
 |Keeps you warm, even when Ghosts turn the temperature down.
 |$10,000
 |-
 |[[File:Long Sleeve Thermal Pattern.png|100px]]<br>Patterned Long Sleeve Thermal Top
-|<!--<div style="background:#867343;">#867343</div><br><div style="background:#050805;">#050805</div><br><div style="background:#342016;">#342016</div>-->
+|{{Colorbox|930002}}{{Colorbox|e0c03b}}
 |Keeps you warm, even when Ghosts turn the temperature down. Now in a variety of prints!
 |$10,000
 |-
@@ -534,62 +549,70 @@ Cosmetics can be purchased with [[money]] and equipped from the [[Shop]]'s Custo
 !Requirements
 |-
 |[[File:Chinos.png|100px]]<br>Chinos
-|<div style="background:#85592b;">#85592b</div><br><div style="background:#1f2343;">#1f2343</div><br><div style="background:#a59568;">#a59568</div>
+|{{Colorbox|6a3712}}{{Colorbox|0c1d52}}{{Colorbox|567747}}
 |Show those ghosts you mean business (casual).
 |$10,000
 |-
 |[[File:Work Trouser.png|100px]]<br>Work Pants
-|<!--<div style="background:#85592b;">#85592b</div><br><div style="background:#1f2343;">#1f2343</div><br><div style="background:#a59568;">#a59568</div>-->
+|{{Colorbox|333336}}{{Colorbox|4c62a6}}{{Colorbox|04093b}}{{Colorbox|223d38}}{{Colorbox|be542b}}{{Colorbox|8b7554}}
 |Straight leg, durable pants ready for all terrain, from remote campsites to abandoned farmhouses.
 |$10,000
 |-
 |[[File:Cargo Trousers.png|100px]]<br>Cargo Pants
-|<!--<div style="background:#85592b;">#85592b</div><br><div style="background:#1f2343;">#1f2343</div><br><div style="background:#a59568;">#a59568</div>-->
+|{{Colorbox|91b034}}{{Colorbox|302f2f}}{{Colorbox|2a3148}}{{Colorbox|361f0d}}{{Colorbox|393939}}{{Colorbox|e2ae2d}}{{Colorbox|d4cdb4}}
 |A pair of pants that dared to ask, "what if our pockets were bigger?"
 |$10,000
 |-
 |[[File:Shorts 34.png|100px]]<br>Cargo Shorts
-|<!--<div style="background:#85592b;">#85592b</div><br><div style="background:#1f2343;">#1f2343</div><br><div style="background:#a59568;">#a59568</div>-->
+|{{Colorbox|333434}}{{Colorbox|050505}}{{Colorbox|000ddb}}{{Colorbox|562211}}{{Colorbox|5bc63f}}{{Colorbox|999999}}{{Colorbox|daa940}}{{Colorbox|d4c3a1}}
 |Shorts perfect for adventuring, or sprinting to the nearest hiding spot.
 |$10,000
 |-
 |[[File:Shorts AboveKnee.png|100px]]<br>Chino Shorts
-|<!--<div style="background:#85592b;">#85592b</div><br><div style="background:#1f2343;">#1f2343</div><br><div style="background:#a59568;">#a59568</div>-->
+|{{Colorbox|0c0c0c}}{{Colorbox|0d52a9}}{{Colorbox|6a2c0d}}{{Colorbox|68b353}}{{Colorbox|a7a7a6}}{{Colorbox|e2c566}}{{Colorbox|dcdac9}}{{Colorbox|d7c99e}}
 |A classic pair of shorts that hits just above the knee.
 |$10,000
 |-
 |[[File:Jeans.png|100px]]<br>Jeans
-|<div style="background:#0b51a7;">#0b51a7</div><br><div style="background:#0b0b0b;">#0b0b0b</div><br><div style="background:#313232;">#313232</div>
+|{{Colorbox|000000}}{{Colorbox|333434}}{{Colorbox|858c95}}{{Colorbox|01194c}}{{Colorbox|0b50a7}}{{Colorbox|7599c1}}
 |A timeless classic, with juuust enough stretch to crouch and squeeze into hiding spots.
 | -
 |-
 |[[File:Jeans Flared.png|100px]]<br>Flared Jeans
-|<!--<div style="background:#0b51a7;">#0b51a7</div><br><div style="background:#0b0b0b;">#0b0b0b</div><br><div style="background:#313232;">#313232</div>-->
+|{{Colorbox|000000}}{{Colorbox|333434}}{{Colorbox|858c95}}{{Colorbox|01194c}}{{Colorbox|0b50a7}}{{Colorbox|7599c1}}
 |Bring back some 70s flair.
 |$10,000
 |-
 |[[File:Jeans Rolled-Up.png|100px]]<br>Cuff Jeans
-|<!--<div style="background:#0b51a7;">#0b51a7</div><br><div style="background:#0b0b0b;">#0b0b0b</div><br><div style="background:#313232;">#313232</div>-->
+|{{Colorbox|0c0c0c}}{{Colorbox|333434}}{{Colorbox|858c95}}{{Colorbox|01194c}}{{Colorbox|0b50a7}}{{Colorbox|7599c1}}
 |Jeans brave enough to reveal a bit of their inner-self.
 |$10,000
 |-
 |[[File:Jeans Skinny.png|100px]]<br>Skinny Jeans
-|<!--<div style="background:#0b51a7;">#0b51a7</div><br><div style="background:#0b0b0b;">#0b0b0b</div><br><div style="background:#313232;">#313232</div>-->
+|{{Colorbox|000000}}{{Colorbox|333434}}{{Colorbox|858c95}}{{Colorbox|01194c}}{{Colorbox|0b50a7}}{{Colorbox|7599c1}}
 |Don't worry, these ones contain elastane.
 |$10,000
 |-
 |[[File:Jeans Ripped.png|100px]]<br>Ripped Jeans
-|<!--<div style="background:#0b51a7;">#0b51a7</div><br><div style="background:#0b0b0b;">#0b0b0b</div><br><div style="background:#313232;">#313232</div>-->
+|{{Colorbox|000000}}{{Colorbox|333434}}{{Colorbox|858c95}}{{Colorbox|01194c}}{{Colorbox|0b50a7}}{{Colorbox|7599c1}}
 |Contains 10% less Jeans than usual.
 |$10,000
 |-
 |[[File:Leggings Plain.png|100px]]<br>Leggings
-|<!--<div style="background:#0b51a7;">#0b51a7</div><br><div style="background:#0b0b0b;">#0b0b0b</div><br><div style="background:#313232;">#313232</div>-->
+|{{Colorbox|000000}}{{Colorbox|025789}}{{Colorbox|005136}}{{Colorbox|545554}}{{Colorbox|d78242}}{{Colorbox|be5b88}}{{Colorbox|7529b4}}{{Colorbox|ac0b23}}{{Colorbox|65a293}}{{Colorbox|dadada}}{{Colorbox|d8c962}}{{Colorbox|c998e4}}
 |A piece of clothing more flexible than a Mimic... Don't let it force you into corpse pose!
 |$10,000
 |-
 |[[File:Leggings Pattern.png|100px]]<br>Patterned Leggings
-|<!--<div style="background:#0b51a7;">#0b51a7</div><br><div style="background:#0b0b0b;">#0b0b0b</div><br><div style="background:#313232;">#313232</div>-->
+|
+<gallery spacing="small" widths="20px">
+File:Patterned Leggings color1.png
+File:Patterned Leggings color2.png
+File:Patterned Leggings color3.png
+File:Patterned Leggings color4.png
+File:Patterned Leggings color5.png
+File:Patterned Leggings color6.png
+</gallery>
 |A piece of clothing more flexible than a Mimic... Now in patterned prints!
 |$10,000
 |-
@@ -617,52 +640,52 @@ Cosmetics can be purchased with [[money]] and equipped from the [[Shop]]'s Custo
 | -
 |-
 |[[File:T DocMartens Icon.png|100px]]<br>Lace-up Boots
-|<!--<div style="background:#85592b;">#85592b</div>-->
+|{{Colorbox|561a03}}{{Colorbox|070200}}{{Colorbox|0e4e18}}{{Colorbox|4f8357}}{{Colorbox|8a000b}}{{Colorbox|6a390a}}{{Colorbox|bb9a68}}{{Colorbox|d2c5b2}}{{Colorbox|e0dfdf}}{{Colorbox|5b2d1b}}{{Colorbox|320b03}}{{Colorbox|a56121}}
 |There's no sturdier pair of boots to stomp around in than these.
 |$3,000
 |-
 |[[File:T Loafers Icon.png|100px]]<br>Loafers
-|<!--<div style="background:#85592b;">#85592b</div>-->
+|{{Colorbox|551903}}{{Colorbox|070200}}{{Colorbox|d1c19a}}{{Colorbox|a1a1a1}}{{Colorbox|0538c8}}{{Colorbox|008c00}}{{Colorbox|b5cbcc}}{{Colorbox|934da5}}
 |If you hate laces, you'll *loaf* these shoes.
 |$3,000
 |-
 |[[File:T Oxfords Icon.png|100px]]<br>Oxford Shoes
-|<!--<div style="background:#85592b;">#85592b</div>-->
+|{{Colorbox|4e190a}}{{Colorbox|28212b}}{{Colorbox|2f130d}}{{Colorbox|cb5b1a}}
 |For when you're feeling formal.
 |$3,000
 |-
 |[[File:T Canvas Icon.png|100px]]<br>Canvas Slip-on Shoes
-|<!--<div style="background:#85592b;">#85592b</div>-->
+|{{Colorbox|000000}}{{Colorbox|00069c}}{{Colorbox|8d8d8d}}{{Colorbox|011e6e}}{{Colorbox|ee2dcf}}
 |A super comfortable pair of shoes, just don't wear them in the rain.
 |$3,000
 |-
 |[[File:T Canvas Pattern Icon.png|100px]]<br>Checkerboard Slip-on Shoes
-|<!--<div style="background:#85592b;">#85592b</div>-->
+|{{Colorbox|b9b9b8}}{{Colorbox|dea0c6}}
 |A super comfortable pair of shoes, just don't wear them in the rain. Now in a checkerboard pattern!
 |$3,000
 |-
 |[[File:T Tennis Shoes Icon.png|100px]]<br>Tennis Shoes
-|<!--<div style="background:#85592b;">#85592b</div>-->
+|{{Colorbox|e6e5e5}}{{Colorbox|000000}}{{Colorbox|80c6d6}}{{Colorbox|c78732}}{{Colorbox|e4c6c0}}{{Colorbox|006c51}}{{Colorbox|a4b65f}}{{Colorbox|8a90a4}}
 |A pair of shoes to keep you nimble, from court to Cursed Hunt.
 |$3,000
 |-
 |[[File:T HighTops Icon.png|100px]]<br>High Top Sneakers
-|<!--<div style="background:#85592b;">#85592b</div>-->
+|{{Colorbox|000000}}{{Colorbox|00069c}}{{Colorbox|da1abd}}{{Colorbox|8c8c8c}}{{Colorbox|007019}}{{Colorbox|dd9fcf}}{{Colorbox|c32927}}{{Colorbox|e0d65d}}
 |A timeless sneaker that completes any outfit.
 |$3,000
 |-
 |[[File:T Chelsea Icon.png|100px]]<br>Chelsea Boots
-|<!--<div style="background:#85592b;">#85592b</div>-->
+|{{Colorbox|000000}}{{Colorbox|3f1c0c}}{{Colorbox|925534}}{{Colorbox|881319}}{{Colorbox|961353}}{{Colorbox|dd9fcf}}{{Colorbox|480509}}{{Colorbox|c8b886}}
 |The classic fall shoe, perfect for dressing up or down!
 |$3,000
 |-
 |[[File:T HikingShoes Icon.png|100px]]<br>Hiking Boots
-|<!--<div style="background:#85592b;">#85592b</div>-->
+|{{Colorbox|3f1c0c}}{{Colorbox|2e4dba}}{{Colorbox|e69c38}}{{Colorbox|010201}}{{Colorbox|dd7696}}{{Colorbox|66ba3b}}
 |Boots designed to go the distance.
 |$3,000
 |-
 |[[File:T HikingShoesCamo Icon.png|100px]]<br>Camo Hiking Boots
-|<!--<div style="background:#85592b;">#85592b</div>-->
+|{{Colorbox|3c1b0c}}{{Colorbox|96bb90}}{{Colorbox|00722c}}
 |Boots designed to go the distance... Undercover.
 |$3,000
 |-
@@ -685,7 +708,7 @@ Cosmetics can be purchased with [[money]] and equipped from the [[Shop]]'s Custo
 !Requirements
 |-
 |[[File:ID Card Holder.png|100px]]<br>ID Card Holder
-|<div style="background:#000000;">#000000</div><br><div style="background:#858585;">#858585</div><br><div style="background:#e6e6e6;">#e6e6e6</div><br><div style="background:#021de6;">#021de6</div><br><div style="background:#50c62a;">#50c62a</div><br><div style="background:#e9de64;">#e9de64</div><br><div style="background:#f19223;">#f19223</div><br><div style="background:#f53617;">#f53617</div><br><div style="background:#fa30bc;">#fa30bc</div><br><div style="background:#b300e8;">#b300e8</div><br><div style="background:#67d193;">#67d193</div>
+|{{Colorbox|000000}}{{Colorbox|858585}}{{Colorbox|e7e6e6}}{{Colorbox|031de6}}{{Colorbox|50c62a}}{{Colorbox|e9de64}}{{Colorbox|f19123}}{{Colorbox|f53617}}{{Colorbox|fa30bc}}{{Colorbox|b300e8}}{{Colorbox|66d193}}
 |Keeps your ID card safe and secure.
 | -
 |-

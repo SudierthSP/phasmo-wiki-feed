@@ -1,7 +1,7 @@
 # Media
-# revid 25201  2026-11-05T13:29:24Z  by Darkhooper
-# 备注: added Deletions section
-# sha256 958dd0883883eecdb51aacb0a3181612891a1ca0344d126a2b0c5df61892dc4e  bytes 9890
+# revid 25638  2026-12-10T04:20:59Z  by Darkhooper
+# 备注: added Paranormal music (from what we currently know, only one specific guitar of Edgefield can give this sound)
+# sha256 d8cc49efc04c00a2d1095f849bca53aea3bdf59db8a0ef5c605fc3367b596ada  bytes 10023
 # 源: https://phasmophobia.fandom.com/api.php
 
 During the investigation, players can record '''media''' for additional money and experience rewards. Recorded media can be seen in the Media tab in the [[journal]]. 
@@ -400,6 +400,11 @@ Sound evidence can be collected by recording the sound of certain items with the
 |$1 / 1 XP
 |It wasn't like this before...
 |-
+|Paranormal Music
+|$5 / 5 XP
+|$1 / 1 XP
+|The music started playing by itself...
+|-
 |[[Spirit Box]] Response
 |$10 / 10 XP
 |$2 / 2 XP
@@ -468,6 +473,9 @@ Sound evidence can be collected by recording the sound of certain items with the
 |-
 ![[0.19.0]]
 |Added unique video evidence text for shower and fuse box interactions.
+|-
+![[0.21.0]]
+|Added the Paranormal Music sound.
 |}
 
 [[Category:Gameplay]]

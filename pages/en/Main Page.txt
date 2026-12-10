@@ -1,7 +1,7 @@
 # Main Page
-# revid 24618  2026-09-08T17:31:08Z  by Darkhooper
-# 备注: adding link to Spanish wiki
-# sha256 1c610004ef90e2c1553199ab176a7571c283fbdf709bdddd7a46c4a5170ed9d0  bytes 5960
+# revid 25645  2026-12-10T07:36:45Z  by Darkhooper
+# 备注: changed video
+# sha256 f01cda9a0e6c1072daa65d59b94dd41a127379863d1a7dcfbbc80a06c38aaa1c  bytes 6003
 # 源: https://phasmophobia.fandom.com/api.php
 
 <mainpage-leftcolumn-start />
@@ -12,7 +12,7 @@
 ----
 <center>
 <div style="background:#FFFFFFF; border:2px solid #fff; display:inline-block" align="center"><gallery type="slider">
-Phasmophobia - 13 Willow Street Rework Release Trailer|Willow Rework|linktext=13 Willow Street is now on the market.
+Phasmophobia - 42 Edgefield Road Rework Release Trailer|Edgefield Rework|linktext=This cozy house turned into something much more than a home for the living...
 Tanglewood.png|Begin your journey...|link=6 Tanglewood Drive|linktext=at this humble abode in a quiet neighbourhood — what could go wrong?
 Sunnymeadows corridor basement.jpg|A mental place|link=Sunny Meadows|linktext=Dare you explore the secrets of this abandoned asylum?
 </gallery>

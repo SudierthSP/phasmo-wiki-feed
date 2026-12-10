@@ -1,6 +1,7 @@
 # Cursed Possession
-# revid 22758  2026-02-14T16:56:21Z  by Arkanos999
-# sha256 aea94c31af028aff9d6fbc2efb60000fdc6a7bdeffd10d7962f250c33b784b04  bytes 4382
+# revid 25642  2026-12-10T07:26:07Z  by Darkhooper
+# 备注: updated Edgefield Ouija image
+# sha256 53d41e710acd90b5f7d4abcb9be928e954910942c11b142c857e73855c1371d7  bytes 4374
 # 源: https://phasmophobia.fandom.com/api.php
 
 '''Cursed possessions''' are a group of seven powerful, supernatural items that are used to directly interface with the ghost. They can make the ghost appear or provide information, generally at the cost of [[sanity]]. These items are the [[Music Box]], [[Ouija Board]], [[Voodoo Doll]], [[Haunted Mirror]], [[Summoning Circle]], [[Monkey Paw]], and [[Tarot Cards]]. Activating or using a cursed possession will immediately cancel the [[Setup Phase|setup phase]].
@@ -42,7 +43,7 @@ Additionally, "The Hanged Man" tarot card cannot be drawn, except for "The Fool"
 ==Gallery==
 <gallery>
 Tanglewood-Music2.png|The Music Box in 6 Tanglewood Drive.
-Ouija edgefield utility.png|The Ouija Board in 42 Edgefield Road.
+Edgefield Ouija.png|The Ouija Board in 42 Edgefield Road.
 Grafton-Mirror.png|The Haunted Mirror in Grafton Farmhouse.
 Willow-Circle.png|The Summoning Circle in 13 Willow Street.
 Prison-Doll.png|The Voodoo Doll in Prison.

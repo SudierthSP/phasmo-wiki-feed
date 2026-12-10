@@ -1,6 +1,6 @@
 # Mannequin
-# revid 25159  2026-10-27T23:23:45Z  by Darkhooper
-# sha256 a1c8b705f13591691103a6f36cf0fc36df8bad02a08bae781f5a8877e6c1a4cc  bytes 2616
+# revid 25643  2026-12-10T07:30:33Z  by Darkhooper
+# sha256 3eabbae1e734b58f7c083be932524ac1d33c293e3217c191f5fea2175a894d57  bytes 2352
 # 源: https://phasmophobia.fandom.com/api.php
 
 '''Mannequins''' are props that the [[ghost]] can interact with. They are most commonly found in garages and basements.
@@ -30,15 +30,6 @@ When the mannequin is teleported, it will be teleported to a spot on the [[bone]
 !# of Dress forms
 !Original Location of Dress form(s)
 !Locations Dress form(s) may be teleported to
-|-
-|[[42 Edgefield Road]]
-|2
-|<gallery>
-File:Edgefield Mannequin 1.png|Back right corner of the storage room in the Basement
-File:Edgefield Mannequin 2.png|Corner near the lockers in the Garage</gallery>
-|
-*Back of the Hallway
-*Next to the bathtub in the Bathroom
 |-
 |[[10 Ridgeview Court]]
 |3

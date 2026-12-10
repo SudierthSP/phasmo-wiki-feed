@@ -1,6 +1,6 @@
 # Toy
-# revid 25158  2026-10-27T23:23:43Z  by Darkhooper
-# sha256 7cab7dcd4ef1b845f23b9947d8462448c2e80498afe0d15b409634af8633aa80  bytes 2973
+# revid 25640  2026-12-10T05:50:04Z  by Darkhooper
+# sha256 9873c45ad9b8c3c18cddd43e4f6fb40c6a307d50d428b1c67a6bfa82613cd753  bytes 2977
 # 源: https://phasmophobia.fandom.com/api.php
 
 '''Toys''' are props which the [[ghost]] can interact with.
@@ -58,9 +58,9 @@ Recording a teddy bear giggling will yield a '''Possessed Toy''' sound in the jo
 |
 |-
 |[[42 Edgefield Road]]
-|Orange Bedroom
-|Orange Bedroom
+|Princess Bedroom
 |
+|Princess Bedroom
 |
 |-
 |[[Point Hope]]
