@@ -1,7 +1,7 @@
 # Key
-# revid 25669  2026-12-11T01:17:46Z  by FutureApollo765
-# 备注: Add the Basement Key from the reworked 42 Edgefield Road.
-# sha256 70e0016291734ba652dc9714be5b236ecc134bca2ad17a6ae2c72d7b752cf66d  bytes 2586
+# revid 25681  2026-12-11T03:35:37Z  by Darkhooper
+# 备注: expanded History section / removed Edgefield and Willow from Car Key.
+# sha256 d2b2eaadf236d10b97114b3c65a38d35c8f22ea859c7fe37afc6ea28c57041f6  bytes 2617
 # 源: https://phasmophobia.fandom.com/api.php
 
 [[File:CarKey.png|alt=The car key on Tanglewood Street.|thumb|273x273px|The car key on [[6 Tanglewood Drive]].]]
@@ -13,11 +13,11 @@ At the start of every investigation, the location's Main Door Key will be hung o
 Keys are shared across all players and can be used at any time, except during [[hunt]]s where all exit doors will be locked. Keys that have been collected in the [[contract]] will show up in the [[journal]].
 
 ===Types of keys===
-* '''Main Door Key''': Found in the [[truck]], the Main Door Key is used to unlock the main door or side doors of a building.
-* '''Car Key''': Found in [[6 Tanglewood Drive]], [[13 Willow Street]], [[42 Edgefield Road]], and [[10 Ridgeview Court]]. Can be used to turn off car alarms set off by the [[ghost]].
+*'''Main Door Key''': Found in the [[truck]], the Main Door Key is used to unlock the main door or side doors of a building.
+*'''Car Key''': Found in [[6 Tanglewood Drive]] and [[10 Ridgeview Court]]. Can be used to turn off car alarms set off by the [[ghost]].
+*'''Basement Key''': Found in the Office at [[42 Edgefield Road]]. It unlocks the Basement Office.
 *'''Cabin Key''': Found in [[Maple Lodge Campsite]], under the rug near the cabin door. Used to unlock the door to the Cabin.
 *'''Lantern Cabinet Key''': Found in [[Point Hope]], at the pool ball exit after solving a [[Point Hope#Easter_Egg: Ferryman of the Drowned|certain riddle at the pool]]. Can be used to unlock the lantern cabinet in Lantern Room.
-*'''Basement Key''': Found in the Office at [[42 Edgefield Road]]. It unlocks the Basement Office.
 
 ==Trivia==
 *In earlier updates, Garage Keys and Basement Keys were formerly present on certain small maps, intended to unlock the doors to their respective rooms. These doors could also be locked by the [[ghost]].
@@ -49,6 +49,12 @@ Keys are shared across all players and can be used at any time, except during [[
 |-
 ![[0.4.0]]
 |Added a Cabin Key for the [[Maple Lodge Campsite]] cabin.
+|-
+![[0.10.0]]
+|Added Lantern Cabinet Key.
+|-
+![[0.21.0]]
+|Added Basement Key.
 |}
 
 {{Map nav}}

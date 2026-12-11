@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-11T01:17:58.277Z",
+  "generated": "2026-12-11T16:45:27.841Z",
   "counts": {
     "en": 326,
     "zh": 290
@@ -142,8 +142,8 @@
       {
         "t": "Ghost",
         "f": "pages/en/Ghost.txt",
-        "b": 25456,
-        "r": 25391,
+        "b": 25615,
+        "r": 25702,
         "x": "[[File:2.png|alt=|right|310x310px]] '''Ghosts''' are the main focus of ''Phasmophobia''. Each ghost has a set of unique characteristics, including personal identifiers, abilities, and [[evidence]]s. Players must investig"
       },
       {
@@ -156,8 +156,8 @@
       {
         "t": "Ghost Room",
         "f": "pages/en/Ghost Room.txt",
-        "b": 8269,
-        "r": 25666,
+        "b": 8054,
+        "r": 25678,
         "x": "A '''ghost room''', officially referred to as the '''favourite room''', is a specific [[Map#Rooms|room]] in a [[map]] that the ghost will \"prefer\", or base specific actions upon. Those can be limited to whole rooms of a "
       },
       {
@@ -282,8 +282,8 @@
       {
         "t": "Site Map",
         "f": "pages/en/Site Map.txt",
-        "b": 2373,
-        "r": 25386,
+        "b": 2420,
+        "r": 25703,
         "x": "[[File:Site map.png|thumb|The site map of 6 Tanglewood Drive, with a motion sensor and sound sensor placed.]] The '''Site Map''' is a screen located within the starting [[truck]], being the top left screen. Beyond giving"
       },
       {
@@ -317,15 +317,15 @@
       {
         "t": "Sound Sensor",
         "f": "pages/en/Sound Sensor.txt",
-        "b": 5993,
-        "r": 25402,
+        "b": 6159,
+        "r": 25704,
         "x": "{{Equipment Template | tier i img=SoundSensor090_T1.png | tier ii img=SoundSensor090_T2.png | tier iii img=SoundSensor090_T3.png | price=$80 | maxamount=4 | uses=Reusable | starter=No | tier i level=10 | tier ii level=32"
       },
       {
         "t": "Video Camera",
         "f": "pages/en/Video Camera.txt",
-        "b": 8107,
-        "r": 25366,
+        "b": 8195,
+        "r": 25713,
         "x": "{{Equipment Template | tier i img=VideoCamera090_T1.png | tier ii img=VideoCamera090_T2.png | tier iii img=VideoCamera090_T3.png | price=$50 | maxamount=4 | uses= | starter=Yes | tier i level= | tier ii level=27 | tier i"
       },
       {
@@ -408,8 +408,8 @@
       {
         "t": "42 Edgefield Road",
         "f": "pages/en/42 Edgefield Road.txt",
-        "b": 5433,
-        "r": 25652,
+        "b": 5519,
+        "r": 25694,
         "x": "{{Location |img=Edgefield first floor hallway.png |imgcaption=A view from the first floor hallway. |mapsize=Small |unlocklevel=2 |floors=3 |rooms=17 (Total) *2F: 8 *1F: 7 *B: 2 |exits=2 |faucets=4 |videofeeds=1 |keys=Fro"
       },
       {
@@ -436,8 +436,8 @@
       {
         "t": "Bone Evidence",
         "f": "pages/en/Bone Evidence.txt",
-        "b": 4904,
-        "r": 25295,
+        "b": 5129,
+        "r": 25671,
         "x": "{{Item Template |img=Bone_spine_0.4.0.png |imgcaption=A spine bone laying on the ground. }}The bone is a collectible item that can be found on all maps. ==Mechanics== Every contract, one bone will spawn in a random locat"
       },
       {
@@ -478,8 +478,8 @@
       {
         "t": "Player",
         "f": "pages/en/Player.txt",
-        "b": 7336,
-        "r": 24464,
+        "b": 7525,
+        "r": 25695,
         "x": "The '''player''' is the main character being controlled in ''Phasmophobia''. ==Carrying items== Non-VR players can carry up to 4 pieces of [[equipment]], including one special slot for [[Igniter|igniters]].<!-- Verify: V"
       },
       {
@@ -492,8 +492,8 @@
       {
         "t": "Phasmophobia",
         "f": "pages/en/Phasmophobia.txt",
-        "b": 5516,
-        "r": 25664,
+        "b": 5301,
+        "r": 25676,
         "x": "{{Infobox VG |image=Phasmophobia_Logo.png |caption= |developer=[[Kinetic Games]] |publisher=Kinetic Games |engine= |platform= *[[File:Windows.png|20px]] Windows 10/11 (VR Support) *[[File:SteamDeck.png|20px]] Steam Deck "
       },
       {
@@ -562,9 +562,9 @@
       {
         "t": "Car",
         "f": "pages/en/Car.txt",
-        "b": 1210,
-        "r": 24248,
-        "x": "[[File:Car.png|320x180px|thumb|The car on [[6 Tanglewood Drive]].]] A '''car''' is one of the map features found in some [[map]]s. ==Mechanics== All suburban houses have a garage containing at least one car or vehicle. S"
+        "b": 1009,
+        "r": 25709,
+        "x": "[[File:Car.png|320x180px|thumb|The car on [[6 Tanglewood Drive]].]] A '''car''' is one of the map features found in some [[map]]s. ==Mechanics== The [[ghost]] can randomly set off the car's alarm on [[6 Tanglewood Drive]"
       },
       {
         "t": "Basketball",
@@ -597,15 +597,15 @@
       {
         "t": "Ghost Model",
         "f": "pages/en/Ghost Model.txt",
-        "b": 4185,
-        "r": 25655,
+        "b": 4037,
+        "r": 25673,
         "x": "Ghost model is the appearance of a [[ghost]]. There are currently seven male and four female ghost models in ''Phasmophobia'', totalling 11 different ghost models. Each model can also appear as a shadowy or translucent v"
       },
       {
         "t": "Money",
         "f": "pages/en/Money.txt",
-        "b": 5107,
-        "r": 24268,
+        "b": 5514,
+        "r": 25706,
         "x": "'''Money''' in ''Phasmophobia'' is used to purchase [[equipment]] to bring on investigations or [[cosmetics]]. ==Mechanics== Each [[player]] starts off with $0, and can earn money through finishing [[contract]]s, complet"
       },
       {
@@ -632,8 +632,8 @@
       {
         "t": "Key",
         "f": "pages/en/Key.txt",
-        "b": 2850,
-        "r": 25669,
+        "b": 2888,
+        "r": 25681,
         "x": "[[File:CarKey.png|alt=The car key on Tanglewood Street.|thumb|273x273px|The car key on [[6 Tanglewood Drive]].]] '''Keys''' are used to unlock [[Exit Door|exit doors]] to investigation areas within [[map]]s, or to turn o"
       },
       {
@@ -737,8 +737,8 @@
       {
         "t": "Removed Features",
         "f": "pages/en/Removed Features.txt",
-        "b": 16317,
-        "r": 24414,
+        "b": 16497,
+        "r": 25692,
         "x": "Since the beginning of development, some features have been removed from the game, having been replaced or deemed unsuitable for the game at its current state. Most of these features were removed before Early Access rele"
       },
       {
@@ -765,8 +765,8 @@
       {
         "t": "Guides/Common misconceptions",
         "f": "pages/en/Guides_Common misconceptions.txt",
-        "b": 22269,
-        "r": 25665,
+        "b": 22151,
+        "r": 25677,
         "x": "This guide dispels '''common misconceptions''' and myths about game mechanics in ''Phasmophobia''. ==Investigation== ===Being in a lit room will always stop passive sanity drain=== Passive [[sanity]] drain is dependent o"
       },
       {
@@ -849,8 +849,8 @@
       {
         "t": "Guides/Locating the ghost",
         "f": "pages/en/Guides_Locating the ghost.txt",
-        "b": 21547,
-        "r": 25667,
+        "b": 21261,
+        "r": 25679,
         "x": "This [[Guides|guide]] will teach you how to '''locate the ghost''' in ''Phasmophobia''. Depending on the [[ghost]] type, the difficulty level as well as direct player activity determining where the ghost currently is on "
       },
       {
@@ -968,8 +968,8 @@
       {
         "t": "Experience",
         "f": "pages/en/Experience.txt",
-        "b": 8867,
-        "r": 25360,
+        "b": 9372,
+        "r": 25688,
         "x": "'''Experience''' (or '''XP''') in ''Phasmophobia'' is used to unlock various [[equipment]] and [[difficulty|difficulties]]. ==Mechanics== Each player starts off at level 1 with 0 XP, and earns XP through finishing [[cont"
       },
       {
@@ -1003,8 +1003,8 @@
       {
         "t": "Music Box",
         "f": "pages/en/Music Box.txt",
-        "b": 8245,
-        "r": 25163,
+        "b": 8232,
+        "r": 25708,
         "x": "{{Item_Template |img=Music box display.jpg |imgcaption= |maxamount=1 |uses=1 |description= }}{{Quote|speaker=Objective Board|quote=A music box, the song is nice, but creepy.}} The '''music box''' is a [[Cursed Possession"
       },
       {
@@ -1213,8 +1213,8 @@
       {
         "t": "Thaye",
         "f": "pages/en/Thaye.txt",
-        "b": 8241,
-        "r": 25273,
+        "b": 8377,
+        "r": 25705,
         "x": "{{Ghost |image1=Thaye Discovered.jpg |strength= *Very active at the beginning of a contract *Hunts at a higher sanity threshold when young |weakness(es)= *The more time players spend near it, the quieter and slower it be"
       },
       {
@@ -1269,8 +1269,8 @@
       {
         "t": "Door",
         "f": "pages/en/Door.txt",
-        "b": 6778,
-        "r": 25410,
+        "b": 6930,
+        "r": 25701,
         "x": "'''Doors''' are map elements that play an important role in ''Phasmophobia''. They are crucial to the game's mechanics and provide help during investigations. ==Types of doors== All [[map]]s contain doors of some sort. T"
       },
       {
@@ -1297,15 +1297,15 @@
       {
         "t": "Shop",
         "f": "pages/en/Shop.txt",
-        "b": 5786,
-        "r": 25658,
+        "b": 5846,
+        "r": 25711,
         "x": "The '''shop''' is used to buy and sell items, add them to the [[contract]], create item loadouts, and customize the character. ==Usage== The shop can be accessed from the main menu by navigating using the keyboard arrow "
       },
       {
         "t": "Main menu board",
         "f": "pages/en/Main menu board.txt",
-        "b": 2789,
-        "r": 24011,
+        "b": 2817,
+        "r": 25707,
         "x": "[[File:MainMenuBoard.png|300px|right]] The '''main menu board''' allows the player to select different game modes (singleplayer/multiplayer lobbies or [[training]]), access [[options]] and view credits. It also shows the"
       },
       {
@@ -1346,8 +1346,8 @@
       {
         "t": "Special events",
         "f": "pages/en/Special events.txt",
-        "b": 27687,
-        "r": 25657,
+        "b": 28114,
+        "r": 25710,
         "x": "This page lists '''special events''' that have occured within ''Phasmophobia''. Some events will give out trophies, which will be displayed in the [[lobby]]. ==2020== {| class=\"mw-collapsible mw-collapsed fandom-table\" s"
       },
       {
@@ -1480,7 +1480,7 @@
         "t": "Monkey Paw",
         "f": "pages/en/Monkey Paw.txt",
         "b": 11323,
-        "r": 25659,
+        "r": 25675,
         "x": "{{Item_Template |img=Monkey Paw.png |imgcaption= |uses=3-5 (difficulty dependent) |description= }}{{Quote|speaker=Objective Board|quote=My wish came true, but at what cost?}} The '''Monkey Paw''' is a [[Cursed Possession"
       },
       {
@@ -2144,8 +2144,8 @@
       {
         "t": "Cosmetics",
         "f": "pages/en/Cosmetics.txt",
-        "b": 29988,
-        "r": 25660,
+        "b": 30066,
+        "r": 25712,
         "x": "'''Cosmetics''' allow players to customize their [[Player#Player model|character model]]. Cosmetics can be purchased with [[money]] and equipped from the [[Shop]]'s Customization tab. They serve no actual gameplay purpos"
       },
       {
@@ -2277,8 +2277,8 @@
       {
         "t": "0.21.0",
         "f": "pages/en/0.21.0.txt",
-        "b": 9927,
-        "r": 25605,
+        "b": 10394,
+        "r": 25693,
         "x": "{{Infobox Version | image1=0.21.0.png | official_name=Edgefield Rework | release_date=7 December 2026 (Official Partners early access)<br>8 December 2026 (public release) | previous_major_version=[[0.20.0]] | previous_mi"
       },
       {

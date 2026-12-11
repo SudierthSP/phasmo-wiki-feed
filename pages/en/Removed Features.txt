@@ -1,7 +1,7 @@
 # Removed Features
-# revid 24414  2026-08-03T21:12:15Z  by Pumpkinjacko25
-# 备注: /* Gameplay */
-# sha256 09d2dde90d308f611e3334dfa04280c94c2496dc92b0877be0bbd846b76d3893  bytes 16083
+# revid 25692  2026-12-11T13:05:55Z  by FutureApollo765
+# 备注: Update the obsolete key count and distinguish the Edgefield Basement Key.
+# sha256 f00d7b03ac8cde828b2e064f149fa4bba8b0a016e4fb7773106b8fc735337fd5  bytes 16203
 # 源: https://phasmophobia.fandom.com/api.php
 
 Since the beginning of development, some features have been removed from the game, having been replaced or deemed unsuitable for the game at its current state. Most of these features were removed before Early Access release on Steam.<ref>https://discord.com/channels/435431947963990026/661365069006897154</ref>
@@ -44,7 +44,7 @@ Since the beginning of development, some features have been removed from the gam
 *Up until [[0.5.0]], when the ghost hunted, it could randomly appear either in its fully physical form, its shadowy form, or its translucent, jelly-like form. It was changed to only use its physical form to make tracking the ghost much more consistent during a hunt, as its other forms often made it unnecessarily difficult to see, especially in scenarios where overlapping light maps would make it essentially disappear.
 
 ==Gameplay==
-*On some maps, garage and basement doors required keys that could be found within the map. The ghost could also occasionally lock these doors. The door locking feature was removed before the game's initial release on Steam, while these keys were removed later on. Only three keys currently exist: one for unlocking the (main) entrance door, one for turning off the car alarm on certain maps, and one for the cabin in [[Maple Lodge Campsite]] (the ghost cannot lock this door).
+*On some maps, garage and basement doors required keys that could be found within the map. The ghost could also occasionally lock these doors. The door locking feature was removed before the game's initial release on Steam, while these keys were removed later on. Examples of keys still in use include one for unlocking the (main) entrance door, one for turning off the car alarm on certain maps, and one for the cabin in [[Maple Lodge Campsite]] (the ghost cannot lock this door). The [[0.21.0]] rework of [[42 Edgefield Road]] added a [[Key#Types of keys|Basement Key]] for the Basement Office.
 *Until [[0.4.0]], a random assortment of three to five maps would be given to the host of the lobby to select from for the next mission. If the maps given by the system were undesirable, either one of the maps would have to be loaded then immediately left; or in multiplayer the host would have to leave the lobby, thereby promoting another player in the lobby as host to see which range of maps they were given.
 **For a short time after release, the difficulty of these contracts were also random, further necessitating such measures to try and play the desired maps and/or difficulties.
 *Until [[0.3.0.4]], it was possible to interact with equipment that was held by other players. This was removed to prevent trolling during hunts as electronic equipment held by players now attracted the ghost.

@@ -1,7 +1,7 @@
 # 0.21.0
-# revid 25605  2026-12-09T17:27:10Z  by Darkhooper
-# 备注: next version
-# sha256 5a3b652ec422cd36fb99b7455a333d2a64ab1571058a3f999596eae17d2f3d44  bytes 9710
+# revid 25693  2026-12-11T13:06:11Z  by FutureApollo765
+# 备注: Add the layout changes to the Edgefield rework notes.
+# sha256 7bd8fcb1b6b8c51da8fdc47cced787653664fff6f3e41e716654795a85ee69d8  bytes 10130
 # 源: https://phasmophobia.fandom.com/api.php
 
 {{Infobox Version
@@ -17,11 +17,15 @@
 ==Additions==
 ;42 Edgefield Road Rework
 *Complete visual overhaul of 42 Edgefield Road with all new assets, interactable props to play with, and secrets to discover.
+*The house kept a similar overall layout, but several areas, including the basement and kitchen, were redesigned.
 
 ;Player Character Visual Update
 *New shaders and materials for all bodies, clothes, eyes, and hair.
 *Improved each character face.
 *Implemented a UI overhaul to help navigate all the new cosmetic items and their colour/texture options.
+
+;Winter's Jest 2026
+*[[Special events#Holiday 2026|Winter's Jest]] returned with new cosmetic rewards. Players who contributed event points can claim an unlocked community reward the next time they play, even after the event ends.
 
 ==Fixes==
 ;General
@@ -103,6 +107,7 @@
 *Fixed an issue on 13 Willow Street where PS5 players hands could get stuck in their animation after using the Haunted Mirror for first time.
 
 ==Known Issues==
+*Maple Lodge is not currently included in the Winter's Jest map rotation.
 *Sound is muffled while walking through the garage door in 42 Edgefield Road.
 *The Amp in the left corner of the Garage in 42 Edgefield  Road is always on and cannot be turned off.
 *Changing audio output from the currently selected audio setting to any of the other audio options such as Mono, Quad, Surround, 5.1 or 7.1 will break the audio output, causing the audio to become either non existent or very quiet.

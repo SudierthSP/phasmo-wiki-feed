@@ -1,6 +1,7 @@
 # Video Camera
-# revid 25366  2026-11-24T17:32:32Z  by Darkhooper
-# sha256 39a08949c34a666b5e007399056faecb39eb018c14809846f45addd79dc93471  bytes 7907
+# revid 25713  2026-12-11T16:36:37Z  by Darkhooper
+# 备注: the animation cancel is a QoL feature, not a proper mechanic of the camera, it's not necessary to mention it.
+# sha256 6c45157ab36973439cd19e09ab454d57c1d70ce62d5fa6d6d57a121ac28d442f  bytes 7875
 # 源: https://phasmophobia.fandom.com/api.php
 
 {{Equipment Template
@@ -45,7 +46,7 @@ Holding the {{Control|Use}} button while holding the active video camera will st
 {{Main|Media}}
 The 5 labeled videos recorded in the journal will reward the player with [[money]] and [[experience]]. Like other media evidence, the value of a video is determined by its ''Unique'' or ''Duplicate'' stamp. While the first video of a subject will grant full reward, additional videos of the same subject captured during the same contract will provide only 20% of the normal reward.
 
-Even when there are no available slots for videos inside the journal (which can hold 5 videos for the whole team), further recordings will still count for [[Objectives|objectives]] and the [[Phantom]]'s behaviour.
+If all five video slots in the journal are full, recording the ghost cannot complete the [[Objectives|ghost video objective]]. It will still make the [[Phantom]] disappear, however.
 
 ==Tips==
 *The video camera's night vision function can be very useful when using a [[D.O.T.S. Projector]] as the [[ghost]]'s silhouette may be easier to see with night vision.

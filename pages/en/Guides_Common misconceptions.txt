@@ -1,7 +1,7 @@
 # Guides/Common misconceptions
-# revid 25665  2026-12-11T01:17:02Z  by FutureApollo765
-# 备注: Update the ghost-name advice and clarify the Goryo exception to the sanity wish.
-# sha256 f813a9c480ef167adee6dc5ba37f11b6aecac1d16614916b23b6b3f05f491619  bytes 21956
+# revid 25677  2026-12-11T03:05:35Z  by Darkhooper
+# 备注: we're not gonna include exceptions to exceptions - some specific behaviors can be found on their relevant pages / rephrased a paragraph and removed unnecessary reference
+# sha256 05ef51e1982cf06e57be66906edf215b77232a4170ade5d7b7b418599cf33a55  bytes 21754
 # 源: https://phasmophobia.fandom.com/api.php
 
 This guide dispels '''common misconceptions''' and myths about game mechanics in ''Phasmophobia''.
@@ -53,11 +53,11 @@ In theory, this is true, but this will vary widely depending on the ghost's abil
 *A ghost in the Foyer of [[Bleasdale Farmhouse]] would have to minimally change favourite rooms to the Upstairs Hallway first, before possibly changing to the Attic.
 *A ghost in the A/B blocks of [[Prison]] would find it very hard to change rooms to the front section of the map, since the intermediate hallway cannot be chosen as a favourite room.
 
-In general, the further a room is from the ghost's current favourite room, the lower the chance is of the ghost changing its favourite room to there. Exceptions include [[Wraith]]s, [[Phantom]]s and [[Banshee]]s which have an ability to travel directly to a player's location no matter how far away said player is (and subsequently have a chance to change their favourite room to a nearby room), and the "I wish for sanity" [[Monkey Paw]] wish, which changes the ghost's favourite room to a random room, which can be anywhere on the map. A [[Goryo]] keeps its favourite room when this wish is used.
+In general, the further a room is from the ghost's current favourite room, the lower the chance is of the ghost changing its favourite room to there. Exceptions include [[Wraith]]s, [[Phantom]]s and [[Banshee]]s which have an ability to travel directly to a player's location no matter how far away said player is (and subsequently have a chance to change their favourite room to a nearby room), and the "I wish for sanity" [[Monkey Paw]] wish, which changes the ghost's favourite room to a random room, which can be anywhere on the map.
 
 ==Hunt==
 ===Ghosts can be triggered to hunt by swearing at them/addressing them in certain ways===
-This is not true. Calling the ghost by name no longer gives it an [[activity]] boost. Players can use the [[Voice chat#Voice commands|requests]] in the [[journal]] to ask for an interaction or a sign of its presence.<ref>[https://www.kineticgames.co.uk/news/phasmophobia-v02000-resonance-patch-notes Kinetic Games, Resonance patch notes, 24 November 2026.]</ref> The only ghost which may hunt more often when players are talking near it is the [[Yokai]], and this merely raises the hunt sanity threshold rather than causing it to hunt on command (and additionally concerns ''any'' sort of speech, not just trigger words/phrases). In other words, there are no ways to make ghosts start hunting simply by being vocally active.
+This is not true. While ghosts used to have an [[activity]] boost from recognized phrases, they can now only react to [[Voice chat#Voice commands|voice commands]] issued by the players, which elicit very specific actions. The only ghost which may hunt more often when players are talking near it is the [[Yokai]], and this merely raises the hunt sanity threshold rather than causing it to hunt on command (and additionally concerns ''any'' sort of speech, not just trigger words/phrases). In other words, there are no ways to make ghosts start hunting simply by being vocally active.
 
 ===Ghosts who have EMF Level 5 evidence will give it out during hunts===
 This is only ''partially'' true. While hunting, the Ghost still makes EMF interactions when it interacts with the environment. For example, if the ghost touches a door while searching for players, the door will still make a readable interaction. Once the ghost goes far enough away/stops hunting, which makes electronic equipment usable, one can then read the EMF level from that door, which could potentially be a level 5 reading.  

@@ -1,7 +1,7 @@
 # 42 Edgefield Road
-# revid 25652  2026-12-10T23:11:50Z  by FutureApollo765
-# 备注: Correct the bedroom count in the lead to match the reworked map and the Structure section.
-# sha256 481cbf0f5038fcfc79f0a92010640690d54c7bd4d4adb8d7a44161831975f31c  bytes 5122
+# revid 25694  2026-12-11T13:06:15Z  by FutureApollo765
+# 备注: Document the basement and kitchen redesign in the 0.21.0 history entry.
+# sha256 a8b0643f812ff95ae3564181107fc886c685b77f5d95f1935fbc6275abe4282e  bytes 5227
 # 源: https://phasmophobia.fandom.com/api.php
 
 {{Location
@@ -154,7 +154,7 @@ Edgefield Monkey.png|The [[Monkey Paw]] spawns in a pizza box in the Gamer Bedro
 |Renamed Edgefield Street House to 42 Edgefield Road.
 |-
 ![[0.21.0]]
-|Complete visual overhaul with all new assets, interactable props to play with, and secrets to discover.
+|Complete visual overhaul with all new assets, interactable props to play with, and secrets to discover. The rework retained the overall layout and redesigned several areas, including the basement and kitchen.
 |}<br>
 {{MapNav}}
 [[Category:Maps]]

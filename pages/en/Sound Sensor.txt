@@ -1,7 +1,7 @@
 # Sound Sensor
-# revid 25402  2026-11-26T16:37:36Z  by Darkhooper
-# 备注: EMF 5 can now be detected by sound sensors
-# sha256 8e63022b126196f859a82c1a0efc685ab8aa30bc6d753115f994796d9d6eea48  bytes 5740
+# revid 25704  2026-12-11T16:03:12Z  by FutureApollo765
+# 备注: Add the Resonance sound markers to the Sound Sensor history.
+# sha256 a8f77704612a8c9e32336f2357abf2b9fdd29d9a1bae7d7b6290a616eb34fc16  bytes 5883
 # 源: https://phasmophobia.fandom.com/api.php
 
 {{Equipment Template
@@ -96,6 +96,9 @@ The Tier III Sound Sensor has two additional modes which can be switched to by {
 |-
 ![[0.10.0]]
 |Sound sensors can now be muted from the truck.
+|-
+![[0.20.0]]
+|The truck map now marks the location of sounds detected by a sound sensor and distinguishes single sounds from looping sounds.
 |}<br>
 
 {{Equipment nav}}

@@ -1,6 +1,7 @@
 # Thaye
-# revid 25273  2026-11-06T23:41:16Z  by Darkhooper
-# sha256 a88c425d898cefdc3f4c8e5b00581e93f162088a15ce80d4ff12869ba8369594  bytes 8048
+# revid 25705  2026-12-11T16:04:27Z  by FutureApollo765
+# 备注: Update the Thaye investigation tips for the current media requirements.
+# sha256 33b9b1a16a0069f1d947389b77b8f5321f75600c75055239f5cccefa03c81847  bytes 8097
 # 源: https://phasmophobia.fandom.com/api.php
 
 {{Ghost
@@ -140,7 +141,7 @@ One must be careful not to confuse the [[Obambo]]'s two distinct hunt speeds and
 
 One could identify a Thaye through its hunting behaviour; if it is fast early in the contract, slows down over several hunts as players continue spending time near it, and does not gain speed with continuous line-of-sight (LOS), then a Thaye is likely. Unlike a Thaye, the Obambo does gain speed with continuous LOS, and can also change base speeds during a hunt, making this a clear way to differentiate the two. Likewise, if the ghost hunts early and has high levels of activity, but becomes less willing to hunt, interact, or perform ghost events over time, this could also point to a Thaye.
 
-Because ghost events and interactions are more common early on, one should use this opportunity to complete any non-hunt related objectives or fill the [[journal]] with photos. Taking the hunt sanity threshold into consideration, if one is careful with how they interact with the ghost, a (near-)perfect contract can be achieved easily. However, if players spend excessive time in the ghost room and cause the Thaye to age quickly, and are not careful with their [[cursed possession]] usage to compensate for the loss in activity, completing objectives and obtaining photo evidence could become an annoying (or boring) task.
+While the Thaye is young, its frequent ghost events and interactions give players more opportunities to complete non-hunt objectives and collect unique [[Media|photos, videos and sound recordings]] for a Perfect Investigation. Taking the hunt sanity threshold into consideration, if one is careful with how they interact with the ghost, a (near-)perfect contract can be achieved easily. However, if players spend excessive time in the ghost room and cause the Thaye to age quickly, and are not careful with their [[cursed possession]] usage to compensate for the loss in activity, completing objectives and collecting unique media could become an annoying (or boring) task.
 
 Hunt-related objectives on the other hand are best left for when the ghost has aged enough that it is no longer a major threat; after aging 4 times, a Thaye will be slower than the player's average speed if continuously sprinting off-cooldown, and after aging 3 more times (for 7 times in total), it will be slower than the player's walking speed, allowing it to be easily looped. Staying in the ghost room for a period of time to age them to safe levels, then using a cursed possession to force a hunt is a safe way of completing many objectives such as escaping the ghost during a hunt.
 

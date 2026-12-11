@@ -1,7 +1,7 @@
 # Bone Evidence
-# revid 25295  2026-11-10T09:17:22Z  by Darkhooper
-# 备注: clarification
-# sha256 67f2c3deda2ed0de7090c9fcb83321555cab818486883b16a963a025f4d3c01e  bytes 4679
+# revid 25671  2026-12-11T01:18:09Z  by FutureApollo765
+# 备注: Add dowsing rods and their floor indication to the bone-finding tips.
+# sha256 1a201245fb3b9756d64f2ab523efaeb6c7969fd80cc3a9db6b883ff418c9c7d5  bytes 4843
 # 源: https://phasmophobia.fandom.com/api.php
 
 {{Item Template
@@ -70,6 +70,7 @@ Bottom Shelf (Left to Right):
 
 ==Tips==
 *As the bone's spawn location is relatively random, the bone may be hard to find. As a general rule of thumb, if you cannot stand in a particular spot (on top of kitchen counters, cabinets etc.), the bone is unlikely to spawn there. Bones should not spawn in closets, lockers, and small tents, since the ghost technically cannot enter them. With that being said, it should be noted that these delimitations are ''not'' foolproof, certain factors such as physics glitches or areas erroneously marked as pathable by the ghost may cause the bone to spawn in unexpected locations such as on top of furniture or in bathtubs.
+*[[Dowsing Rods]] can help locate the bone. When the player is directly above or below it and within range, Tier II and III rods tilt towards the floor or ceiling.
 *Having bones that are thin or camouflage into the background may increase the difficulty of finding them, though it is also possible to miss bones that are in plain sight.
 *If you have not found the bone a while after completing other objectives and identifying the ghost, it may be wise to move on to avoid wasting time (and potentially lives) looking for it.
 *Dead players are able to see the bone, so searching for the bone may give them something to do while waiting for the game to finish. They could potentially lead the remaining living players to the bone by throwing an object to guide the way.

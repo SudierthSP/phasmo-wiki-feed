@@ -1,7 +1,7 @@
 # Music Box
-# revid 25163  2026-10-28T09:15:48Z  by JohnTrolll
-# 备注: /* Activation and usage */
-# sha256 9c202c1eca54e35a46fda26a57fa557696827c5b6144fd01273c5ff26d2790a2  bytes 8011
+# revid 25708  2026-12-11T16:09:49Z  by Darkhooper
+# 备注: images from reworked maps
+# sha256 cc801be95575c77186445dfb1360117efb3896d7fecbc66f24fcbe7f1ed80b5f  bytes 7999
 # 源: https://phasmophobia.fandom.com/api.php
 
 {{Item_Template
@@ -71,9 +71,9 @@ Players should be especially careful when using a Music Box if the ghost is a [[
 File:Music Box.png|Music box in the lobby showcase
 File:Musicbox woodwind.jpg|Music box in [[Camp Woodwind]]
 File:Musicbox ridgeview girlsbedroom.png|Music box in [[10 Ridgeview Court]]
-File:Musicbox edgefield livingroom.png|Music box in [[42 Edgefield Road]]
-File:Bleasdale-Music Box.jpg|Music box in [[Bleasdale Farmhouse]]
-File:Willow-MusicBox.jpg|Music box in [[13 Willow Street]]
+File:Edgefield Music.png|Music box in [[42 Edgefield Road]]
+File:Bleasdalereworked box.png|Music box in [[Bleasdale Farmhouse]]
+File:Willow-MusicBox.png|Music box in [[13 Willow Street]]
 </gallery>
 
 ==Trivia==

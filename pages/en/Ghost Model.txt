@@ -1,7 +1,7 @@
 # Ghost Model
-# revid 25655  2026-12-10T23:20:15Z  by FutureApollo765
-# 备注: Document the change to Krampus ghost names and models in v0.21.0.
-# sha256 fba3416f10e7a07ffcee3777518167c1ad32ca9b5927317899688ea8aaddc143  bytes 3905
+# revid 25673  2026-12-11T02:18:37Z  by Darkhooper
+# 备注: it's the same model for female Krampus
+# sha256 a6828cfbb98cdca0b4de82189daebefb399d77136663b0750fd76ec52aae92d3  bytes 3789
 # 源: https://phasmophobia.fandom.com/api.php
 
 Ghost model is the appearance of a [[ghost]]. There are currently seven male and four female ghost models in ''Phasmophobia'', totalling 11 different ghost models. Each model can also appear as a shadowy or translucent version of itself during [[ghost event]]s.
@@ -49,7 +49,7 @@ For Christmas 2023, the ghost would transform into a snowman after all dancing s
 
 For Easter 2024, the ghost on [[Camp Woodwind]] would become a Forest Spirit after all five of its minions are photographed. The Forest Spirit came back for Easter 2025 and would appear on maps featuring the ''Cursed Hollow'' event.
 
-For the ''Winter's Jest'' event, ghosts on specific maps used a special Krampus model. As of version [[0.21.0]], Krampus can appear with either male or female ghost names and models.<ref>[https://kineticgames.co.uk/news/phasmophobia-v02100-december-update-patch-notes Kinetic Games, December Update Patch Notes], Ghosts.</ref>
+For the ''Winter's Jest'' event, ghosts on specific maps used a special Krampus model. Before version [[0.21.0]], Krampus could only be a male ghost, eliminating the [[Banshee]] and the [[Dayan]] on event maps.
 
 During the Phasmophobia by Alan Wake event, the ghost had a cultist model, wearing a raincoat and a deer mask.
 
@@ -76,6 +76,6 @@ File:Cultist Ghost.png|The Cultist ghost
 |-
 |Added more animations for Patient 07.
 |}
-[[ru:Модель призрака]]
 [[Category:Ghosts]]
 [[fr:Modèle d'entité]]
+[[ru:Модель призрака]]

@@ -1,7 +1,7 @@
 # Door
-# revid 25410  2026-11-27T01:02:37Z  by Darkhooper
-# 备注: correction
-# sha256 5f73dc2a90f88397b1c315a59cea30d26b609ac5f6c38618f25f33e1544296bd  bytes 6565
+# revid 25701  2026-12-11T16:02:54Z  by FutureApollo765
+# 备注: Clarify when a hunt locks a wing at Sunny Meadows.
+# sha256 db6a08ed6a8be441bda04b34885b18654066604fc917421b67767fb4e228965a  bytes 6672
 # 源: https://phasmophobia.fandom.com/api.php
 
 '''Doors''' are map elements that play an important role in ''Phasmophobia''. They are crucial to the game's mechanics and provide help during investigations.
@@ -72,7 +72,7 @@ Ghosts cannot interact with doors that are being held by a player. There are two
 
 During certain [[ghost event]]s, all passageway doors in the room/area (including the exit door, if applicable) will slam shut without shaking beforehand. Though this creates [[EMF]] readings on affected doors, [[Ultraviolet|fingerprints]] will not be left on them.
 
-When a hunt begins, all exit doors and certain wing doors in Sunny Meadows will close and lock for the duration of the hunt. This is not considered as an interaction.
+When a hunt begins, all exit doors close and lock for the duration of the hunt. At [[Sunny Meadows Mental Institution|Sunny Meadows]], the doors leading out of a wing also lock if the ghost and at least one player are in that wing. This is not considered as an interaction.
 
 ===Rewards===
 {{Main|Media}}

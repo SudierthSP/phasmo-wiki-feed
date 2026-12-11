@@ -1,6 +1,6 @@
 {
   "fmt": 2,
-  "updated": "2026-12-11T01:17:58.733Z",
+  "updated": "2026-12-11T16:45:28.143Z",
   "api": "https://phasmophobia.fandom.com/api.php",
   "pageCount": 383,
   "redirectCount": 57,
@@ -106,8 +106,8 @@
       "redirect": false
     },
     "Ghost": {
-      "revid": 25391,
-      "ts": "2026-11-25T17:47:18Z",
+      "revid": 25702,
+      "ts": "2026-12-11T16:02:57Z",
       "redirect": false
     },
     "Salt shaker": {
@@ -121,8 +121,8 @@
       "redirect": false
     },
     "Ghost Room": {
-      "revid": 25666,
-      "ts": "2026-12-11T01:17:20Z",
+      "revid": 25678,
+      "ts": "2026-12-11T03:08:41Z",
       "redirect": false
     },
     "Mare": {
@@ -211,8 +211,8 @@
       "redirect": false
     },
     "Site Map": {
-      "revid": 25386,
-      "ts": "2026-11-25T11:52:16Z",
+      "revid": 25703,
+      "ts": "2026-12-11T16:03:09Z",
       "redirect": false
     },
     "Head Gear": {
@@ -241,13 +241,13 @@
       "redirect": false
     },
     "Sound Sensor": {
-      "revid": 25402,
-      "ts": "2026-11-26T16:37:36Z",
+      "revid": 25704,
+      "ts": "2026-12-11T16:03:12Z",
       "redirect": false
     },
     "Video Camera": {
-      "revid": 25366,
-      "ts": "2026-11-24T17:32:32Z",
+      "revid": 25713,
+      "ts": "2026-12-11T16:36:37Z",
       "redirect": false
     },
     "Tripod": {
@@ -306,8 +306,8 @@
       "redirect": false
     },
     "42 Edgefield Road": {
-      "revid": 25652,
-      "ts": "2026-12-10T23:11:50Z",
+      "revid": 25694,
+      "ts": "2026-12-11T13:06:15Z",
       "redirect": false
     },
     "Bleasdale Farmhouse": {
@@ -326,8 +326,8 @@
       "redirect": false
     },
     "Bone Evidence": {
-      "revid": 25295,
-      "ts": "2026-11-10T09:17:22Z",
+      "revid": 25671,
+      "ts": "2026-12-11T01:18:09Z",
       "redirect": false
     },
     "Difficulty": {
@@ -356,8 +356,8 @@
       "redirect": false
     },
     "Player": {
-      "revid": 24464,
-      "ts": "2026-08-18T08:25:54Z",
+      "revid": 25695,
+      "ts": "2026-12-11T13:06:24Z",
       "redirect": false
     },
     "Objective Board": {
@@ -366,8 +366,8 @@
       "redirect": false
     },
     "Phasmophobia": {
-      "revid": 25664,
-      "ts": "2026-12-11T01:16:57Z",
+      "revid": 25676,
+      "ts": "2026-12-11T02:50:26Z",
       "redirect": false
     },
     "Ghost event": {
@@ -446,8 +446,8 @@
       "redirect": false
     },
     "Car": {
-      "revid": 24248,
-      "ts": "2026-07-24T04:35:26Z",
+      "revid": 25709,
+      "ts": "2026-12-11T16:12:13Z",
       "redirect": false
     },
     "Basketball": {
@@ -471,13 +471,13 @@
       "redirect": false
     },
     "Ghost Model": {
-      "revid": 25655,
-      "ts": "2026-12-10T23:20:15Z",
+      "revid": 25673,
+      "ts": "2026-12-11T02:18:37Z",
       "redirect": false
     },
     "Money": {
-      "revid": 24268,
-      "ts": "2026-07-24T04:38:36Z",
+      "revid": 25706,
+      "ts": "2026-12-11T16:04:38Z",
       "redirect": false
     },
     "Prison": {
@@ -501,8 +501,8 @@
       "redirect": false
     },
     "Key": {
-      "revid": 25669,
-      "ts": "2026-12-11T01:17:46Z",
+      "revid": 25681,
+      "ts": "2026-12-11T03:35:37Z",
       "redirect": false
     },
     "Optional Objective": {
@@ -606,8 +606,8 @@
       "redirect": false
     },
     "Removed Features": {
-      "revid": 24414,
-      "ts": "2026-08-03T21:12:15Z",
+      "revid": 25692,
+      "ts": "2026-12-11T13:05:55Z",
       "redirect": false
     },
     "Guides": {
@@ -626,8 +626,8 @@
       "redirect": false
     },
     "Guides/Common misconceptions": {
-      "revid": 25665,
-      "ts": "2026-12-11T01:17:02Z",
+      "revid": 25677,
+      "ts": "2026-12-11T03:05:35Z",
       "redirect": false
     },
     "0.29.6": {
@@ -691,8 +691,8 @@
       "redirect": false
     },
     "Guides/Locating the ghost": {
-      "revid": 25667,
-      "ts": "2026-12-11T01:17:25Z",
+      "revid": 25679,
+      "ts": "2026-12-11T03:20:51Z",
       "redirect": false
     },
     "0.4.1.0": {
@@ -781,8 +781,8 @@
       "redirect": false
     },
     "Experience": {
-      "revid": 25360,
-      "ts": "2026-11-24T16:05:25Z",
+      "revid": 25688,
+      "ts": "2026-12-11T13:04:59Z",
       "redirect": false
     },
     "Planned updates and features": {
@@ -806,8 +806,8 @@
       "redirect": false
     },
     "Music Box": {
-      "revid": 25163,
-      "ts": "2026-10-28T09:15:48Z",
+      "revid": 25708,
+      "ts": "2026-12-11T16:09:49Z",
       "redirect": false
     },
     "Haunted Mirror": {
@@ -991,8 +991,8 @@
       "redirect": false
     },
     "Thaye": {
-      "revid": 25273,
-      "ts": "2026-11-06T23:41:16Z",
+      "revid": 25705,
+      "ts": "2026-12-11T16:04:27Z",
       "redirect": false
     },
     "0.6.2.1": {
@@ -1031,8 +1031,8 @@
       "redirect": false
     },
     "Door": {
-      "revid": 25410,
-      "ts": "2026-11-27T01:02:37Z",
+      "revid": 25701,
+      "ts": "2026-12-11T16:02:54Z",
       "redirect": false
     },
     "Camp Woodwind": {
@@ -1051,13 +1051,13 @@
       "redirect": false
     },
     "Shop": {
-      "revid": 25658,
-      "ts": "2026-12-10T23:40:09Z",
+      "revid": 25711,
+      "ts": "2026-12-11T16:23:10Z",
       "redirect": false
     },
     "Main menu board": {
-      "revid": 24011,
-      "ts": "2026-06-28T21:45:53Z",
+      "revid": 25707,
+      "ts": "2026-12-11T16:04:41Z",
       "redirect": false
     },
     "0.7.0.1": {
@@ -1106,8 +1106,8 @@
       "redirect": false
     },
     "Special events": {
-      "revid": 25657,
-      "ts": "2026-12-10T23:39:55Z",
+      "revid": 25710,
+      "ts": "2026-12-11T16:20:16Z",
       "redirect": false
     },
     "0.7.1.2": {
@@ -1211,8 +1211,8 @@
       "redirect": false
     },
     "Monkey Paw": {
-      "revid": 25659,
-      "ts": "2026-12-10T23:40:24Z",
+      "revid": 25675,
+      "ts": "2026-12-11T02:38:13Z",
       "redirect": false
     },
     "0.8.1.1": {
@@ -1816,8 +1816,8 @@
       "redirect": false
     },
     "Cosmetics": {
-      "revid": 25660,
-      "ts": "2026-12-10T23:40:41Z",
+      "revid": 25712,
+      "ts": "2026-12-11T16:24:25Z",
       "redirect": false
     },
     "Watch": {
@@ -1911,8 +1911,8 @@
       "redirect": false
     },
     "0.21.0": {
-      "revid": 25605,
-      "ts": "2026-12-09T17:27:10Z",
+      "revid": 25693,
+      "ts": "2026-12-11T13:06:11Z",
       "redirect": false
     },
     "0.21.0.1": {

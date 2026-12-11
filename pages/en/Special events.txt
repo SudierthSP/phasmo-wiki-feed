@@ -1,7 +1,7 @@
 # Special events
-# revid 25657  2026-12-10T23:39:55Z  by FutureApollo765
-# 备注: Note Maple Lodge Campsite's absence from the event rotation at launch.
-# sha256 a9d0cbae080ac7128daf463d09164bbc2eb9814b2d8bf469eab7df0bac19ab03  bytes 27398
+# revid 25710  2026-12-11T16:20:16Z  by FutureApollo765
+# 备注: Clarify coal requests, when an incorrect gift increases hunt speed, and when the coal pile appears.
+# sha256 f4562b13d10a729e4cdd9b10e29859c0e495d1c62be39e3f08fef0f87dd8b7a8  bytes 27796
 # 源: https://phasmophobia.fandom.com/api.php
 
 This page lists '''special events''' that have occured within ''Phasmophobia''. Some events will give out trophies, which will be displayed in the [[lobby]].
@@ -364,7 +364,7 @@ A total of 3,500 event points was required to complete all 5 personal goals. The
 !id="Holiday 2026"|Holiday 2026
 |-
 |
-The ''Winter's Jest'' event was brought back for Holiday 2026, lasting from 8 December 2026 until 5 January 2027.
+The ''Winter's Jest'' event was brought back for Holiday 2026, lasting from 8 December 2026 until 5 January 2027. Four double XP weekends were scheduled for 11–14 December, 18–21 December, 25–28 December, and 1–4 January.<ref>[https://www.kineticgames.co.uk/news/edgefield-rework-player-character-visual-update-winters-jest-launch Kinetic Games, December update announcement, 1 December 2026.]</ref>
 
 Players could add progress to the community/personal goal by doing the following on event maps:
 *Identify ghosts correctly and survive (10 points per ghost with 1 additional point per difficulty multiplier)
@@ -373,11 +373,11 @@ Players could add progress to the community/personal goal by doing the following
 *Drop items in Krampus' bag (10 points per completed list)
 Contracts with a difficulty multiplier below 1x would reward no points.
 
-When Krampus' list was completed, a small gift would also be rewarded, containing items that could only be used in that contract among either [[equipment]] of various tiers, cookies that restore [[sanity]] (working like the Tier 1 [[Sanity Medication]]), or the snowball gun from the [[#Holiday 2023|Holiday 2023 event]]. However, if an incorrect item was dropped in the bag, the list could no longer be completed, the small gift would reward coal, and the ghost would become 15% faster during hunts.
+When Krampus' list was completed, a small gift would also be rewarded, containing items that could only be used in that contract among either [[equipment]] of various tiers, cookies that restore [[sanity]] (working like the Tier 1 [[Sanity Medication]]), or the snowball gun from the [[#Holiday 2023|Holiday 2023 event]]. Coal was one of the gifts Krampus could request. Dropping an incorrect item into the bag prevented players from completing the list and immediately increased the ghost's hunting speed by 15%. A pile of coal appeared only when a player opened the small gift.
 
 Each day, three maps were chosen to host the event among: [[6 Tanglewood Drive]], [[10 Ridgeview Court]], [[13 Willow Street]], [[42 Edgefield Road]], [[Camp Woodwind]], [[Bleasdale Farmhouse]], [[Grafton Farmhouse]], [[Maple Lodge Campsite]], [[Point Hope]], and [[Nell's Diner]]. At the launch of [[0.21.0]], [[Maple Lodge Campsite]] was missing from the event rotation.
 
-Players who contributed points during the event can claim a community reward the next time they play after its goal is reached, even if the event has ended. The rewards for each goal were:
+Players who contributed points during the event could claim a community reward on their next login after its goal is reached, even if the event has ended. The rewards for each goal were:
 *Community Goal 1: Doom Sleigher ID Card
 *Community Goal 2: Winter's Jest 2026 Charm & Animated Doom Sleigher ID Card
 *Personal Goal 1: Winter's Jest Cosmetics
@@ -392,6 +392,8 @@ A total of 3,500 event points was required to complete all 5 personal goals. The
 ==See also==
 *[[Contests and giveaways]]
 
+==References==
+{{Reflist}}
 [[Category:Gameplay]]
 [[Category:Events]]
 [[fr:Événements spéciaux]]

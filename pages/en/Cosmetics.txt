@@ -1,6 +1,6 @@
 # Cosmetics
-# revid 25660  2026-12-10T23:40:41Z  by FutureApollo765
-# 备注: Fix the character model section link in the introduction.
+# revid 25712  2026-12-11T16:24:25Z  by Darkhooper
+# 备注: Undo revision [[Special:Diff/25697|25697]] by [[Special:Contributions/FutureApollo765|FutureApollo765]] ([[User talk:FutureApollo765|talk]])
 # sha256 0d64bb016db3e1aebffe1d35efa2ca3a5cf9c15e2780764f67b687cedd922005  bytes 29717
 # 源: https://phasmophobia.fandom.com/api.php
 

@@ -1,7 +1,7 @@
 # Site Map
-# revid 25386  2026-11-25T11:52:16Z  by Darkhooper
-# 备注: sound picked up by sound sensor
-# sha256 03613e39eb0eb13052d0325add4b6af8c126c5c076dd84bd44a808682ca6bb6d  bytes 2135
+# revid 25703  2026-12-11T16:03:09Z  by FutureApollo765
+# 备注: Distinguish single and looping sounds on the truck map.
+# sha256 2a2b82e4e3bfd0ec14b8a53d0c47eb0e94bafc74768a711b814e439d896209c8  bytes 2153
 # 源: https://phasmophobia.fandom.com/api.php
 
 [[File:Site map.png|thumb|The site map of 6 Tanglewood Drive, with a motion sensor and sound sensor placed.]]
@@ -17,7 +17,7 @@ Depending on the map, the Site Map may either be a birds-eye view of the whole a
 
 On both styles of the Site Map, a couple pieces of [[equipment]] are visible on it when placed:
 *[[Motion Sensor]]s, which show as a red bar (Tiers 1 and 2) or a red circle (Tier 3). The icon will flash green and make an audible beep when the motion sensor is activated.
-*[[Sound Sensor]]s, which show as a yellow circle showing their effective area. When the sound sensor picks up a sound, a small white circle will briefly appear inside the yellow circle, at the sound's location.
+*[[Sound Sensor]]s, which show as a yellow circle showing their effective area. A small white marker flashes at the location of a detected sound. If the sound loops, the marker keeps flashing for as long as the sensor detects it.
 
 {{Control|Interacting}} with the two arrows on the left side of the screen allows players to switch to either the next floor up or down. These arrows do not "wrap around" when reaching the uppermost or lowermost floor; the opposing arrow must be clicked to switch floors.
 
