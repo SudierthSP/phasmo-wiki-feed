@@ -1,0 +1,20 @@
+# 0.21.0.1
+# revid 4359  2026-12-11T00:35:24Z  by FutureApollo765
+# 备注: 建立 0.21.0.1 热修条目，收录官方公告的三项修复。
+# sha256 37597cf817b800099a7ec24489e6fe08501172e2b221ab0ff1a831a2bbd70d49  bytes 661
+# 源: https://phasmophobia.fandom.com/zh/api.php
+
+{{Infobox Version
+| release_date=2026年12月9日
+| previous_major_version=[[0.21.0]]
+}}
+'''0.21.0.1''' 是于 2026 年 12 月 9 日面向所有平台发布的热修更新。<ref>[https://www.kineticgames.co.uk/news/phasmophobia-hotfix-v0.21.0.1 Kinetic Games，《Phasmophobia - Hotfix v0.21.0.1》，2026年12月9日。]</ref>
+
+==修复漏洞==
+* 修复了 Xbox 上游戏帧率低于预期的问题。
+* 修复了多人游戏中关闭地图活动开关后，玩家获得的活动积分为 0 的问题。
+* 修复了 Steam 版在使用不支持 DirectX 11.1 的显卡并开启视觉适应时出现黑屏的问题。
+
+==参考资料==
+{{Reflist}}
+{{VersionNav}}

@@ -1,6 +1,6 @@
 # Third-party tools
-# revid 25307  2026-11-17T08:58:36Z  by Jobus00
-# sha256 ef04fbda61dfa192424dd9915552266d9356aa83d3340b753af6ef6d78c09a75  bytes 8038
+# revid 25646  2026-12-10T09:11:58Z  by Jobus00
+# sha256 a23498f9e36a5f14b9c853cfe4cc06134b4cb7e5b4dc9b30ed2448dd730fc0b9  bytes 8036
 # 源: https://phasmophobia.fandom.com/api.php
 
 This page provides a list of '''third-party tools''' you may use to aid your investigations in ''Phasmophobia''.
@@ -16,6 +16,13 @@ Note that this list mainly consists of external websites or programs that do not
 !Link
 !Last update
 !Author
+|-
+|PhasmoHelper
+|Primary Evidence, Secondary Evidence, Ghost Information, Phrases, Nightmare Mode
+|Website (mobile-friendly)
+|[https://jobus0.github.io/phasmohelper/ Website]
+|[[0.21.0]]
+|Jobus
 |-
 |(PET) Phasmophobia Evidence Tool
 |Primary Evidence, Secondary Evidence,  0 Evidence. Evidence Information, Ghost Information, Equipment Information, Cursed Possession Information. Footsteps. Passive/Active Sanity Drain tool. Weather/Room Temperature tool. Maps. Objectives. Timer (Operation Phase, Smudge, Cooldown, Hunt, Fingerprints). Nightmare Mode, Insanity Mode, Weekly Challenge Mode, Custom Difficulty Mode. Blood Moon Mode. Multi-Language. Newsletter.
@@ -51,13 +58,6 @@ Note that this list mainly consists of external websites or programs that do not
 |[https://zero-network.net/phasmo-cheat-sheet/map-explorer/ Website]<br>[https://discord.gg/afpvC7Bf7Y Discord]
 ||[[0.19.0]]
 |Ty Bayn (Zero-Network), Fantismal (maps)
-|-
-|PhasmoHelper
-|Primary Evidence, Secondary Evidence, Ghost Information, Phrases, Nightmare Mode
-|Website (mobile-friendly)
-|[https://jobus0.github.io/phasmohelper/ Website]
-|[[0.19.1.0]]
-|Jobus
 |-
 |PhasmoSync
 |Primary Evidence, Secondary Evidence, Ghost Information, Timer (Smudge, Cooldown, Hunt), Interactive Maps, BPM Tracker, Contract Mode Multiplayer Sync, Forensic Markers.

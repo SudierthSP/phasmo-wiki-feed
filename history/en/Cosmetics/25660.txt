@@ -1,0 +1,783 @@
+# Cosmetics
+# revid 25660  2026-12-10T23:40:41Z  by FutureApollo765
+# 备注: Fix the character model section link in the introduction.
+# sha256 0d64bb016db3e1aebffe1d35efa2ca3a5cf9c15e2780764f67b687cedd922005  bytes 29717
+# 源: https://phasmophobia.fandom.com/api.php
+
+'''Cosmetics''' allow players to customize their [[Player#Player model|character model]].
+
+Cosmetics can be purchased with [[money]] and equipped from the [[Shop]]'s Customization tab. They serve no actual gameplay purpose.
+
+==List of cosmetics==
+===Hair===
+{| class="fandom-table" style="text-align:center"
+!Cosmetic
+!Available colors
+!Description
+!Requirements
+|-
+|[[File:Male1 Hair.png|100px]]<br>High Taper Fade<br>'''(Amir Kelly)'''
+|{{Colorbox|171717}}{{Colorbox|b99c43}}{{Colorbox|55290f}}{{Colorbox|b36731}}{{Colorbox|6e6e6e}}
+|A taper fade with buzz cut.
+| -
+|-
+|[[File:Male2 Hair.png|100px]]<br>Soft Layered Cut<br>'''(Nic Karlsen)'''
+|{{Colorbox|171717}}{{Colorbox|b99c43}}{{Colorbox|55290f}}{{Colorbox|b36731}}{{Colorbox|6e6e6e}}
+|A medium cut hairstyle with soft layers.
+| -
+|-
+|[[File:Male3 Hair.png|100px]]<br>Classic Slick Back<br>'''(Vince Ravenhill)'''
+|{{Colorbox|171717}}{{Colorbox|b99c43}}{{Colorbox|55290f}}{{Colorbox|b36731}}{{Colorbox|6e6e6e}}
+|A classic slick back hairstyle.
+| -
+|-
+|[[File:Male4 Hair.png|100px]]<br>Layered Shaggy Cut<br>'''(Robin Byrne)'''
+|{{Colorbox|171717}}{{Colorbox|b99c43}}{{Colorbox|55290f}}{{Colorbox|b36731}}{{Colorbox|6e6e6e}}
+|A layered shaggy hairstyle with bangs.
+| -
+|-
+|[[File:Male5 Hair.png|100px]]<br>Buzz Cut Grade 0<br>'''(Bryce Noble)'''
+|{{Colorbox|171717}}{{Colorbox|d0b76c}}{{Colorbox|6e5240}}{{Colorbox|934f25}}{{Colorbox|565656}}
+|A very, very close shave.
+| -
+|-
+|[[File:Male6 Hair.png|100px]]<br>Modern Slick Back<br>'''(Dustin Park)'''
+|{{Colorbox|171717}}{{Colorbox|b99c43}}{{Colorbox|55290f}}{{Colorbox|b36731}}{{Colorbox|6e6e6e}}
+|A modern slick back hairstyle.
+| -
+|-
+|[[File:Female1 Hair.png|100px]]<br>Side-part Twist Out<br>'''(Winona Fields)'''
+|{{Colorbox|171717}}{{Colorbox|b99c43}}{{Colorbox|55290f}}{{Colorbox|b36731}}{{Colorbox|6e6e6e}}
+|A side-parted twist out hairstyle.
+| -
+|-
+|[[File:Female2 Hair.png|100px]]<br>Side Swept Bangs<br>'''(Kira Calçada)'''
+|{{Colorbox|171717}}{{Colorbox|b99c43}}{{Colorbox|55290f}}{{Colorbox|b36731}}{{Colorbox|6e6e6e}}
+|A shoulder-length hairstyle with side swept bangs.
+| -
+|-
+|[[File:Female3 Hair.png|100px]]<br>Low Braid<br>'''(Grace Xu)'''
+|{{Colorbox|171717}}{{Colorbox|b99c43}}{{Colorbox|55290f}}{{Colorbox|b36731}}{{Colorbox|6e6e6e}}
+|A low braided hairstyle.
+| -
+|-
+|[[File:Female4 Hair.png|100px]]<br>Cropped Bob<br>'''(Evie Petrova)'''
+|{{Colorbox|171717}}{{Colorbox|b99c43}}{{Colorbox|55290f}}{{Colorbox|b36731}}{{Colorbox|6e6e6e}}
+|A cropped bob hairstyle.
+| -
+|-
+|[[File:Female5 Hair.png|100px]]<br>Tousled Long Bob<br>'''(Meg Marrs)'''
+|{{Colorbox|000000}}{{Colorbox|b99c43}}{{Colorbox|55290f}}{{Colorbox|b36731}}{{Colorbox|6e6e6e}}
+|A slightly tousled long bob hairstyle.
+| -
+|-
+|[[File:Female6 Hair.png|100px]]<br>Tucked Back Bob<br>'''(Zara Doshi)'''
+|{{Colorbox|171717}}{{Colorbox|b99c43}}{{Colorbox|55290f}}{{Colorbox|b36731}}{{Colorbox|6e6e6e}}
+|A middle-parted hairstyle tucked behind the ears.
+| -
+|}
+
+===Facial hair===
+{| class="fandom-table" style="text-align:center"
+!Cosmetic
+!Available colors
+!Description
+!Requirements
+|-
+|[[File:Male5 Facial Hair.png|100px]]<br>Medium Beard
+|{{Colorbox|171818}}{{Colorbox|bda64d}}{{Colorbox|582b12}}{{Colorbox|b56b2c}}{{Colorbox|656564}}
+|A full beard with trimmed sides.
+| -
+|}
+
+===Piercings===
+{| class="fandom-table" style="text-align:center"
+!Cosmetic
+!Available colors
+!Description
+!Requirements
+|-
+|[[File:Earring Plug.png|100px]]<br>Plug Ear Piercing
+|{{Colorbox|855a2b}}{{Colorbox|d6d6d6}}{{Colorbox|020202}}
+|An everyday plug piercing.
+|$500
+|-
+|[[File:Earring Ring.png|100px]]<br>Hoop Ear Piercing
+|{{Colorbox|d9bd40}}{{Colorbox|dd9b72}}{{Colorbox|d6d6d6}}{{Colorbox|020202}}
+|A classic hoop piercing.
+|$500
+|-
+|[[File:Earring Stud.png|100px]]<br>Stud Ear Piercing
+|{{Colorbox|d9bd40}}{{Colorbox|dd9b72}}{{Colorbox|d6d6d6}}{{Colorbox|020202}}
+|A standard stud piercing.
+|$500
+|-
+|[[File:Eyebrow Ring.png|100px]]<br>Ring Brow Piercing
+|{{Colorbox|d9bd40}}{{Colorbox|dd9b72}}{{Colorbox|d6d6d6}}{{Colorbox|020202}}
+|Raise some brows with this ring piercing.
+|$500
+|-
+|[[File:Eyebrow Stud.png|100px]]<br>Barbell Brow Piercing
+|{{Colorbox|d9bd40}}{{Colorbox|dd9b72}}{{Colorbox|d6d6d6}}{{Colorbox|020202}}
+|Raise the bar with this barbell piercing.
+|$500
+|-
+|[[File:Lip Stud.png|100px]]<br>Stud Lip Piercing
+|{{Colorbox|d9bd40}}{{Colorbox|dd9b72}}{{Colorbox|d6d6d6}}{{Colorbox|020202}}
+|Embody the 'cool' Investigator with a lip piercing.
+|$500
+|-
+|[[File:Nose Ring.png|100px]]<br>Ring Nose Piercing
+|{{Colorbox|d9bd40}}{{Colorbox|dd9b72}}{{Colorbox|d6d6d6}}{{Colorbox|020202}}
+|Show those ghosts your sense of style with a nose piercing... or two!
+|$500
+|-
+|[[File:Nose Stud.png|100px]]<br>Stud Nose Piercing
+|{{Colorbox|d9bd40}}{{Colorbox|dd9b72}}{{Colorbox|d6d6d6}}{{Colorbox|020202}}
+|Add this for a small but impactful addition to your style!
+|$500
+|}
+
+===Accessories===
+{| class="fandom-table" style="text-align:center"
+!Cosmetic
+!Available colors
+!Description
+!Requirements
+|-
+|[[File:Solid Glasses.png|100px]]<br>Full-rimmed Square Glasses
+| -
+|Brings everything into focus.
+|$500
+|-
+|[[File:Horn Rimmed Glasses.png|100px]]<br>Semi-rimless Rounded Glasses
+| -
+|Glasses with a practical style.
+|$500
+|-
+|[[File:Round Glasses.png|100px]]<br>Slim-framed Round Glasses
+| -
+|Glasses with a studious style.
+|$500
+|-
+|[[File:Round Glasses 2.png|100px]]<br>Slim-framed Aviator Glasses
+| -
+|Glasses with a classic style.
+|$500
+|-
+|[[File:Ring 1 Gold.png|100px]]<br>Plain Band
+|{{Colorbox|d3a721}}{{Colorbox|dc815f}}{{Colorbox|d4d4d4}}{{Colorbox|0a0a0a}}
+|A clean, minimalist band.
+|$500
+|-
+|[[File:Ring 2 gold.png|100px]]<br>Emerald Ring
+|{{Colorbox|d3a721}}{{Colorbox|dc815f}}{{Colorbox|d4d4d4}}{{Colorbox|0a0a0a}}
+|A plain band, set with a square-cut emerald.
+|$500
+|-
+|[[File:Ring 3 gold.png|100px]]<br>Ruby Ring
+|{{Colorbox|d3a721}}{{Colorbox|dc815f}}{{Colorbox|d4d4d4}}{{Colorbox|0a0a0a}}
+|A plain band, set with an oval-cut ruby.
+|$500
+|-
+|[[File:Ring 4 gold.png|100px]]<br>Celtic Band
+|{{Colorbox|d3a721}}{{Colorbox|dc815f}}{{Colorbox|d4d4d4}}{{Colorbox|0a0a0a}}
+|A classic band engraved with an ornate Celtic knot.
+|$500
+|-
+|[[File:Ring braid gold.png|100px]]<br>Braided Band
+|{{Colorbox|d3a721}}{{Colorbox|dc815f}}{{Colorbox|d4d4d4}}{{Colorbox|0a0a0a}}
+|A refined ring with twisted design.
+|$500
+|-
+|[[File:Ring flower gold.png|100px]]<br>Leaf Motif Ring
+|{{Colorbox|d3a721}}{{Colorbox|dc815f}}{{Colorbox|d4d4d4}}{{Colorbox|0a0a0a}}
+|A delicate ring with an oak leaf motif.
+|$500
+|-
+|[[File:Ring knot gold.png|100px]]<br>Curved Bypass Ring
+|{{Colorbox|d3a721}}{{Colorbox|dc815f}}{{Colorbox|d4d4d4}}{{Colorbox|0a0a0a}}
+|A thin band with looping edges.
+|$500
+|-
+|[[File:Ring snake gold.png|100px]]<br>Wavy Band
+|{{Colorbox|d3a721}}{{Colorbox|dc815f}}{{Colorbox|d4d4d4}}{{Colorbox|0a0a0a}}
+|A whimsical ring with a subtle wavy shape and light texture across the surface.
+|$500
+|-
+|[[File:Firefly Necklace.png|100px]]<br>Cursed Hollow 2026 Necklace
+| -
+|
+|Complete Personal Goal #1 of the [[Special events#Easter 2026|Easter 2026 event]]
+|}
+
+===Hats===
+{| class="fandom-table" style="text-align:center"
+!Cosmetic
+!Available colors
+!Description
+!Requirements
+|-
+|[[File:GHD Hat.png|100px]]<br>GHD Cap
+|{{Colorbox|1e2e53}}{{Colorbox|000000}}{{Colorbox|dedede}}{{Colorbox|deca43}}
+|There's no such thing as a bad hair day once you've got a cap.
+| -
+|-
+|[[File:Maple Lodge Hat.png|100px]]<br>Maple Lodge Cap
+| -
+|A cap to commemorate the joys of camping (and limited access to hot water).
+|$3,000
+|-
+|[[File:Cursed Hollow Mask.png|100px]]<br>Cursed Hollow 2026 Mask
+| -
+|
+|Complete Personal Goal #1 of the Easter 2026 event
+|-
+|[[File:KGP Hat.png|100px]]<br>Kinetic Publishing Hat
+| -
+|
+|Watching a ''Phasmophobia'' stream for 2 hours between 14 August 2026 and 16 August 2026 or for 1 hour on 17 August 2026<br>'''(Twitch Drop)'''
+|-
+|[[File:Flat Cap.png|100px]]<br>Flat Cap
+|{{Colorbox|534135}}{{Colorbox|5c5858}}{{Colorbox|8e8176}}{{Colorbox|703527}}
+|A rounded cap with a tapered front.
+|$3,000
+|-
+|[[File:Flat Cap Pattern.png|100px]]<br>Tweed Flat Cap
+|{{Colorbox|594132}}{{Colorbox|605236}}{{Colorbox|2e2b35}}{{Colorbox|7889a8}}
+|A rounded cap with a tapered front.
+|$3,000
+|-
+|[[File:Cowboy Hat.png|100px]]<br>Cowboy Hat
+|{{Colorbox|3c3c3c}}{{Colorbox|332528}}{{Colorbox|371f20}}{{Colorbox|383428}}{{Colorbox|423b41}}{{Colorbox|b8ac9f}}{{Colorbox|865c3e}}{{Colorbox|9d9b9d}}
+|A curved hat with a wide brim. Lets others know the sheriff is back in town.
+|$3,000
+|-
+|[[File:Beanie.png|100px]]<br>Beanie
+|{{Colorbox|2d2f32}}{{Colorbox|00155a}}{{Colorbox|1a310a}}{{Colorbox|5a5b5a}}{{Colorbox|9d6711}}{{Colorbox|e286c1}}{{Colorbox|d60a28}}{{Colorbox|bbbbbb}}
+|A staple for colder weather.
+|$3,000
+|-
+|[[File:Fedora.png|100px]]<br>Fedora
+|{{Colorbox|312f2a}}{{Colorbox|0a1a3c}}{{Colorbox|453121}}{{Colorbox|46444c}}{{Colorbox|8badbd}}{{Colorbox|340615}}{{Colorbox|432f21}}{{Colorbox|6c0a1b}}{{Colorbox|ae8d5b}}
+|For the investigator who wishes they were actually a noir detective.*<br><br>*Note: if you are interested in a career change, please speak to your Manager first to discuss any possible opportunities or incentives within GHD.
+|$3,000
+|-
+|[[File:Bandana Plain.png|100px]]<br>Bandana
+|{{Colorbox|2f2f34}}{{Colorbox|0e134c}}{{Colorbox|0a4018}}{{Colorbox|322729}}{{Colorbox|80251c}}{{Colorbox|6d1017}}{{Colorbox|5c5d5e}}{{Colorbox|88621c}}
+|The stylish way to keep your hair out of your face.
+|$3,000
+|-
+|[[File:Bandana.png|100px]]<br>Patterned Bandana
+|{{Colorbox|5f5c5a}}{{Colorbox|55244d}}{{Colorbox|057d1e}}{{Colorbox|ac6426}}{{Colorbox|810807}}{{Colorbox|170e64}}{{Colorbox|050404}}{{Colorbox|66040c}}
+|The stylish way to keep your hair out of your face... Now in various prints!
+|$3,000
+|-
+|[[File:Trapper Hat.png|100px]]<br>Trapper Hat
+|{{Colorbox|341f0f}}{{Colorbox|112a51}}{{Colorbox|201d1d}}{{Colorbox|203b1d}}{{Colorbox|3a3a3a}}{{Colorbox|a59f96}}{{Colorbox|646161}}{{Colorbox|a6235f}}
+|A thick hat with ear flaps, lined to protect you from the coldest of temperatures.
+|$3,000
+|-
+|[[File:Boater.png|100px]]<br>Boater
+|{{Colorbox|372214}}{{Colorbox|553d10}}{{Colorbox|2e155c}}{{Colorbox|ad545c}}{{Colorbox|005148}}{{Colorbox|a5801b}}{{Colorbox|00397f}}{{Colorbox|a2084d}}
+|A stiff hat with protruding brim and ribbon across the middle.
+|$3,000
+|-
+|[[File:Beret.png|100px]]<br>Beret
+|{{Colorbox|252731}}{{Colorbox|612632}}{{Colorbox|145a31}}{{Colorbox|604a3d}}{{Colorbox|131e33}}{{Colorbox|b03624}}{{Colorbox|de98a0}}{{Colorbox|bc0014}}
+|A soft, flat-topped hat that will make you look magnifique.
+|$3,000
+|-
+|[[File:Cloche.png|100px]]<br>Cloche
+|{{Colorbox|4e4b47}}{{Colorbox|3c007b}}{{Colorbox|d97c9c}}{{Colorbox|1252aa}}{{Colorbox|ddc149}}{{Colorbox|9c041d}}{{Colorbox|006f3b}}{{Colorbox|c2ac8d}}
+|A bell-shaped hat that exudes chic 20s style.
+|$3,000
+|}
+
+===Jackets===
+{| class="fandom-table" style="text-align:center"
+!Cosmetic
+!Available colors
+!Description
+!Requirements
+|-
+|[[File:GHD Jacket.png|100px]]<br>GHD Jacket
+|{{Colorbox|383838}}{{Colorbox|000000}}{{Colorbox|e2dd62}}{{Colorbox|e4e4e4}}
+|GHD has no strict uniform policy... But they do believe this jacket makes you look cool.
+| -
+|-
+|[[File:LeatherJacket Icon.png|100px]]<br>Leather Bomber Jacket
+|{{Colorbox|77381e}}{{Colorbox|000000}}{{Colorbox|ca875a}}
+|A jacket that goes with everything.
+|$10,000
+|-
+|[[File:DenimJacket Icon.png|100px]]<br>Hooded Denim Jacket
+|{{Colorbox|415cda}}{{Colorbox|afb5d1}}{{Colorbox|000000}}
+|Combine this with Jeans for the full Denim Tuxedo.
+|$10,000
+|-
+|[[File:Raincoat Icon.png|100px]]<br>Raincoat
+|{{Colorbox|000000}}{{Colorbox|031d54}}{{Colorbox|393939}}{{Colorbox|d9ca42}}
+|For hunting ghosts come rain or shine.
+|$10,000
+|-
+|[[File:AW Jacket.png|100px]]<br>Alan Wake's Suit Jacket
+| -
+|The jacket borrowed from a mysterious writer, trapped in a dark, dark place.
+|Complete Personal Goal #2 of the [[Special events#Phasmophobia x Alan Wake II|'Phasmophobia by Alan Wake' event]]
+|-
+|[[File:SA Jacket.png|100px]]<br>Saga Anderson's FBI Jacket
+| -
+|The jacket of a kindred investigator, exuding an aura of calm capability.
+|Complete Personal Goal #3 of the 'Phasmophobia by Alan Wake' event
+|-
+|[[File:Jacket Flight.png|100px]]<br>Aviator Jacket
+|{{Colorbox|000000}}{{Colorbox|031d54}}{{Colorbox|290700}}{{Colorbox|c74907}}
+|For when you're feeling fly.
+|$10,000
+|-
+|[[File:Cardigan.png|100px]]<br>Cardigan
+|{{Colorbox|22272e}}{{Colorbox|003c7b}}{{Colorbox|003528}}{{Colorbox|312f32}}{{Colorbox|993b18}}{{Colorbox|ab7974}}{{Colorbox|b23960}}{{Colorbox|1e0b3a}}{{Colorbox|83051a}}{{Colorbox|187959}}{{Colorbox|828486}}{{Colorbox|ab8525}}
+|A piece of knitwear that embodies the spirit of fall.
+|$10,000
+|-
+|[[File:Cardigan Pattern.png|100px]]<br>Patterned Cardigan
+|
+<gallery spacing="small" widths="20px">
+File:Patterned Cardigan color1.png
+File:Patterned Cardigan color2.png
+File:Patterned Cardigan color3.png
+File:Patterned Cardigan color4.png
+File:Patterned Cardigan color5.png
+File:Patterned Cardigan color6.png
+File:Patterned Cardigan color7.png
+File:Patterned Cardigan color8.png
+</gallery>
+|Why go with one color when you can have four?
+|$10,000
+|-
+|[[File:Flannel Overshirt.png|100px]]<br>Flannel Shirt
+|{{Colorbox|5a8a3a}}{{Colorbox|d1d0d0}}{{Colorbox|bd1824}}{{Colorbox|c46328}}{{Colorbox|797979}}{{Colorbox|460d06}}{{Colorbox|6776b7}}{{Colorbox|2f211e}}
+|It's hard to go wrong with a trusty flannel.
+|$10,000
+|-
+|[[File:ZipHoodie.png|100px]]<br>Zip Up Hoodie
+|{{Colorbox|4d4e4e}}{{Colorbox|323333}}{{Colorbox|1374af}}{{Colorbox|053424}}{{Colorbox|b45e12}}{{Colorbox|b68d85}}{{Colorbox|ae4060}}{{Colorbox|3d1051}}{{Colorbox|991727}}{{Colorbox|196955}}{{Colorbox|a4a1a1}}{{Colorbox|b2982b}}
+|If you're going to risk your life hunting ghosts, you may as well be comfortable while you do it.
+|$10,000
+|-
+|[[File:High Vis.png|100px]]<br>Hi-vis Jacket
+|{{Colorbox|b6b844}}{{Colorbox|2457a3}}{{Colorbox|4eb247}}{{Colorbox|b6492b}}{{Colorbox|aa2f51}}{{Colorbox|963138}}{{Colorbox|9b9c9b}}{{Colorbox|4384b8}}
+|For when you want to stand out from the crowd.
+|$10,000
+|}
+
+===T-Shirts===
+{| class="fandom-table" style="text-align:center"
+!Cosmetic
+!Available colors
+!Description
+!Requirements
+|-
+|[[File:T-Shirt Plain.png|100px]]<br>Plain T-Shirt
+|{{Colorbox|e6e5e5}}{{Colorbox|6fadb7}}{{Colorbox|9ec9a0}}{{Colorbox|e1c6dd}}{{Colorbox|c14f4c}}{{Colorbox|e4e19a}}{{Colorbox|606161}}{{Colorbox|5116b8}}
+|A plain T-Shirt that will go with anything.
+| -
+|-
+|[[File:Sweater Pattern.png|100px]]<br>Knitted Sweater
+|
+<gallery spacing="small" widths="20px">
+File:Knitted Sweater color1.png
+File:Knitted Sweater color2.png
+File:Knitted Sweater color3.png
+File:Knitted Sweater color4.png
+</gallery>
+|Keep it cosy while you're investigating.
+|$10,000
+|-
+|[[File:Sweater Plain.png|100px]]<br>Lightweight Sweater
+|{{Colorbox|838381}}{{Colorbox|3a3a3a}}{{Colorbox|918153}}{{Colorbox|321f15}}
+|A flat knit with breathable material, so you don't break a sweat even when ghosts are on the hunt.
+|$10,000
+|-
+|[[File:Blouse.png|100px]]<br>Blouse
+|{{Colorbox|4f799e}}{{Colorbox|5b9e54}}{{Colorbox|c6a3bf}}{{Colorbox|d8a360}}{{Colorbox|eca7d0}}{{Colorbox|be85d6}}{{Colorbox|6d0111}}{{Colorbox|000000}}
+|A billowy shirt with a Peter Pan collar.
+|$10,000
+|-
+|[[File:Blouse Pattern.png|100px]]<br>Patterned Blouse
+|{{Colorbox|73aed7}}{{Colorbox|98ce85}}{{Colorbox|15665b}}{{Colorbox|0011e3}}{{Colorbox|d6641a}}{{Colorbox|8c0c25}}{{Colorbox|633e12}}{{Colorbox|000000}}
+|A billowy shirt with a Peter Pan collar... Now in a variety of patterns!
+|$10,000
+|-
+|[[File:TankTop.png|100px]]<br>Tank Top
+|{{Colorbox|7c7d7e}}{{Colorbox|62c066}}{{Colorbox|de7817}}{{Colorbox|d5c245}}{{Colorbox|bb152e}}{{Colorbox|8f3ecc}}{{Colorbox|d6b3a8}}{{Colorbox|e4e3e4}}
+|Ideal for warmer weather, or layering.
+|$10,000
+|-
+|[[File:Shirt BTN T.png|100px]]<br>Tucked-in Shirt
+|{{Colorbox|d4d3d2}}{{Colorbox|e7e0b4}}{{Colorbox|969696}}{{Colorbox|89a2bf}}{{Colorbox|8c5da1}}{{Colorbox|451639}}{{Colorbox|680f20}}{{Colorbox|d4b6da}}
+|Even if you don't have your stuff together, this shirt makes it look like you do.
+|$10,000
+|-
+|[[File:Shirt BTN U.png|100px]]<br>Button-up Shirt
+|{{Colorbox|d4d3d2}}{{Colorbox|e7e0b4}}{{Colorbox|969696}}{{Colorbox|89a2bf}}{{Colorbox|8c5da1}}{{Colorbox|451639}}{{Colorbox|680f20}}{{Colorbox|cea9da}}
+|A lightweight button-up that keeps you looking effortlessly put-together.
+|$10,000
+|-
+|[[File:Classic Vest.png|100px]]<br>Classic Vest
+|{{Colorbox|3d4717}}{{Colorbox|1a6774}}{{Colorbox|404455}}{{Colorbox|005a96}}{{Colorbox|4d4220}}{{Colorbox|238aa3}}{{Colorbox|5b6161}}{{Colorbox|34365d}}
+|Keep things suave with a button-down vest.
+|$10,000
+|-
+|[[File:Sweater Tucked.png|100px]]<br>Sweater With Suspenders
+|{{Colorbox|c56728}}{{Colorbox|daccb5}}{{Colorbox|372d1c}}{{Colorbox|adacab}}{{Colorbox|7c6643}}{{Colorbox|a3413a}}
+|A look inspired by the isles of Point Hope.
+|$10,000
+|-
+|[[File:Shirt Henley.png|100px]]<br>Henley Shirt
+|{{Colorbox|464b0c}}{{Colorbox|998460}}{{Colorbox|d6d5d5}}{{Colorbox|003488}}{{Colorbox|000000}}{{Colorbox|cc9927}}{{Colorbox|c59592}}{{Colorbox|371e0f}}
+|A collarless shirt with button detail that keeps you looking relaxed even when your Sanity has reached zero.
+|$10,000
+|-
+|[[File:Long Sleeve Thermal.png|100px]]<br>Long Sleeve Thermal Top
+|{{Colorbox|c6c4c5}}{{Colorbox|505052}}{{Colorbox|2e2d2e}}{{Colorbox|60829e}}{{Colorbox|648985}}{{Colorbox|01332f}}{{Colorbox|b5a1a1}}{{Colorbox|a46f88}}{{Colorbox|261533}}{{Colorbox|a88f30}}{{Colorbox|b0752d}}{{Colorbox|410910}}
+|Keeps you warm, even when Ghosts turn the temperature down.
+|$10,000
+|-
+|[[File:Long Sleeve Thermal Pattern.png|100px]]<br>Patterned Long Sleeve Thermal Top
+|{{Colorbox|930002}}{{Colorbox|e0c03b}}
+|Keeps you warm, even when Ghosts turn the temperature down. Now in a variety of prints!
+|$10,000
+|-
+|[[File:Shirt AW.png|100px]]<br>Alan Wake's Dress Shirt
+| -
+|The shirt borrowed from a mysterious writer, writing his way out of the darkness.
+|Complete Personal Goal #2 of the 'Phasmophobia by Alan Wake' event
+|-
+|[[File:Sweater Saga.png|100px]]<br>Saga Anderson's Sweater
+| -
+|The sweater of a kindred investigator, following the thread of mystery, clue by clue...
+|Complete Personal Goal #3 of the 'Phasmophobia by Alan Wake' event
+|-
+|[[File:T-Shirt Prestige-1.png|100px]]<br>Prestige Level 1 T-Shirt
+| -
+|A T-Shirt to open up conversations with both the living and the dead.
+|Prestige 1
+|-
+|[[File:T-Shirt Prestige-2.png|100px]]<br>Prestige Level 2 T-Shirt
+| -
+|This fiery pink T-Shirt screams louder than a Banshee.
+|Prestige 2
+|-
+|[[File:T-Shirt Prestige-3.png|100px]]<br>Prestige Level 3 T-Shirt
+| -
+|Other T-Shirts don't hold a candle to this one.
+|Prestige 3
+|-
+|[[File:T-Shirt Prestige-4.png|100px]]<br>Prestige Level 4 T-Shirt
+| -
+|Not as protective as an actual crucifix, but a lot more stylish.
+|Prestige 4
+|-
+|[[File:T-Shirt Prestige-5.png|100px]]<br>Prestige Level 5 T-Shirt
+| -
+|The perfect T-Shirt for hiding ketchup stains.
+|Prestige 5
+|-
+|[[File:T-Shirt Prestige-6.png|100px]]<br>Prestige Level 6 T-Shirt
+| -
+|A T-Shirt for the Ghost Hunter who's sunk their teeth into the paranormal.
+|Prestige 6
+|-
+|[[File:T-Shirt Prestige-7.png|100px]]<br>Prestige Level 7 T-Shirt
+| -
+|The print of a voodoo doll, without the pain of the pins.
+|Prestige 7
+|-
+|[[File:T-Shirt Prestige-8.png|100px]]<br>Prestige Level 8 T-Shirt
+| -
+|A T-Shirt for the Investigator who's seen some stuff.
+|Prestige 8
+|-
+|[[File:T-Shirt Prestige-9.png|100px]]<br>Prestige Level 9 T-Shirt
+| -
+|A bold T-Shirt for a bold Ghost Hunter.
+|Prestige 9
+|-
+|[[File:T-Shirt Prestige-10.png|100px]]<br>Prestige Level 10 T-Shirt
+| -
+|A deathly cool T-Shirt.
+|Prestige 10
+|-
+|[[File:T-Shirt CH.png|100px]]<br>Cursed Hollow 2026 T-Shirt
+| -
+|
+|Complete Personal Goal #1 of the Easter 2026 event
+|-
+|[[File:T-Shirt HP.png|100px]]<br>High Priestess T-Shirt
+| -
+|
+|Watching a ''Phasmophobia'' stream for 2 hours between 5 May 2026 and 11 May 2026<br>'''(Twitch Drop)'''
+|-
+|[[File:T-Shirt CE.png|100px]]<br>Crimson Eye 2026 T-Shirt
+| -
+|
+|Complete Personal Goal #1 of the [[Special events#Halloween 2026|Halloween 2026 event]]
+|-
+|[[File:T-Shirt CE H.png|100px]]<br>Worship T-Shirt
+| -
+|
+|Watching a ''Phasmophobia'' stream for 2 hours between 8 October 2026 and 15 October 2026<br>'''(Twitch Drop)'''
+|-
+|[[File:T-Shirt WJ26.png|100px]]<br>Winter's Jest 2026 T-Shirt
+| -
+|
+|Complete Personal Goal #1 of the [[Special events#Holiday 2026|Holiday 2026 event]]
+|-
+|[[File:Sweater WJ26.png|100px]]<br>Festive Sweater
+| -
+|
+|Watching a ''Phasmophobia'' stream for 2 hours between 8 December 2026 and 15 December 2026<br>'''(Twitch Drop)'''
+|}
+
+===Pants===
+{| class="fandom-table" style="text-align:center"
+!Cosmetic
+!Available colors
+!Description
+!Requirements
+|-
+|[[File:Chinos.png|100px]]<br>Chinos
+|{{Colorbox|6a3712}}{{Colorbox|0c1d52}}{{Colorbox|567747}}
+|Show those ghosts you mean business (casual).
+|$10,000
+|-
+|[[File:Work Trouser.png|100px]]<br>Work Pants
+|{{Colorbox|333336}}{{Colorbox|4c62a6}}{{Colorbox|04093b}}{{Colorbox|223d38}}{{Colorbox|be542b}}{{Colorbox|8b7554}}
+|Straight leg, durable pants ready for all terrain, from remote campsites to abandoned farmhouses.
+|$10,000
+|-
+|[[File:Cargo Trousers.png|100px]]<br>Cargo Pants
+|{{Colorbox|91b034}}{{Colorbox|302f2f}}{{Colorbox|2a3148}}{{Colorbox|361f0d}}{{Colorbox|393939}}{{Colorbox|e2ae2d}}{{Colorbox|d4cdb4}}
+|A pair of pants that dared to ask, "what if our pockets were bigger?"
+|$10,000
+|-
+|[[File:Shorts 34.png|100px]]<br>Cargo Shorts
+|{{Colorbox|333434}}{{Colorbox|050505}}{{Colorbox|000ddb}}{{Colorbox|562211}}{{Colorbox|5bc63f}}{{Colorbox|999999}}{{Colorbox|daa940}}{{Colorbox|d4c3a1}}
+|Shorts perfect for adventuring, or sprinting to the nearest hiding spot.
+|$10,000
+|-
+|[[File:Shorts AboveKnee.png|100px]]<br>Chino Shorts
+|{{Colorbox|0c0c0c}}{{Colorbox|0d52a9}}{{Colorbox|6a2c0d}}{{Colorbox|68b353}}{{Colorbox|a7a7a6}}{{Colorbox|e2c566}}{{Colorbox|dcdac9}}{{Colorbox|d7c99e}}
+|A classic pair of shorts that hits just above the knee.
+|$10,000
+|-
+|[[File:Jeans.png|100px]]<br>Jeans
+|{{Colorbox|000000}}{{Colorbox|333434}}{{Colorbox|858c95}}{{Colorbox|01194c}}{{Colorbox|0b50a7}}{{Colorbox|7599c1}}
+|A timeless classic, with juuust enough stretch to crouch and squeeze into hiding spots.
+| -
+|-
+|[[File:Jeans Flared.png|100px]]<br>Flared Jeans
+|{{Colorbox|000000}}{{Colorbox|333434}}{{Colorbox|858c95}}{{Colorbox|01194c}}{{Colorbox|0b50a7}}{{Colorbox|7599c1}}
+|Bring back some 70s flair.
+|$10,000
+|-
+|[[File:Jeans Rolled-Up.png|100px]]<br>Cuff Jeans
+|{{Colorbox|0c0c0c}}{{Colorbox|333434}}{{Colorbox|858c95}}{{Colorbox|01194c}}{{Colorbox|0b50a7}}{{Colorbox|7599c1}}
+|Jeans brave enough to reveal a bit of their inner-self.
+|$10,000
+|-
+|[[File:Jeans Skinny.png|100px]]<br>Skinny Jeans
+|{{Colorbox|000000}}{{Colorbox|333434}}{{Colorbox|858c95}}{{Colorbox|01194c}}{{Colorbox|0b50a7}}{{Colorbox|7599c1}}
+|Don't worry, these ones contain elastane.
+|$10,000
+|-
+|[[File:Jeans Ripped.png|100px]]<br>Ripped Jeans
+|{{Colorbox|000000}}{{Colorbox|333434}}{{Colorbox|858c95}}{{Colorbox|01194c}}{{Colorbox|0b50a7}}{{Colorbox|7599c1}}
+|Contains 10% less Jeans than usual.
+|$10,000
+|-
+|[[File:Leggings Plain.png|100px]]<br>Leggings
+|{{Colorbox|000000}}{{Colorbox|025789}}{{Colorbox|005136}}{{Colorbox|545554}}{{Colorbox|d78242}}{{Colorbox|be5b88}}{{Colorbox|7529b4}}{{Colorbox|ac0b23}}{{Colorbox|65a293}}{{Colorbox|dadada}}{{Colorbox|d8c962}}{{Colorbox|c998e4}}
+|A piece of clothing more flexible than a Mimic... Don't let it force you into corpse pose!
+|$10,000
+|-
+|[[File:Leggings Pattern.png|100px]]<br>Patterned Leggings
+|
+<gallery spacing="small" widths="20px">
+File:Patterned Leggings color1.png
+File:Patterned Leggings color2.png
+File:Patterned Leggings color3.png
+File:Patterned Leggings color4.png
+File:Patterned Leggings color5.png
+File:Patterned Leggings color6.png
+</gallery>
+|A piece of clothing more flexible than a Mimic... Now in patterned prints!
+|$10,000
+|-
+|[[File:AW Trousers.png|100px]]<br>Alan Wake's Suit Pants
+| -
+|The final component to complete a certain mysterious writer's suit, ready to author the next chapter.
+|Complete Personal Goal #2 of the 'Phasmophobia by Alan Wake' event
+|-
+|[[File:Saga Trousers.png|100px]]<br>Saga Anderson's Jeans
+| -
+|Durable denim leggings belonging to a kindred investigator, seeing beyond the surface.
+|Complete Personal Goal #3 of the 'Phasmophobia by Alan Wake' event
+|}
+
+===Shoes===
+{| class="fandom-table" style="text-align:center"
+!Cosmetic
+!Available colors
+!Description
+!Requirements
+|-
+|[[File:T Boots Icon.png|100px]]<br>Boots
+| -
+|These boots were made for walking... And evading Ghost hunts.
+| -
+|-
+|[[File:T DocMartens Icon.png|100px]]<br>Lace-up Boots
+|{{Colorbox|561a03}}{{Colorbox|070200}}{{Colorbox|0e4e18}}{{Colorbox|4f8357}}{{Colorbox|8a000b}}{{Colorbox|6a390a}}{{Colorbox|bb9a68}}{{Colorbox|d2c5b2}}{{Colorbox|e0dfdf}}{{Colorbox|5b2d1b}}{{Colorbox|320b03}}{{Colorbox|a56121}}
+|There's no sturdier pair of boots to stomp around in than these.
+|$3,000
+|-
+|[[File:T Loafers Icon.png|100px]]<br>Loafers
+|{{Colorbox|551903}}{{Colorbox|070200}}{{Colorbox|d1c19a}}{{Colorbox|a1a1a1}}{{Colorbox|0538c8}}{{Colorbox|008c00}}{{Colorbox|b5cbcc}}{{Colorbox|934da5}}
+|If you hate laces, you'll *loaf* these shoes.
+|$3,000
+|-
+|[[File:T Oxfords Icon.png|100px]]<br>Oxford Shoes
+|{{Colorbox|4e190a}}{{Colorbox|28212b}}{{Colorbox|2f130d}}{{Colorbox|cb5b1a}}
+|For when you're feeling formal.
+|$3,000
+|-
+|[[File:T Canvas Icon.png|100px]]<br>Canvas Slip-on Shoes
+|{{Colorbox|000000}}{{Colorbox|00069c}}{{Colorbox|8d8d8d}}{{Colorbox|011e6e}}{{Colorbox|ee2dcf}}
+|A super comfortable pair of shoes, just don't wear them in the rain.
+|$3,000
+|-
+|[[File:T Canvas Pattern Icon.png|100px]]<br>Checkerboard Slip-on Shoes
+|{{Colorbox|b9b9b8}}{{Colorbox|dea0c6}}
+|A super comfortable pair of shoes, just don't wear them in the rain. Now in a checkerboard pattern!
+|$3,000
+|-
+|[[File:T Tennis Shoes Icon.png|100px]]<br>Tennis Shoes
+|{{Colorbox|e6e5e5}}{{Colorbox|000000}}{{Colorbox|80c6d6}}{{Colorbox|c78732}}{{Colorbox|e4c6c0}}{{Colorbox|006c51}}{{Colorbox|a4b65f}}{{Colorbox|8a90a4}}
+|A pair of shoes to keep you nimble, from court to Cursed Hunt.
+|$3,000
+|-
+|[[File:T HighTops Icon.png|100px]]<br>High Top Sneakers
+|{{Colorbox|000000}}{{Colorbox|00069c}}{{Colorbox|da1abd}}{{Colorbox|8c8c8c}}{{Colorbox|007019}}{{Colorbox|dd9fcf}}{{Colorbox|c32927}}{{Colorbox|e0d65d}}
+|A timeless sneaker that completes any outfit.
+|$3,000
+|-
+|[[File:T Chelsea Icon.png|100px]]<br>Chelsea Boots
+|{{Colorbox|000000}}{{Colorbox|3f1c0c}}{{Colorbox|925534}}{{Colorbox|881319}}{{Colorbox|961353}}{{Colorbox|dd9fcf}}{{Colorbox|480509}}{{Colorbox|c8b886}}
+|The classic fall shoe, perfect for dressing up or down!
+|$3,000
+|-
+|[[File:T HikingShoes Icon.png|100px]]<br>Hiking Boots
+|{{Colorbox|3f1c0c}}{{Colorbox|2e4dba}}{{Colorbox|e69c38}}{{Colorbox|010201}}{{Colorbox|dd7696}}{{Colorbox|66ba3b}}
+|Boots designed to go the distance.
+|$3,000
+|-
+|[[File:T HikingShoesCamo Icon.png|100px]]<br>Camo Hiking Boots
+|{{Colorbox|3c1b0c}}{{Colorbox|96bb90}}{{Colorbox|00722c}}
+|Boots designed to go the distance... Undercover.
+|$3,000
+|-
+|[[File:T SagaBoots Icon.png|100px]]<br>Saga Anderson's Boots
+| -
+|Water-tight boots belonging to a kindred investigator, ready to traverse a rain-soaked forest.
+|Complete Personal Goal #3 of the 'Phasmophobia by Alan Wake' event
+|-
+|[[File:T AwShoes Icon.png|100px]]<br>Alan Wake's Dress Shoes
+| -
+|The shoes borrowed from a mysterious writer, pacing the room where he writes.
+|Complete Personal Goal #2 of the 'Phasmophobia by Alan Wake' event
+|}
+
+===Charms===
+{| class="fandom-table" style="text-align:center"
+!Cosmetic
+!Available colors
+!Description
+!Requirements
+|-
+|[[File:ID Card Holder.png|100px]]<br>ID Card Holder
+|{{Colorbox|000000}}{{Colorbox|858585}}{{Colorbox|e7e6e6}}{{Colorbox|031de6}}{{Colorbox|50c62a}}{{Colorbox|e9de64}}{{Colorbox|f19123}}{{Colorbox|f53617}}{{Colorbox|fa30bc}}{{Colorbox|b300e8}}{{Colorbox|66d193}}
+|Keeps your ID card safe and secure.
+| -
+|-
+|[[File:Deer Mask Charm.png|100px]]<br>Deer Mask
+| -
+|
+|Find the Deer Mask charm during the 'Phasmophobia by Alan Wake' event
+|-
+|[[File:Lunchbox Charm.png|100px]]<br>Lunchbox
+| -
+|
+|Find the Lunchbox charm during the 'Phasmophobia by Alan Wake' event
+|-
+|[[File:Mr Drippy Charm.png|100px]]<br>Mr. Drippy Mascot
+| -
+|
+|Find the Mr. Drippy Mascot charm during the 'Phasmophobia by Alan Wake' event
+|-
+|[[File:Thermos Charm.png|100px]]<br>Thermos
+| -
+|
+|Find the Thermos charm during the 'Phasmophobia by Alan Wake' event
+|-
+|[[File:Angel Lamp Charm.png|100px]]<br>Angel Lamp
+| -
+|
+|Complete Personal Goal #1 of the 'Phasmophobia by Alan Wake' event
+|-
+|[[File:6 Balloon Charm.png|100px]]<br>Phasmophobia 6th Anniversary Charm
+| -
+|
+|Watching a ''Phasmophobia'' stream for 2 hours between 18 September 2026 and 21 September 2026<br>'''(Twitch Drop)'''
+|-
+|[[File:Blood Moon Charm.png|100px]]<br>Crimson Eye 2026
+| -
+|
+|Complete Community Goal #2 of the Halloween 2026 event
+|-
+|[[File:Winters Jest 2026 Charm.png|100px]]<br>Winter's Jest 2026
+| -
+|
+|Complete Community Goal #2 of the Holiday 2026 event
+|}
+
+==History==
+{| class="fandom-table"
+! colspan="2" |Early Access
+|-
+![[0.17.0]]
+|Added Cosmetics.
+|-
+! rowspan="2" |[[0.17.1.0]]
+|Prestige cosmetics are now free after they are unlocked based on your Prestige level.
+|-
+|Added Alan Wake's Suit Jacket, Saga Anderson's FBI Jacket, Alan Wake's Dress Shirt, Saga Anderson's Sweater, Alan Wake's Suit Pants, Saga Anderson's Jeans & Boots, ID Card Holder, Deer Mask, Lunchbox, Mr. Drippy Mascot, Thermos, Angel Lamp.
+|-
+![[0.19.0]]
+|Added Phasmophobia 6th Anniversary Charm.
+|-
+![[0.19.1.0]]
+|Added Crimson Eye 2026 T-Shirt, Worship T-Shirt, Crimson Eye 2026 Charm.
+|-
+![[0.21.0]]
+|Added more than 50 new cosmetics items.
+|}
+
+==See also==
+*[[ID Card]]
+
+[[ru:Косметика]]
+[[Category:Gameplay]]
+[[fr:Cosmétiques]]

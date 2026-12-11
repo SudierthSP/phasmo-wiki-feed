@@ -1,7 +1,7 @@
 # Ghost Room
-# revid 24634  2026-09-12T16:43:48Z  by Darkhooper
-# 备注: dataminers found actual chances for fav room changes / added disallowed fav rooms on new Restricted maps
-# sha256 04af4ed30b0aa2fde5db9281d2cc795d41f791b445c799b4e757d95aa8bf93ba  bytes 7835
+# revid 25666  2026-12-11T01:17:20Z  by FutureApollo765
+# 备注: Correct the effect of the Monkey Paw’s sanity wish on the Goryo.
+# sha256 0f047864ad46a65c83a142b1aadff049d9ba5de6c5df54c2cc19fd357c50db23  bytes 7989
 # 源: https://phasmophobia.fandom.com/api.php
 
 A '''ghost room''', officially referred to as the '''favourite room''', is a specific [[Map#Rooms|room]] in a [[map]] that the ghost will "prefer", or base specific actions upon. Those can be limited to whole rooms of a building but can also include hallways, enclosed areas, campsite tents, etc. [[Ghost]]s may leave their room while [[hunt]]ing or simply being more active due to a player's decreasing [[sanity]], but in general, their [[activity]] will be localised to the favourite room and its immediate surroundings.
@@ -39,7 +39,7 @@ Three criteria are used to determine whether the favourite room will change. Sup
 *'''High (Insanity):''' 100%
 If the chance above succeeds, a second chance roll is performed on the complement of the average [[sanity]] (or insanity); for example, an average sanity of 80% has a 20% chance of succeeding. If both chances are successful, the favourite room will change to the ghost's current room.
 
-The [[Goryo]] cannot change its favourite room by itself, even with the "Changing favourite room" parameter set to High. Using a specific [[Monkey Paw]] wish can force it to change the favourite room once.
+The [[Goryo]] cannot change its favourite room by itself, even with the "Changing favourite room" parameter set to High. The Goryo keeps its favourite room even when a player uses the [[Monkey Paw]]'s sanity wish.<ref>[https://www.kineticgames.co.uk/news/phasmophobia-v02000-resonance-patch-notes Kinetic Games, Resonance patch notes, 24 November 2026.]</ref>
 
 ===Disallowed favourite rooms===
 Some maps have rooms such as corridors or hallways which ''cannot'' be chosen as the favourite room. The ghost can still roam into these rooms, provide evidence in these rooms, interact with items in or around the room, and spawn in these rooms during hunts or manifestations, but Ghost Orbs cannot be present in these rooms, the ghost will always fail its favourite room change roll if it ends up in one after a long roam, and it will not teleport to these rooms after a hunt.<ref>https://discord.com/channels/435431947963990026/765596827537244200/906221726554267678</ref>

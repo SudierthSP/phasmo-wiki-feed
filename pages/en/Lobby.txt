@@ -1,7 +1,7 @@
 # Lobby
-# revid 25057  2026-10-06T16:26:27Z  by Darkhooper
-# 备注: events in collapsible tables
-# sha256 d3444a1ead961ae0022c7895b71dd7138ab20b0a3cd493cd62c75286308b101a  bytes 14919
+# revid 25663  2026-12-11T01:16:18Z  by FutureApollo765
+# 备注: Add multi-map voting and the map-size shortcuts to the lobby guide.
+# sha256 5847783970def25cac12e96e30337337b302832c973268126c412a892b110f73  bytes 15038
 # 源: https://phasmophobia.fandom.com/api.php
 
 [[File:Lobby 0.11.jpg|thumb|A view of a player standing in the lobby.]]
@@ -93,7 +93,7 @@ Only available during [[special events]], a leaderboard displaying the Top 10 pl
 ===Map selection board===
 On the left of the main menu board, there is another corkboard where players can choose the next map to play on. This is a vote-based system; the map with the majority of votes will be the one chosen for the contract. If multiple maps have the same number of votes, the game will randomly choose between the tied maps upon starting the contract.
 
-The players may also choose the "random" option to let the game select the map for them.
+Each player can vote for several maps. The board also has shortcuts to select all small, medium or large maps at once. The players may also choose the "random" option to let the game select the map for them.
 
 ==Events==
 {{See also|Special events}}

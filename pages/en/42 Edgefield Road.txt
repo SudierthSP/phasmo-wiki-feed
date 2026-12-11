@@ -1,7 +1,7 @@
 # 42 Edgefield Road
-# revid 25641  2026-12-10T07:15:10Z  by Darkhooper
-# 备注: blacklisted room for the bone / number of doors opened depending on difficulty setting / added tip about garage door
-# sha256 34f27ddcfa8aec563a01ed29c8c66baaff34062d13af8574fa3bab33e4922c0b  bytes 4994
+# revid 25652  2026-12-10T23:11:50Z  by FutureApollo765
+# 备注: Correct the bedroom count in the lead to match the reworked map and the Structure section.
+# sha256 481cbf0f5038fcfc79f0a92010640690d54c7bd4d4adb8d7a44161831975f31c  bytes 5122
 # 源: https://phasmophobia.fandom.com/api.php
 
 {{Location
@@ -25,7 +25,7 @@
 {{Quote
 |speaker=Loading blurb
 |quote=This cozy house turned into something much more than a home for the living.
-}}'''42 Edgefield Road''' (or simply '''Edgefield''') is a small [[map]] in ''Phasmophobia''. It is a two story, six-bedroom house with a basement, with a congested, claustrophobic environment. Despite the thin hallways, there are plenty of hiding spaces during a [[hunt]], as a room to hide in is always a few paces away.
+}}'''42 Edgefield Road''' (or simply '''Edgefield''') is a small [[map]] in ''Phasmophobia''. It is a two story, five-bedroom house with a basement, with a congested, claustrophobic environment. Despite the thin hallways, there are plenty of hiding spaces during a [[hunt]], as a room to hide in is always a few paces away.
 
 Its tight hallways can often make it difficult to see past fellow investigators, and a team member may be encouraged to set up [[Video Camera]]s and observe key investigative details from the [[truck]].
 
@@ -34,9 +34,13 @@ Edgefield contains five bedrooms (including a nursery), a dining room, a garage,
 
 ===Layout tips===
 *The garage door can be opened using a small remote located on a cooler box next to the couch in the Garage. At the beginning of a [[hunt]], this door closes and locks similarly to [[Exit Door|exit doors]].
+*The door to Basement Office can be unlocked using a Basement Key found in Office.
 
 The following rooms allow short [[Roaming|roams]] to another floor to be completed:
 *Basement
+*Basement Office
+*Hallway
+*Upstairs Hallway
 
 Depending on the "Doors starting open" [[difficulty]] parameter, a certain number of [[door]]s will be opened at the beginning of the [[contract]]:
 {| class="article-table"

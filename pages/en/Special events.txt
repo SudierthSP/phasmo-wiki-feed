@@ -1,6 +1,7 @@
 # Special events
-# revid 25459  2026-12-08T14:09:17Z  by Darkhooper
-# sha256 9445dd6e72905753fc81d9fe3884ce37287590530ce4b51aa56db23894ce9a4f  bytes 27260
+# revid 25657  2026-12-10T23:39:55Z  by FutureApollo765
+# 备注: Note Maple Lodge Campsite's absence from the event rotation at launch.
+# sha256 a9d0cbae080ac7128daf463d09164bbc2eb9814b2d8bf469eab7df0bac19ab03  bytes 27398
 # 源: https://phasmophobia.fandom.com/api.php
 
 This page lists '''special events''' that have occured within ''Phasmophobia''. Some events will give out trophies, which will be displayed in the [[lobby]].
@@ -374,9 +375,9 @@ Contracts with a difficulty multiplier below 1x would reward no points.
 
 When Krampus' list was completed, a small gift would also be rewarded, containing items that could only be used in that contract among either [[equipment]] of various tiers, cookies that restore [[sanity]] (working like the Tier 1 [[Sanity Medication]]), or the snowball gun from the [[#Holiday 2023|Holiday 2023 event]]. However, if an incorrect item was dropped in the bag, the list could no longer be completed, the small gift would reward coal, and the ghost would become 15% faster during hunts.
 
-Each day, four maps were chosen to host the event among: [[6 Tanglewood Drive]], [[10 Ridgeview Court]], [[13 Willow Street]], [[42 Edgefield Road]], [[Camp Woodwind]], [[Bleasdale Farmhouse]], [[Grafton Farmhouse]], [[Maple Lodge Campsite]], [[Point Hope]], and [[Nell's Diner]].
+Each day, three maps were chosen to host the event among: [[6 Tanglewood Drive]], [[10 Ridgeview Court]], [[13 Willow Street]], [[42 Edgefield Road]], [[Camp Woodwind]], [[Bleasdale Farmhouse]], [[Grafton Farmhouse]], [[Maple Lodge Campsite]], [[Point Hope]], and [[Nell's Diner]]. At the launch of [[0.21.0]], [[Maple Lodge Campsite]] was missing from the event rotation.
 
-Once a goal was completed, players would automatically receive the rewards upon login during the event window. The rewards for each goal were:
+Players who contributed points during the event can claim a community reward the next time they play after its goal is reached, even if the event has ended. The rewards for each goal were:
 *Community Goal 1: Doom Sleigher ID Card
 *Community Goal 2: Winter's Jest 2026 Charm & Animated Doom Sleigher ID Card
 *Personal Goal 1: Winter's Jest Cosmetics

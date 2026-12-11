@@ -1,7 +1,7 @@
 # Phasmophobia
-# revid 24205  2026-07-21T21:21:11Z  by Darkhooper
-# 备注: Nintendo Switch 2 release date
-# sha256 16bbad213b52d7ab74a43f213a494b11f941b1c8a8b199a2a64510dc285d3039  bytes 5007
+# revid 25664  2026-12-11T01:16:57Z  by FutureApollo765
+# 备注: Update the gameplay overview to describe the voice requests introduced in Resonance.
+# sha256 966984eb200d48b9626fae62cecebb95e627a6a39943ec07e36d0184ba618abf  bytes 5216
 # 源: https://phasmophobia.fandom.com/api.php
 
 {{Infobox VG
@@ -36,7 +36,7 @@ Players can choose to play alone or with up to three other players, the latter b
 
 For each contract, the player is tasked to identify the [[ghost]] type, and three [[Objectives|optional objectives]] are also assigned. To do this, the player must conduct an investigation, using their equipment to locate the [[ghost room]] and find various forms of [[evidence]]. This evidence must be recorded in the [[journal]], which contains information about the different types of ghosts. Players can also use the characteristics of the different types of ghosts as recorded in the journal to identify the ghost.
 
-To complete other objectives, players may use equipment they have brought with them or items found on site. Some objectives depend on the ghost's activity, and the player can increase that activity by saying certain key phrases or the ghost's name. While the player is in the investigation area, their [[sanity]] gradually decreases, depending on their surroundings and certain activities that occur. As the player's sanity decreases, the ghost is more likely to initiate a [[hunt]], where it will pursue players and attempt to kill them. During a hunt, [[exit door]]s will lock, forcing players to hide or escape the ghost for the duration of the hunt. A combination of equipment and strategies will be needed to stay alive.
+To complete other objectives, players may use equipment they have brought with them or items found on site. Some objectives depend on ghost activity. Players can use the [[Voice chat#Voice commands|voice commands]] listed in the [[journal]] to ask the ghost to open a door, throw an object or show its presence.<ref>[https://www.kineticgames.co.uk/news/phasmophobia-v02000-resonance-patch-notes Kinetic Games, Resonance patch notes, 24 November 2026.]</ref> While the player is in the investigation area, their [[sanity]] gradually decreases, depending on their surroundings and certain activities that occur. As the player's sanity decreases, the ghost is more likely to initiate a [[hunt]], where it will pursue players and attempt to kill them. During a hunt, [[exit door]]s will lock, forcing players to hide or escape the ghost for the duration of the hunt. A combination of equipment and strategies will be needed to stay alive.
 
 Players can leave whether or not the objectives have been met. After closing the [[truck]] door with all players alive inside, the contract will end and players will be rewarded with [[money]] and [[experience]] based on the completion of objectives and secondary evidence collected. These rewards can be used to purchase or unlock equipment and progress in the game.
 

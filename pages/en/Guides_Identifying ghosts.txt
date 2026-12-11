@@ -1,7 +1,7 @@
 # Guides/Identifying ghosts
-# revid 24656  2026-09-13T19:49:02Z  by Darkhooper
-# 备注: deogen
-# sha256 e049a7c4a4eb2243d0b6b47f8f6cb1c01ce52c62ea9857ce758dd4f49072be1c  bytes 16144
+# revid 25668  2026-12-11T01:17:41Z  by FutureApollo765
+# 备注: Add the Sound Recorder to the Banshee identification tip.
+# sha256 83124da27267c39f41d77956fab44daec3647a93134fe368425ae5ee348a1b64  bytes 16183
 # 源: https://phasmophobia.fandom.com/api.php
 
 This guide will teach you how to identify ghosts in ''Phasmophobia''.<!--thoughts on grouping by behaviour instead of (or in addition to) ghost? also todo: add images-->
@@ -59,7 +59,7 @@ The following section is for ways to identify or eliminate ghosts via specific t
 *Cannot be male
 *Targets a single player, ignoring all other players (if target is inside)
 *Target loses 15% sanity instead of 10% if colliding with ghost during a singing ghost event
-*Chance of emitting a scream via [[Parabolic Microphone]]
+*Its distinctive scream can be heard through a [[Parabolic Microphone]] or a [[Sound Recorder]].
 |
 *Prefers singing ghost events
 *Frequently travels to target outside of hunts; use motion sensors to check

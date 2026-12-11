@@ -1,7 +1,7 @@
 # 0.19.1.0
-# revid 4308  2026-10-07T13:38:35Z  by Qsefthuopq
-# 备注: 创建页面，内容为“{{Infobox Version | image1=0.19.1.0.png | release_date=2026年10月7日 | previous_major_version=[[0.19.0]] | previous_minor_version=[[0.19.0.2]] | next_minor_version= | next_major_version= }}'''0.19.1.0''' 是2026年10月7日发布的小型更新。<ref>[https://www.kineticgames.co.uk/news/phasmophobia-v01910-patch-notes ''Phasmophobia v0.19.1.0 - Patch Notes''. 2026年10月7日.]</ref> 本次更新复刻绯红之眼活动。  ==新增内容== *'''绯红之眼…”
-# sha256 7877696fda970481d6a30971e090237ab7035647712b860be2234e6e7b86c975  bytes 1296
+# revid 4362  2026-12-11T00:38:27Z  by FutureApollo765
+# 备注: 补上下一版本的链接。
+# sha256 1ab27a0013aec6eff0b41bfbfed71cf1f706908065fd01c7766cf91c09ca1bb3  bytes 1306
 # 源: https://phasmophobia.fandom.com/zh/api.php
 
 {{Infobox Version
@@ -10,7 +10,7 @@
 | previous_major_version=[[0.19.0]]
 | previous_minor_version=[[0.19.0.2]]
 | next_minor_version=
-| next_major_version=
+| next_major_version=[[0.20.0]]
 }}'''0.19.1.0''' 是2026年10月7日发布的小型更新。<ref>[https://www.kineticgames.co.uk/news/phasmophobia-v01910-patch-notes ''Phasmophobia v0.19.1.0 - Patch Notes''. 2026年10月7日.]</ref> 本次更新复刻绯红之眼活动。
 
 ==新增内容==

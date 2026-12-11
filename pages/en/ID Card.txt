@@ -1,7 +1,7 @@
 # ID Card
-# revid 25578  2026-12-08T22:18:35Z  by Darkhooper
-# 备注: 0.21
-# sha256 0658f890484f8e901ae99a07ff21b5889cab511fae84540289fd74bc7280be98  bytes 25103
+# revid 25651  2026-12-10T23:00:00Z  by FutureApollo765
+# 备注: Fix Edgefield Encore spelling in Unknown Artist badge unlock requirement
+# sha256 755b7dea5a7e2f8aab8339b366976d86ca1820333e8b86ec355f2dbde334c6af  bytes 25104
 # 源: https://phasmophobia.fandom.com/api.php
 
 The ID Card is a cosmetic that shows the player's in-game progress.
@@ -174,7 +174,7 @@ Special badges are assigned to certain members of the community either through m
 |-
 |Unknown Artist
 |[[File:Unknown Artist Badge.png|50px]]
-|Complete the 'Edgfield Encore' challenge on the Event Board
+|Complete the 'Edgefield Encore' challenge on the Event Board
 | -
 |-
 |Moneybags

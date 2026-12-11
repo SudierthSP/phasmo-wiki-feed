@@ -1,10 +1,10 @@
 # Cosmetics
-# revid 25639  2026-12-10T05:21:32Z  by Darkhooper
-# 备注: adjusted price for accessories and piercings
-# sha256 e27297de1a7273385c933e990208c8a2b3ba1f1db2936941afe0eac1b0d2ac04  bytes 29721
+# revid 25660  2026-12-10T23:40:41Z  by FutureApollo765
+# 备注: Fix the character model section link in the introduction.
+# sha256 0d64bb016db3e1aebffe1d35efa2ca3a5cf9c15e2780764f67b687cedd922005  bytes 29717
 # 源: https://phasmophobia.fandom.com/api.php
 
-'''Cosmetics''' allow players to customize their [[Player#Player models|character model]].
+'''Cosmetics''' allow players to customize their [[Player#Player model|character model]].
 
 Cosmetics can be purchased with [[money]] and equipped from the [[Shop]]'s Customization tab. They serve no actual gameplay purpose.
 
@@ -26,7 +26,7 @@ Cosmetics can be purchased with [[money]] and equipped from the [[Shop]]'s Custo
 |A medium cut hairstyle with soft layers.
 | -
 |-
-|[[File:Male3 Hair.png|100px]]<br>Classic Slick Black<br>'''(Vince Ravenhill)'''
+|[[File:Male3 Hair.png|100px]]<br>Classic Slick Back<br>'''(Vince Ravenhill)'''
 |{{Colorbox|171717}}{{Colorbox|b99c43}}{{Colorbox|55290f}}{{Colorbox|b36731}}{{Colorbox|6e6e6e}}
 |A classic slick back hairstyle.
 | -
@@ -41,7 +41,7 @@ Cosmetics can be purchased with [[money]] and equipped from the [[Shop]]'s Custo
 |A very, very close shave.
 | -
 |-
-|[[File:Male6 Hair.png|100px]]<br>Modern Slick Black<br>'''(Dustin Park)'''
+|[[File:Male6 Hair.png|100px]]<br>Modern Slick Back<br>'''(Dustin Park)'''
 |{{Colorbox|171717}}{{Colorbox|b99c43}}{{Colorbox|55290f}}{{Colorbox|b36731}}{{Colorbox|6e6e6e}}
 |A modern slick back hairstyle.
 | -
@@ -71,7 +71,7 @@ Cosmetics can be purchased with [[money]] and equipped from the [[Shop]]'s Custo
 |A slightly tousled long bob hairstyle.
 | -
 |-
-|[[File:Female6 Hair.png|100px]]<br>Tuckled Back Bob<br>'''(Zara Doshi)'''
+|[[File:Female6 Hair.png|100px]]<br>Tucked Back Bob<br>'''(Zara Doshi)'''
 |{{Colorbox|171717}}{{Colorbox|b99c43}}{{Colorbox|55290f}}{{Colorbox|b36731}}{{Colorbox|6e6e6e}}
 |A middle-parted hairstyle tucked behind the ears.
 | -
@@ -280,7 +280,7 @@ Cosmetics can be purchased with [[money]] and equipped from the [[Shop]]'s Custo
 |-
 |[[File:Boater.png|100px]]<br>Boater
 |{{Colorbox|372214}}{{Colorbox|553d10}}{{Colorbox|2e155c}}{{Colorbox|ad545c}}{{Colorbox|005148}}{{Colorbox|a5801b}}{{Colorbox|00397f}}{{Colorbox|a2084d}}
-|A stiff hat with protruding brim and ribbon accross the middle.
+|A stiff hat with protruding brim and ribbon across the middle.
 |$3,000
 |-
 |[[File:Beret.png|100px]]<br>Beret
@@ -353,7 +353,7 @@ File:Patterned Cardigan color6.png
 File:Patterned Cardigan color7.png
 File:Patterned Cardigan color8.png
 </gallery>
-|Why go with one color when you can have for?
+|Why go with one color when you can have four?
 |$10,000
 |-
 |[[File:Flannel Overshirt.png|100px]]<br>Flannel Shirt

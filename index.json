@@ -1,8 +1,8 @@
 {
-  "generated": "2026-12-10T07:59:29.380Z",
+  "generated": "2026-12-11T01:17:58.277Z",
   "counts": {
     "en": 326,
-    "zh": 289
+    "zh": 290
   },
   "langs": {
     "en": [
@@ -156,8 +156,8 @@
       {
         "t": "Ghost Room",
         "f": "pages/en/Ghost Room.txt",
-        "b": 8148,
-        "r": 24634,
+        "b": 8269,
+        "r": 25666,
         "x": "A '''ghost room''', officially referred to as the '''favourite room''', is a specific [[Map#Rooms|room]] in a [[map]] that the ghost will \"prefer\", or base specific actions upon. Those can be limited to whole rooms of a "
       },
       {
@@ -408,8 +408,8 @@
       {
         "t": "42 Edgefield Road",
         "f": "pages/en/42 Edgefield Road.txt",
-        "b": 5326,
-        "r": 25641,
+        "b": 5433,
+        "r": 25652,
         "x": "{{Location |img=Edgefield first floor hallway.png |imgcaption=A view from the first floor hallway. |mapsize=Small |unlocklevel=2 |floors=3 |rooms=17 (Total) *2F: 8 *1F: 7 *B: 2 |exits=2 |faucets=4 |videofeeds=1 |keys=Fro"
       },
       {
@@ -492,8 +492,8 @@
       {
         "t": "Phasmophobia",
         "f": "pages/en/Phasmophobia.txt",
-        "b": 5248,
-        "r": 24205,
+        "b": 5516,
+        "r": 25664,
         "x": "{{Infobox VG |image=Phasmophobia_Logo.png |caption= |developer=[[Kinetic Games]] |publisher=Kinetic Games |engine= |platform= *[[File:Windows.png|20px]] Windows 10/11 (VR Support) *[[File:SteamDeck.png|20px]] Steam Deck "
       },
       {
@@ -590,15 +590,15 @@
       {
         "t": "Lobby",
         "f": "pages/en/Lobby.txt",
-        "b": 15152,
-        "r": 25057,
+        "b": 15315,
+        "r": 25663,
         "x": "[[File:Lobby 0.11.jpg|thumb|A view of a player standing in the lobby.]] The '''lobby''', or '''warehouse''', is the place [[player]]s will spawn upon starting up the game or finishing a [[contract]]. It is a warehouse th"
       },
       {
         "t": "Ghost Model",
         "f": "pages/en/Ghost Model.txt",
-        "b": 3864,
-        "r": 25562,
+        "b": 4185,
+        "r": 25655,
         "x": "Ghost model is the appearance of a [[ghost]]. There are currently seven male and four female ghost models in ''Phasmophobia'', totalling 11 different ghost models. Each model can also appear as a shadowy or translucent v"
       },
       {
@@ -632,8 +632,8 @@
       {
         "t": "Key",
         "f": "pages/en/Key.txt",
-        "b": 2676,
-        "r": 25313,
+        "b": 2850,
+        "r": 25669,
         "x": "[[File:CarKey.png|alt=The car key on Tanglewood Street.|thumb|273x273px|The car key on [[6 Tanglewood Drive]].]] '''Keys''' are used to unlock [[Exit Door|exit doors]] to investigation areas within [[map]]s, or to turn o"
       },
       {
@@ -758,15 +758,15 @@
       {
         "t": "Guides/Identifying ghosts",
         "f": "pages/en/Guides_Identifying ghosts.txt",
-        "b": 16375,
-        "r": 24656,
+        "b": 16470,
+        "r": 25668,
         "x": "This guide will teach you how to identify ghosts in ''Phasmophobia''.<!--thoughts on grouping by behaviour instead of (or in addition to) ghost? also todo: add images--> ==Using evidences== The standard way of identifyin"
       },
       {
         "t": "Guides/Common misconceptions",
         "f": "pages/en/Guides_Common misconceptions.txt",
-        "b": 21878,
-        "r": 25114,
+        "b": 22269,
+        "r": 25665,
         "x": "This guide dispels '''common misconceptions''' and myths about game mechanics in ''Phasmophobia''. ==Investigation== ===Being in a lit room will always stop passive sanity drain=== Passive [[sanity]] drain is dependent o"
       },
       {
@@ -849,8 +849,8 @@
       {
         "t": "Guides/Locating the ghost",
         "f": "pages/en/Guides_Locating the ghost.txt",
-        "b": 21616,
-        "r": 24661,
+        "b": 21547,
+        "r": 25667,
         "x": "This [[Guides|guide]] will teach you how to '''locate the ghost''' in ''Phasmophobia''. Depending on the [[ghost]] type, the difficulty level as well as direct player activity determining where the ghost currently is on "
       },
       {
@@ -961,8 +961,8 @@
       {
         "t": "Third-party tools",
         "f": "pages/en/Third-party tools.txt",
-        "b": 8240,
-        "r": 25307,
+        "b": 8238,
+        "r": 25646,
         "x": "This page provides a list of '''third-party tools''' you may use to aid your investigations in ''Phasmophobia''. Note that this list mainly consists of external websites or programs that do not modify the game files. Mod"
       },
       {
@@ -1297,8 +1297,8 @@
       {
         "t": "Shop",
         "f": "pages/en/Shop.txt",
-        "b": 5560,
-        "r": 25461,
+        "b": 5786,
+        "r": 25658,
         "x": "The '''shop''' is used to buy and sell items, add them to the [[contract]], create item loadouts, and customize the character. ==Usage== The shop can be accessed from the main menu by navigating using the keyboard arrow "
       },
       {
@@ -1346,8 +1346,8 @@
       {
         "t": "Special events",
         "f": "pages/en/Special events.txt",
-        "b": 27463,
-        "r": 25459,
+        "b": 27687,
+        "r": 25657,
         "x": "This page lists '''special events''' that have occured within ''Phasmophobia''. Some events will give out trophies, which will be displayed in the [[lobby]]. ==2020== {| class=\"mw-collapsible mw-collapsed fandom-table\" s"
       },
       {
@@ -1395,8 +1395,8 @@
       {
         "t": "ID Card",
         "f": "pages/en/ID Card.txt",
-        "b": 25314,
-        "r": 25578,
+        "b": 25388,
+        "r": 25651,
         "x": "The ID Card is a cosmetic that shows the player's in-game progress. ==Features== The ID card shows the name of the player, the platform they're playing on (Steam, PlayStation, or Xbox), their [[experience|level]], the pl"
       },
       {
@@ -1479,8 +1479,8 @@
       {
         "t": "Monkey Paw",
         "f": "pages/en/Monkey Paw.txt",
-        "b": 11169,
-        "r": 25405,
+        "b": 11323,
+        "r": 25659,
         "x": "{{Item_Template |img=Monkey Paw.png |imgcaption= |uses=3-5 (difficulty dependent) |description= }}{{Quote|speaker=Objective Board|quote=My wish came true, but at what cost?}} The '''Monkey Paw''' is a [[Cursed Possession"
       },
       {
@@ -2144,9 +2144,9 @@
       {
         "t": "Cosmetics",
         "f": "pages/en/Cosmetics.txt",
-        "b": 29974,
-        "r": 25639,
-        "x": "'''Cosmetics''' allow players to customize their [[Player#Player models|character model]]. Cosmetics can be purchased with [[money]] and equipped from the [[Shop]]'s Customization tab. They serve no actual gameplay purpo"
+        "b": 29988,
+        "r": 25660,
+        "x": "'''Cosmetics''' allow players to customize their [[Player#Player model|character model]]. Cosmetics can be purchased with [[money]] and equipped from the [[Shop]]'s Customization tab. They serve no actual gameplay purpos"
       },
       {
         "t": "Watch",
@@ -2172,8 +2172,8 @@
       {
         "t": "Kormos",
         "f": "pages/en/Kormos.txt",
-        "b": 8382,
-        "r": 25424,
+        "b": 8390,
+        "r": 25661,
         "x": "{{Ghost |image1= |strength=*Higher hunt sanity threshold when nearby players sprint outside hunts. *Can detect a player's footsteps from far away during a hunt. |weakness(es)=*Nearly blind and cannot see still players or"
       },
       {
@@ -2300,8 +2300,8 @@
       {
         "t": "恐鬼症",
         "f": "pages/zh/恐鬼症.txt",
-        "b": 3145,
-        "r": 3404,
+        "b": 3176,
+        "r": 4361,
         "x": "{{Infobox VG |image=Phasmophobia_Logo.png |developer=[[Kinetic Games]] |publisher=[[Kinetic Games]] |artist=cjdxn |programmer=Dknighter、Lavender |engine=Unity |platform=*PC *VR |available={{GetGame}} |released=2020年9月18日"
       },
       {
@@ -2426,8 +2426,8 @@
       {
         "t": "埃奇菲尔德街房屋",
         "f": "pages/zh/埃奇菲尔德街房屋.txt",
-        "b": 3827,
-        "r": 4355,
+        "b": 3943,
+        "r": 4371,
         "x": "{{Location |img=Edgefield Street House.jpg |imgcaption=房屋外观 |teamsize=2 |mapsize=小型 |floors=3 |rooms=19（总） *7 (1F) *11 (2F) *1 (B) |exits=2 |faucets=7 |videofeeds=1 |keys=出口门钥匙、車庫钥匙、地下室鑰匙 }}'''埃奇菲尔德路42号'''（英：'''42 Edgefi"
       },
       {
@@ -2517,8 +2517,8 @@
       {
         "t": "御灵",
         "f": "pages/zh/御灵.txt",
-        "b": 4611,
-        "r": 4183,
+        "b": 4681,
+        "r": 4365,
         "x": "{{Ghost |image1=发现御灵.jpg |strength=*通過[[点阵投影仪]]時，只有攝影機能看見 |weakness(es)= *遊蕩機率更少 *不会变更鬼魂房间 |Evidence1=[[File:EMFReader_Render.png|32x32px|link=EMF读取仪]] |Evidence2=[[File:Fingerprints_3.png|32x32px|link=指纹]] |Evidence3=[["
       },
       {
@@ -2594,8 +2594,8 @@
       {
         "t": "幽灵",
         "f": "pages/zh/幽灵.txt",
-        "b": 5186,
-        "r": 3957,
+        "b": 5325,
+        "r": 4369,
         "x": "{{Ghost |image1=发现幽灵.jpg |abiliti(es)=*關閉一扇門並降低玩家理智 |weakness(es)=*點熏香使它暫時不能離開鬼房 |Evidence1=[[File:GhostOrb_Sprite.png|32x32px|link=灵球]] |Evidence2=[[File:Thermometer_Render.png|32x32px|link=刺骨寒温]] |Evidence3=[[File:DOTS"
       },
       {
@@ -2692,8 +2692,8 @@
       {
         "t": "骨头证据",
         "f": "pages/zh/骨头证据.txt",
-        "b": 2935,
-        "r": 3984,
+        "b": 3133,
+        "r": 4377,
         "x": "{{Item Template |img=Long bone tanglewood livingroom.png |imgcaption=地毯里的骨头证据 }}骨头是可在所有地图找到的收藏品。 == 机制 == 每次[[合约]]都会生成一根骨头。骨头生成的位置是随机的，但只会生成在鬼魂能行走的区域，骨头模型是随机一种人体的骨骼类型。 捡起骨头会让它消失，合约其余时间都再不能出现。捡起骨头不计入一个人可以携带多少物品。 玩家捡过的每种骨头"
       },
       {
@@ -2909,8 +2909,8 @@
       {
         "t": "声音传感器",
         "f": "pages/zh/声音传感器.txt",
-        "b": 4261,
-        "r": 3871,
+        "b": 4442,
+        "r": 4376,
         "x": "{{Equipment Template | tier i img=SoundSensor090_T1.png | tier ii img=SoundSensor090_T2.png | tier iii img=SoundSensor090_T3.png | price=80 | maxamount=4 | uses=可重复使用 | starter=否 | tier i level=10 | tier ii level=32 | ti"
       },
       {
@@ -3371,8 +3371,8 @@
       {
         "t": "特殊事件和挑战",
         "f": "pages/zh/特殊事件和挑战.txt",
-        "b": 6493,
-        "r": 3471,
+        "b": 7187,
+        "r": 4372,
         "x": "该页面列出了所有恐鬼症的'''特殊事件和挑战'''。一些事件可获得能在[[大厅]]展示的奖杯。 <!-- {{待翻译}} == 2021年万圣节 == == 2021年圣诞节 == --> == 2022年彩蛋 == 在此事件期间，每张地图都会在固定地点生成彩蛋。玩家可以按{{Control|拾取}}键收集彩蛋。收集完所有彩蛋后，所有玩家的理智将恢复至100% == 天启挑战 == [[File:天气挑战所有奖杯.jpg|thumb|2"
       },
       {
@@ -3455,8 +3455,8 @@
       {
         "t": "猴爪",
         "f": "pages/zh/猴爪.txt",
-        "b": 4133,
-        "r": 3825,
+        "b": 4202,
+        "r": 4366,
         "x": "{{Item_Template |img=Monkey Paw.jpg |imgcaption= |uses=3-5 (根据难度而定) |description= }}'''猴爪'''是能让玩家许愿的[[诅咒之物]]。 == 机制== 作为一件诅咒之物，猴爪在预设难度中（疯狂难度以外）有七分之一的几率生成。 猴爪的使用次数根据奖励倍数而定： * 0x – 1x: 5次 * 1.01x – 2x: 4次 * 2.01x+: 3次 在调查区"
       },
       {
@@ -3511,8 +3511,8 @@
       {
         "t": "互动",
         "f": "pages/zh/互动.txt",
-        "b": 4075,
-        "r": 3689,
+        "b": 4177,
+        "r": 4367,
         "x": "'''互动'''是[[鬼魂|鬼]]的活动手段. 虽然它本身不是[[证据]],但也能帮助玩家找到证据、获得[[拍照奖励]]。 [[鬼魂事件]]和[[猎杀]]不视为互动, 但是鬼能在期间互动。 == 机制 == 鬼能与许多物体互动, 例如地图内的摆饰品、[[门]]窗、开关等。互动会产生[[EMF]]读数，持续20秒。等级取决于互动类型。如果鬼有 [[EMF 5级]] 证据，那么每次互动都会有 25% 的概率出现 5 级读数。同时，拥有指纹证"
       },
       {
@@ -3840,8 +3840,8 @@
       {
         "t": "活动板",
         "f": "pages/zh/活动板.txt",
-        "b": 2027,
-        "r": 4024,
+        "b": 2330,
+        "r": 4374,
         "x": "[[File:EventBoard0.15.0.0.jpg|300px|thumb|right|血月活动期间的活动板。]] [[大厅]]中的'''活动板'''允许玩家查看各种挑战和活动中的进度，以及获取有关如何完成它们的信息。 ==挑战== ===灯塔看守者=== 玩家必须探明鬼魂 50 次，并在任何难度下在[[希望角灯塔]]中生存。 完成此挑战后，将获得灯塔看守者徽章和身份证。 ===护林员挑战=== 玩家必须识别鬼魂 50 次，并在"
       },
       {
@@ -4029,8 +4029,8 @@
       {
         "t": "捣蛋鬼",
         "f": "pages/zh/捣蛋鬼.txt",
-        "b": 6637,
-        "r": 4239,
+        "b": 6572,
+        "r": 4368,
         "x": "{{Ghost |image1=发现骚灵.jpg |strength=*它可以一次性投掷大量物体，而且投掷力度很大 |abiliti(es)=*投掷物体降低附近玩家的理智 |weakness(es)=*在空無一物的房間內無能為力 |Evidence1=[[File:SpiritBox_Render.png|32x32px|link=通灵盒]] |Evidence2=[[File:ClosedBook_Render.png|32x32px"
       },
       {
@@ -4281,15 +4281,15 @@
       {
         "t": "0.19.1.0",
         "f": "pages/zh/0.19.1.0.txt",
-        "b": 2003,
-        "r": 4308,
-        "x": "{{Infobox Version | image1=0.19.1.0.png | release_date=2026年10月7日 | previous_major_version=[[0.19.0]] | previous_minor_version=[[0.19.0.2]] | next_minor_version= | next_major_version= }}'''0.19.1.0''' 是2026年10月7日发布的小型更新。"
+        "b": 1550,
+        "r": 4362,
+        "x": "{{Infobox Version | image1=0.19.1.0.png | release_date=2026年10月7日 | previous_major_version=[[0.19.0]] | previous_minor_version=[[0.19.0.2]] | next_minor_version= | next_major_version=[[0.20.0]] }}'''0.19.1.0''' 是2026年10月"
       },
       {
         "t": "0.20.0",
         "f": "pages/zh/0.20.0.txt",
-        "b": 17658,
-        "r": 4327,
+        "b": 18099,
+        "r": 4375,
         "x": "{{Infobox Version | image1=0.20.0.png | official_name=共鸣 | release_date=2026年11月23日（官方合作伙伴抢先体验）<br>2026年11月24日（公开发布） | previous_major_version=[[0.19.0]] | previous_minor_version=[[0.19.1.0]] | next_minor_version= | next_"
       },
       {
@@ -4309,9 +4309,16 @@
       {
         "t": "0.21.0",
         "f": "pages/zh/0.21.0.txt",
-        "b": 7530,
-        "r": 4358,
-        "x": "{{Infobox Version | image1=0.21.0.png | official_name=埃奇菲尔德重制 | release_date=2026年12月7日（官方合作伙伴抢先体验）<br>2026年12月8日（公开发布） | previous_major_version=[[0.20.0]] | previous_minor_version= | next_minor_version= | next_major_ver"
+        "b": 7909,
+        "r": 4373,
+        "x": "{{Infobox Version | image1=0.21.0.png | official_name=埃奇菲尔德重制 | release_date=2026年12月7日（官方合作伙伴抢先体验）<br>2026年12月8日（公开发布） | previous_major_version=[[0.20.0]] | previous_minor_version= | next_minor_version=[[0.21.0.1]] | ne"
+      },
+      {
+        "t": "0.21.0.1",
+        "f": "pages/zh/0.21.0.1.txt",
+        "b": 941,
+        "r": 4359,
+        "x": "{{Infobox Version | release_date=2026年12月9日 | previous_major_version=[[0.21.0]] }} '''0.21.0.1''' 是于 2026 年 12 月 9 日面向所有平台发布的热修更新。<ref>[https://www.kineticgames.co.uk/news/phasmophobia-hotfix-v0.21.0.1 Kinetic Games，《Pha"
       }
     ]
   }

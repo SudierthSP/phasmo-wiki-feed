@@ -1,7 +1,7 @@
 # Monkey Paw
-# revid 25405  2026-11-26T17:50:24Z  by Darkhooper
-# 备注: added Trivia about the sanity wish
-# sha256 bfe74749320411e08b09d9ee6fe94710e60d07795f890784f57184b3af790a04  bytes 10925
+# revid 25659  2026-12-10T23:40:24Z  by FutureApollo765
+# 备注: Add the v0.21.0 VR fix for the exit wish to the Monkey Paw history.
+# sha256 a78a61ce69a9851e946ba569ded47feb8024489459aa3248ac26968fd4519e17  bytes 11041
 # 源: https://phasmophobia.fandom.com/api.php
 
 {{Item_Template
@@ -137,6 +137,9 @@ Taking a photo of a Monkey Paw, regardless of the number of uses, will yield a p
 |-
 !?
 |Lowered the number of wishes for difficulties between 1x and 3x.
+|-
+![[0.21.0]]
+|Fixed a VR issue that prevented the “I wish to leave” wish from slowing the player who made it.
 |}
 
 ==Notes==

@@ -1,7 +1,7 @@
 # 活动板
-# revid 4024  2025-11-12T09:05:21Z  by CangMingSW
-# 备注: 新挑战发现Nell's Diner
-# sha256 e110691008050356c62458ed0a8c49ef54c9f3bf26030cbb39bc1a4be7fc21f9  bytes 1790
+# revid 4374  2026-12-11T00:40:34Z  by FutureApollo765
+# 备注: 补充埃奇菲尔德再现挑战的条件及奖励。
+# sha256 c79974e4e0eee2a5d7474aa4beb4f88030e6f0189ebdd8750e5aff44dc767f32  bytes 2061
 # 源: https://phasmophobia.fandom.com/zh/api.php
 
 [[File:EventBoard0.15.0.0.jpg|300px|thumb|right|血月活动期间的活动板。]]
@@ -27,6 +27,9 @@
 ===发现Nell's Diner===
 玩家必须探明鬼魂 50 次，并在任何难度下在[[尼尔餐厅]]生存下来。
 完成此挑战后，将获得游牧民族身份证和徽章。
+
+===埃奇菲尔德再现（Edgefield Encore）===
+在奖励倍率高于 0× 的合约中，前往[[埃奇菲尔德街房屋|埃奇菲尔德路42号]]。累计 50 次正确识别鬼魂并存活，即可获得“未知艺术家”（Unknown Artist）徽章和身份卡。
 
 ===天启挑战Ⅰ===
 参见：[[天启挑战]]

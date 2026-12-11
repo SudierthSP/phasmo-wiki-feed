@@ -1,6 +1,7 @@
 # 0.20.0
-# revid 4327  2026-11-25T13:48:06Z  by Qsefthuopq
-# sha256 20e8249e0125cc99c4c4bd6f40eac12ba7abfe0ff7b843b724467aed84d2d4d6  bytes 17461
+# revid 4375  2026-12-11T00:40:38Z  by FutureApollo765
+# 备注: 补记 11 月 26 日 Steam 版的视觉适应兼容性修复。
+# sha256 89d6490f3b401c927db60bacb21ed9ed5bb15883993d19082c9ef9c3e1eaa7e7  bytes 17823
 # 源: https://phasmophobia.fandom.com/zh/api.php
 
 {{Infobox Version
@@ -10,7 +11,7 @@
 | previous_major_version=[[0.19.0]]
 | previous_minor_version=[[0.19.1.0]]
 | next_minor_version=
-| next_major_version=
+| next_major_version=[[0.21.0]]
 }}'''0.20.0'''名为'''共鸣'''，是发布于2026年11月24日的大型更新。<ref>[https://www.kineticgames.co.uk/news/phasmophobia-v02000-resonance-patch-notes ''恐鬼症 v0.20.0.0 - 共鸣 更新日志''. 2026年11月24日.]</ref><ref group="note">官方Kinetic Games合作伙伴于2026年11月23日获得了抢先体验资格。</ref> 本次更新将游戏引擎升级至Unity 6。
 
 ==新增内容==
@@ -223,6 +224,9 @@
 *修复：玩家传送进建筑后，室外音频仍继续播放并与室内音频重叠。
 *修复：倒持三脚架时它会放置到卡车车顶上。
 *修复：PSVR2玩家按住Options键时玩家位置不会重置。
+
+==后续修复==
+2026 年 11 月 26 日，Steam 版发布兼容性修复，处理了使用不支持 DirectX 11.1 的显卡并开启视觉适应时出现黑屏的问题。<ref>[https://steamcommunity.com/games/739630/announcements/detail/719048701512779235 Kinetic Games，《Phasmophobia v0.20.0.0 - Compatibility Fix》，2026年11月26日。]</ref>
 
 ==参考资料==
 {{Reflist}}

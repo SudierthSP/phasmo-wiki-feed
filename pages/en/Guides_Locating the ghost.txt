@@ -1,6 +1,7 @@
 # Guides/Locating the ghost
-# revid 24661  2026-09-13T22:11:17Z  by Darkhooper
-# sha256 531ef18391967971031d3df50736e7dd3b32bb178e4ba327422400db4a9a059d  bytes 21402
+# revid 25667  2026-12-11T01:17:25Z  by FutureApollo765
+# 备注: Update the voice-request advice and the Goryo exception in the Monkey Paw tips.
+# sha256 ec6542906e460070e9ba8fbd2e8e75d40dbf283e27623261a4efcbce6c671439  bytes 21238
 # 源: https://phasmophobia.fandom.com/api.php
 
 This [[Guides|guide]] will teach you how to '''locate the ghost''' in ''Phasmophobia''.
@@ -111,7 +112,7 @@ Most other possible cards are less useful in terms of finding where the ghost is
 A few wishes from the Monkey Paw can be used to assist in locating the ghost, with an added complication for the specific wish used:
 *"I wish to trap the ghost" will lock the ghost in its favourite room, and prevent it from doing anything for 60.5 seconds. This is not very useful in singleplayer, as all doors in the room where the wish was called upon will also lock, trapping the wisher, but in multiplayer, the rest of the team can simply walk around and find whichever other room is locked down to find the ghost's location. Alternatively, if the map has a room that can be exited without going through a door, the wish can be used there in singleplayer without trapping the wisher. This should be done with a degree of haste, however, as after the end of this duration, the ghost will begin a hunt. The player calling on this wish should also have Incense handy in case they end up getting locked in ''with'' the ghost.
 *"I wish for activity" will double the rate of ''all'' ghost activity, including interactions, events, roaming, and abilities, for two minutes. However, the fuse box will permanently break, and exit doors will be locked for two minutes.
-*"I wish to be sane", past its effects on sanity, will force the ghost to change favourite rooms to a random one. While this is a hindrance in most cases, it can be useful on larger maps where the ghost is in a very distant room (such as the Kitchen and its side rooms in [[Sunny Meadows Mental Institution|Sunny Meadows]]) or an extremely large room (such as the Basketball Court in [[Brownstone High School]]) both of which can hinder investigations greatly, and forcing it to pick a new one is desirable, especially if sanity has dropped to the point where the ghost is chain-hunting and preventing further investigation.
+*"I wish to be sane" changes the ghost's favourite room unless the ghost is a [[Goryo]].<ref>[https://www.kineticgames.co.uk/news/phasmophobia-v02000-resonance-patch-notes Kinetic Games, Resonance patch notes, 24 November 2026.]</ref> While this is a hindrance in most cases, it can be useful on larger maps where the ghost is in a very distant room (such as the Kitchen and its side rooms in [[Sunny Meadows Mental Institution|Sunny Meadows]]) or an extremely large room (such as the Basketball Court in [[Brownstone High School]]) both of which can hinder investigations greatly, and forcing it to pick a new one is desirable, especially if sanity has dropped to the point where the ghost is chain-hunting and preventing further investigation.
 
 ==Other equipment and evidences==
 ;[[Ghost Orb]]
@@ -152,7 +153,7 @@ You may also pay attention to the ghost's starting point to narrow down the favo
 During a hunt, ghosts will throw items at fairly frequent intervals, as well as interact with doors along the way. If you find an abnormal number of doors open (especially with the 'Doors starting open' [[difficulty]] option set to None) or items thrown on the floor, then the ghost is likely to have walked through the area while hunting. Note that ghosts can choose not to open doors or throw items, or there were simply no props near the ghost for it to do so.
 
 ===Increasing the chance of being given a clue===
-Saying recognised phrases such as "give us a sign" has a chance of causing the ghost to perform an interaction, though the player must be in the same room as the ghost, and there is a 10 second cooldown on this chance being triggered. This means that walking around repeatedly saying trigger phrases may be more detrimental as opposed to listening carefully for any interactions the ghost performs naturally. Simply talking near a [[Yokai]] will also increase its activity and its hunt sanity threshold. Note that no phrase can "force" the ghost to perform particular types of interactions.
+Use the [[Voice chat#Voice commands|voice commands]] listed in the [[journal]] to ask the ghost to open a door or throw an object. The ghost may ignore a request, so listen for spontaneous interactions as well. Talking in the same room as a [[Yokai]] can also raise its activity and hunt sanity threshold.
 
 ===Avoiding red herrings or errors===
 In any difficulty, the ghost is just as likely to wander around and cause disturbance outside the favourite room. In Professional, Nightmare, and Insanity difficulties, the favourite room itself may change. In either case, other than when detecting Ghost Orbs, placing and using equipment in both the suspected favourite room and surrounding areas where the ghost may wander will help to reduce hassle in moving equipment between rooms.

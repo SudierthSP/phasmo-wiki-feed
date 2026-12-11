@@ -1,6 +1,7 @@
 # 特殊事件和挑战
-# revid 3471  2024-10-29T05:08:29Z  by Qsefthuopq
-# sha256 78bf836a80d9c0ddef2ffd2b736f9005fa40fb1b3a9f3a984574f50f0706138d  bytes 6282
+# revid 4372  2026-12-11T00:40:14Z  by FutureApollo765
+# 备注: 补充 2026 年冬季活动时间和社区奖励领取条件。
+# sha256 840d682e30f6929042683b4b0c1945d65427661310e6fc7675969dc0c2fa5d32  bytes 6897
 # 源: https://phasmophobia.fandom.com/zh/api.php
 
 该页面列出了所有恐鬼症的'''特殊事件和挑战'''。一些事件可获得能在[[大厅]]展示的奖杯。
@@ -119,6 +120,10 @@ Once a stage is complete, players will start making progress in the next stage, 
 *Stage 3: 血月奖杯和天气事件
 
 This event was introduced in [[0.11.0]] and will last until 13 November 2024.
+
+== 2026 年 ==
+=== 冬季笑话（Winter’s Jest） ===
+2026 年的冬季笑话（Winter’s Jest）于 12 月 8 日开始，活动持续至 2027 年 1 月 5 日。活动期间贡献过积分的玩家，在对应社区目标达成后，可于下次进入游戏时领取社区奖励，即使届时活动已经结束。<ref>[https://kineticgames.co.uk/news/edgefield-rework-player-character-visual-update-winters-jest-launch Kinetic Games，2026 年冬季活动日程。]</ref><ref>[https://www.kineticgames.co.uk/news/phasmophobia-v02100-december-update-patch-notes Kinetic Games，十二月更新公告。]</ref>
 
 == 注释 ==
 {{Reflist|group="note"}}

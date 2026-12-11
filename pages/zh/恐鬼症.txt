@@ -1,7 +1,7 @@
 # 恐鬼症
-# revid 3404  2024-02-17T07:57:25Z  by Hulih0
-# 备注: 改了下最新版本
-# sha256 e09ee41fdb4863d3a3705074bdb2c54ab87d594786dff05f1326e05ef23b6043  bytes 2918
+# revid 4361  2026-12-11T00:38:15Z  by FutureApollo765
+# 备注: 更新游戏信息框中的最新版本。
+# sha256 7a84d0b8785ad1ccc714f3dfd782dfc49c8fd8168bb21193944d5f73a7e4f58a  bytes 2919
 # 源: https://phasmophobia.fandom.com/zh/api.php
 
 {{Infobox VG
@@ -17,7 +17,7 @@
  |released=2020年9月18日 <sup>抢先体验</sup><br/>
  |genre=在线多人合作恐怖
  |price=13.99 <sup>美元</sup><br/>47.00 <sup>人民币</sup><br/>248.00 <sup>台币</sup><br/>72.00 <sup>港币</sup>
- |version=[[0.9.4.3]]
+ |version=[[0.21.0.1]]
 }}{{Quote
  |灵异现象频发，带上你的猎鬼装备，和你的团队一同前往收集超自然证据吧。
  |游戏描述

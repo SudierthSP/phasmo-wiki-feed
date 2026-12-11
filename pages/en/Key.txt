@@ -1,6 +1,7 @@
 # Key
-# revid 25313  2026-11-19T20:19:10Z  by VVSlavik
-# sha256 364b995b4e83d3a8ae6423e0adfeb0a7325f13f58746a4e254b242ab33870de8  bytes 2487
+# revid 25669  2026-12-11T01:17:46Z  by FutureApollo765
+# 备注: Add the Basement Key from the reworked 42 Edgefield Road.
+# sha256 70e0016291734ba652dc9714be5b236ecc134bca2ad17a6ae2c72d7b752cf66d  bytes 2586
 # 源: https://phasmophobia.fandom.com/api.php
 
 [[File:CarKey.png|alt=The car key on Tanglewood Street.|thumb|273x273px|The car key on [[6 Tanglewood Drive]].]]
@@ -16,6 +17,7 @@ Keys are shared across all players and can be used at any time, except during [[
 * '''Car Key''': Found in [[6 Tanglewood Drive]], [[13 Willow Street]], [[42 Edgefield Road]], and [[10 Ridgeview Court]]. Can be used to turn off car alarms set off by the [[ghost]].
 *'''Cabin Key''': Found in [[Maple Lodge Campsite]], under the rug near the cabin door. Used to unlock the door to the Cabin.
 *'''Lantern Cabinet Key''': Found in [[Point Hope]], at the pool ball exit after solving a [[Point Hope#Easter_Egg: Ferryman of the Drowned|certain riddle at the pool]]. Can be used to unlock the lantern cabinet in Lantern Room.
+*'''Basement Key''': Found in the Office at [[42 Edgefield Road]]. It unlocks the Basement Office.
 
 ==Trivia==
 *In earlier updates, Garage Keys and Basement Keys were formerly present on certain small maps, intended to unlock the doors to their respective rooms. These doors could also be locked by the [[ghost]].

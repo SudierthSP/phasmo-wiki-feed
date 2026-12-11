@@ -1,6 +1,6 @@
 {
   "fmt": 2,
-  "updated": "2026-12-10T07:59:29.829Z",
+  "updated": "2026-12-11T01:17:58.733Z",
   "api": "https://phasmophobia.fandom.com/api.php",
   "pageCount": 383,
   "redirectCount": 57,
@@ -121,8 +121,8 @@
       "redirect": false
     },
     "Ghost Room": {
-      "revid": 24634,
-      "ts": "2026-09-12T16:43:48Z",
+      "revid": 25666,
+      "ts": "2026-12-11T01:17:20Z",
       "redirect": false
     },
     "Mare": {
@@ -306,8 +306,8 @@
       "redirect": false
     },
     "42 Edgefield Road": {
-      "revid": 25641,
-      "ts": "2026-12-10T07:15:10Z",
+      "revid": 25652,
+      "ts": "2026-12-10T23:11:50Z",
       "redirect": false
     },
     "Bleasdale Farmhouse": {
@@ -366,8 +366,8 @@
       "redirect": false
     },
     "Phasmophobia": {
-      "revid": 24205,
-      "ts": "2026-07-21T21:21:11Z",
+      "revid": 25664,
+      "ts": "2026-12-11T01:16:57Z",
       "redirect": false
     },
     "Ghost event": {
@@ -466,13 +466,13 @@
       "redirect": false
     },
     "Lobby": {
-      "revid": 25057,
-      "ts": "2026-10-06T16:26:27Z",
+      "revid": 25663,
+      "ts": "2026-12-11T01:16:18Z",
       "redirect": false
     },
     "Ghost Model": {
-      "revid": 25562,
-      "ts": "2026-12-08T18:24:12Z",
+      "revid": 25655,
+      "ts": "2026-12-10T23:20:15Z",
       "redirect": false
     },
     "Money": {
@@ -501,8 +501,8 @@
       "redirect": false
     },
     "Key": {
-      "revid": 25313,
-      "ts": "2026-11-19T20:19:10Z",
+      "revid": 25669,
+      "ts": "2026-12-11T01:17:46Z",
       "redirect": false
     },
     "Optional Objective": {
@@ -621,13 +621,13 @@
       "redirect": false
     },
     "Guides/Identifying ghosts": {
-      "revid": 24656,
-      "ts": "2026-09-13T19:49:02Z",
+      "revid": 25668,
+      "ts": "2026-12-11T01:17:41Z",
       "redirect": false
     },
     "Guides/Common misconceptions": {
-      "revid": 25114,
-      "ts": "2026-10-20T20:46:01Z",
+      "revid": 25665,
+      "ts": "2026-12-11T01:17:02Z",
       "redirect": false
     },
     "0.29.6": {
@@ -691,8 +691,8 @@
       "redirect": false
     },
     "Guides/Locating the ghost": {
-      "revid": 24661,
-      "ts": "2026-09-13T22:11:17Z",
+      "revid": 25667,
+      "ts": "2026-12-11T01:17:25Z",
       "redirect": false
     },
     "0.4.1.0": {
@@ -776,8 +776,8 @@
       "redirect": true
     },
     "Third-party tools": {
-      "revid": 25307,
-      "ts": "2026-11-17T08:58:36Z",
+      "revid": 25646,
+      "ts": "2026-12-10T09:11:58Z",
       "redirect": false
     },
     "Experience": {
@@ -1051,8 +1051,8 @@
       "redirect": false
     },
     "Shop": {
-      "revid": 25461,
-      "ts": "2026-12-08T14:36:48Z",
+      "revid": 25658,
+      "ts": "2026-12-10T23:40:09Z",
       "redirect": false
     },
     "Main menu board": {
@@ -1106,8 +1106,8 @@
       "redirect": false
     },
     "Special events": {
-      "revid": 25459,
-      "ts": "2026-12-08T14:09:17Z",
+      "revid": 25657,
+      "ts": "2026-12-10T23:39:55Z",
       "redirect": false
     },
     "0.7.1.2": {
@@ -1141,8 +1141,8 @@
       "redirect": false
     },
     "ID Card": {
-      "revid": 25578,
-      "ts": "2026-12-08T22:18:35Z",
+      "revid": 25651,
+      "ts": "2026-12-10T23:00:00Z",
       "redirect": false
     },
     "Smudge sticks": {
@@ -1211,8 +1211,8 @@
       "redirect": false
     },
     "Monkey Paw": {
-      "revid": 25405,
-      "ts": "2026-11-26T17:50:24Z",
+      "revid": 25659,
+      "ts": "2026-12-10T23:40:24Z",
       "redirect": false
     },
     "0.8.1.1": {
@@ -1816,8 +1816,8 @@
       "redirect": false
     },
     "Cosmetics": {
-      "revid": 25639,
-      "ts": "2026-12-10T05:21:32Z",
+      "revid": 25660,
+      "ts": "2026-12-10T23:40:41Z",
       "redirect": false
     },
     "Watch": {
@@ -1836,8 +1836,8 @@
       "redirect": false
     },
     "Kormos": {
-      "revid": 25424,
-      "ts": "2026-11-28T18:04:17Z",
+      "revid": 25661,
+      "ts": "2026-12-10T23:41:00Z",
       "redirect": false
     },
     "0.17.1.1": {

@@ -1,7 +1,7 @@
 # Kormos
-# revid 25424  2026-11-28T18:04:17Z  by Darkhooper
-# 备注: Kormos's new tell and anti-tell with tarot cards
-# sha256 02bd7311e81db2c1cc5755c07c62a22006571d5f1e626b31d16adf55a4b84b72  bytes 8129
+# revid 25661  2026-12-10T23:41:00Z  by FutureApollo765
+# 备注: Remove a duplicated word from the Kormos introduction.
+# sha256 85304b20ea33e89d634eea3a03615b3781f7028b4640a999708a96abe1b628e0  bytes 8126
 # 源: https://phasmophobia.fandom.com/api.php
 
 {{Ghost
@@ -15,7 +15,7 @@
 }}{{Quote
  |quote=Translating to the one who 'does not see', the Kormos is blind but uses its heightened hearing to hunt down victims.
  |speaker=The Journal
-}}The '''Kormos''' is a type of [[ghost]] in ''Phasmophobia''. It is a visually blind ghost that is is able to detect players by listening to their footsteps.
+}}The '''Kormos''' is a type of [[ghost]] in ''Phasmophobia''. It is a visually blind ghost that is able to detect players by listening to their footsteps.
 
 ==Behavior==
 ===Activity===

@@ -1,7 +1,7 @@
 # 幽灵
-# revid 3957  2025-10-11T10:10:44Z  by Nogodfo4areal
-# 备注: 将描述中错误的“种鬼症”修改成“恐鬼症”
-# sha256 38b195fa3a143e7f6721cc410d26146a9b432729bb7dd84de04fc8db73c28eab  bytes 4916
+# revid 4369  2026-12-11T00:39:45Z  by FutureApollo765
+# 备注: 补充幽灵在共鸣更新后的门互动。
+# sha256 7b80f67b26783b7f5c49d9c4d03213b5619b6155a412c841565c434220742911  bytes 5068
 # 源: https://phasmophobia.fandom.com/zh/api.php
 
 {{Ghost
@@ -24,6 +24,8 @@
 * [[鬼魂事件]]可無視受困時間，結束後會回到鬼魂房間。
 
 除了其能力外，幽灵并不会增加与门互动的几率。<ref>[https://discord.com/channels/435431947963990026/765596827537244200/1203726497509150800 ''"yurei doesn't have increased chance to touch doors..."'' Shuee, Moderator (on Discord). 4 February 2024.]</ref>
+
+幽灵平时与门互动时，门的运动比其他鬼魂稍快。猎杀期间，它也会开门和关门，门的运动速度比其他鬼魂更快。
 
 
 与[[门]]互动时，幽灵无法轻微推门，只能完全关闭或完全打开。<ref>[https://www.twitch.tv/cjdxn/clip/CaringCreativeFiddleheadsBloodTrail-m5n1N4k4YRxOhyYY cjdxn confirming Yurei can be eliminated if the door moves a little bit (on Twitch). 26 June 2025.]</ref><ref>存在漏洞：幽灵可能会略微移动柜门</ref>猎杀期间不适用该特性。

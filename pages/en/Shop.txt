@@ -1,7 +1,7 @@
 # Shop
-# revid 25461  2026-12-08T14:36:48Z  by Darkhooper
-# 备注: 0.21
-# sha256 f6a591a5f7089e0b332c0ffe3650fdb092f9adb6a3ed797e752ea8557ef78658  bytes 5353
+# revid 25658  2026-12-10T23:40:09Z  by FutureApollo765
+# 备注: Explain the outfit warnings on the Customization page.
+# sha256 c3c37c574562180d85cb25934b0e0434129c71214cced66c6a6d043907df58d9  bytes 5524
 # 源: https://phasmophobia.fandom.com/api.php
 
 The '''shop''' is used to buy and sell items, add them to the [[contract]], create item loadouts, and customize the character.
@@ -39,6 +39,8 @@ The "Truck" column will display all the equipment currently added to the contrac
 ===Customization===
 [[File:Customization.png|thumb|200px|right|The Customization page.]]
 The Customization page allows players to customize their [[Player#Player model|character]] with various [[cosmetics]], including hair, facial hair, piercings, glasses, rings, necklaces, hats, jackets, t-shirts, pants, and shoes.
+
+If an outfit includes an item the player has not bought or unlocked, a warning appears on the Save button. Warning icons mark the affected category and individual items.
 
 Players can also customize their [[ID Card|ID card]] by adding a background and/or badges, add charms to their ID card holder, and edit their [[Legacy Badge]] if they have one.
 
