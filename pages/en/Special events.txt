@@ -1,7 +1,7 @@
 # Special events
-# revid 25710  2026-12-11T16:20:16Z  by FutureApollo765
-# 备注: Clarify coal requests, when an incorrect gift increases hunt speed, and when the coal pile appears.
-# sha256 f4562b13d10a729e4cdd9b10e29859c0e495d1c62be39e3f08fef0f87dd8b7a8  bytes 27796
+# revid 25717  2026-12-11T17:19:27Z  by Darkhooper
+# 备注: reworded sentence about gift of coal / used same sentence for Holiday 2025
+# sha256 92a2d84b4d9b3da3b27cd70f8fb963d42435e021ce5effc4f9ccf02cc44fc0c3  bytes 27779
 # 源: https://phasmophobia.fandom.com/api.php
 
 This page lists '''special events''' that have occured within ''Phasmophobia''. Some events will give out trophies, which will be displayed in the [[lobby]].
@@ -263,7 +263,7 @@ Players could add progress to the community/personal goal by doing the following
 *Drop items in Krampus' bag (10 points per completed list)
 Contracts with a difficulty multiplier below 1x would reward no points.
 
-When Krampus' list was completed, a small gift would also be rewarded, containing items that could only be used in that contract among either [[equipment]] of various tiers, cookies that restore [[sanity]] (working like the Tier 1 [[Sanity Medication]]), or the snowball gun from the [[#Holiday 2023|Holiday 2023 event]]. However, if an incorrect item was dropped in the bag, the list could no longer be completed, the small gift would reward coal, and the ghost would become 15% faster during hunts.
+When Krampus' list was completed, a small gift would also be rewarded, containing items that could only be used in that contract among either [[equipment]] of various tiers, cookies that restore [[sanity]] (working like the Tier 1 [[Sanity Medication]]), or the snowball gun from the [[#Holiday 2023|Holiday 2023 event]]. Dropping an incorrect item into the bag prevented players from completing the list, immediately rewarded them with a small gift containing a large block of coal, and increased the ghost's hunting speed by 15%.
 
 Each day, four maps were chosen to host the event among: [[6 Tanglewood Drive]], [[10 Ridgeview Court]], [[13 Willow Street]], [[42 Edgefield Road]], [[Camp Woodwind]], [[Bleasdale Farmhouse]], [[Grafton Farmhouse]], [[Maple Lodge Campsite]], [[Point Hope]], and [[Nell's Diner]].
 
@@ -373,7 +373,7 @@ Players could add progress to the community/personal goal by doing the following
 *Drop items in Krampus' bag (10 points per completed list)
 Contracts with a difficulty multiplier below 1x would reward no points.
 
-When Krampus' list was completed, a small gift would also be rewarded, containing items that could only be used in that contract among either [[equipment]] of various tiers, cookies that restore [[sanity]] (working like the Tier 1 [[Sanity Medication]]), or the snowball gun from the [[#Holiday 2023|Holiday 2023 event]]. Coal was one of the gifts Krampus could request. Dropping an incorrect item into the bag prevented players from completing the list and immediately increased the ghost's hunting speed by 15%. A pile of coal appeared only when a player opened the small gift.
+When Krampus' list was completed, a small gift would also be rewarded, containing items that could only be used in that contract among either [[equipment]] of various tiers, cookies that restore [[sanity]] (working like the Tier 1 [[Sanity Medication]]), or the snowball gun from the [[#Holiday 2023|Holiday 2023 event]]. Dropping an incorrect item into the bag prevented players from completing the list, immediately rewarded them with a small gift containing a large block of coal, and increased the ghost's hunting speed by 15%.
 
 Each day, three maps were chosen to host the event among: [[6 Tanglewood Drive]], [[10 Ridgeview Court]], [[13 Willow Street]], [[42 Edgefield Road]], [[Camp Woodwind]], [[Bleasdale Farmhouse]], [[Grafton Farmhouse]], [[Maple Lodge Campsite]], [[Point Hope]], and [[Nell's Diner]]. At the launch of [[0.21.0]], [[Maple Lodge Campsite]] was missing from the event rotation.
 

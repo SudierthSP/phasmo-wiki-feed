@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-11T16:45:27.841Z",
+  "generated": "2026-12-12T08:31:48.082Z",
   "counts": {
     "en": 326,
     "zh": 290
@@ -142,8 +142,8 @@
       {
         "t": "Ghost",
         "f": "pages/en/Ghost.txt",
-        "b": 25615,
-        "r": 25702,
+        "b": 25592,
+        "r": 25714,
         "x": "[[File:2.png|alt=|right|310x310px]] '''Ghosts''' are the main focus of ''Phasmophobia''. Each ghost has a set of unique characteristics, including personal identifiers, abilities, and [[evidence]]s. Players must investig"
       },
       {
@@ -303,8 +303,8 @@
       {
         "t": "Igniter",
         "f": "pages/en/Igniter.txt",
-        "b": 5522,
-        "r": 25367,
+        "b": 5683,
+        "r": 25723,
         "x": "{{Equipment Template | tier i img=Igniter090_T1.png | tier ii img=Igniter090_T2.png | tier iii img=Igniter090_T3.png | price=$10 | maxamount=4 | uses=Depends | starter=No | tier i level=12 | tier ii level=37 | tier iii l"
       },
       {
@@ -317,8 +317,8 @@
       {
         "t": "Sound Sensor",
         "f": "pages/en/Sound Sensor.txt",
-        "b": 6159,
-        "r": 25704,
+        "b": 6167,
+        "r": 25715,
         "x": "{{Equipment Template | tier i img=SoundSensor090_T1.png | tier ii img=SoundSensor090_T2.png | tier iii img=SoundSensor090_T3.png | price=$80 | maxamount=4 | uses=Reusable | starter=No | tier i level=10 | tier ii level=32"
       },
       {
@@ -604,8 +604,8 @@
       {
         "t": "Money",
         "f": "pages/en/Money.txt",
-        "b": 5514,
-        "r": 25706,
+        "b": 5760,
+        "r": 25721,
         "x": "'''Money''' in ''Phasmophobia'' is used to purchase [[equipment]] to bring on investigations or [[cosmetics]]. ==Mechanics== Each [[player]] starts off with $0, and can earn money through finishing [[contract]]s, complet"
       },
       {
@@ -968,8 +968,8 @@
       {
         "t": "Experience",
         "f": "pages/en/Experience.txt",
-        "b": 9372,
-        "r": 25688,
+        "b": 9720,
+        "r": 25720,
         "x": "'''Experience''' (or '''XP''') in ''Phasmophobia'' is used to unlock various [[equipment]] and [[difficulty|difficulties]]. ==Mechanics== Each player starts off at level 1 with 0 XP, and earns XP through finishing [[cont"
       },
       {
@@ -1304,8 +1304,8 @@
       {
         "t": "Main menu board",
         "f": "pages/en/Main menu board.txt",
-        "b": 2817,
-        "r": 25707,
+        "b": 2743,
+        "r": 25716,
         "x": "[[File:MainMenuBoard.png|300px|right]] The '''main menu board''' allows the player to select different game modes (singleplayer/multiplayer lobbies or [[training]]), access [[options]] and view credits. It also shows the"
       },
       {
@@ -1346,8 +1346,8 @@
       {
         "t": "Special events",
         "f": "pages/en/Special events.txt",
-        "b": 28114,
-        "r": 25710,
+        "b": 28067,
+        "r": 25717,
         "x": "This page lists '''special events''' that have occured within ''Phasmophobia''. Some events will give out trophies, which will be displayed in the [[lobby]]. ==2020== {| class=\"mw-collapsible mw-collapsed fandom-table\" s"
       },
       {

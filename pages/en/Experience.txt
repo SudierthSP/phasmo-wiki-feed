@@ -1,7 +1,7 @@
 # Experience
-# revid 25688  2026-12-11T13:04:59Z  by FutureApollo765
-# 备注: Clarify the survival requirement for the Perfect Investigation Bonus.
-# sha256 37cf74e2b09f85471fd87ec05412a37a7ba09560b5096aa46abf46a933dfa04d  bytes 9089
+# revid 25720  2026-12-11T21:04:53Z  by Darkhooper
+# 备注: forgot to mention daily and weekly tasks in the order of multipliers
+# sha256 69042de9ea91b0546c92fc020a2a84482e9827b4ba2c9c032703a7c02bfaee61  bytes 9443
 # 源: https://phasmophobia.fandom.com/api.php
 
 '''Experience''' (or '''XP''') in ''Phasmophobia'' is used to unlock various [[equipment]] and [[difficulty|difficulties]].
@@ -49,13 +49,10 @@ Players may gain XP from the following sources:
 |-
 |Large map
 |50 XP
-|-
-|Blood Moon [[weather]]
-|colspan="2"|+10%
 |}
 To get the additional Perfect Investigation Bonus of 50 XP, the player must identify the correct ghost, complete all 3 objectives, collect the [[Bone Evidence|bone]], fill the journal with only unique media, and escape alive.
 
-The amount of experience gained from identifying the ghost, completing optional objectives, recorded media, and any investigation bonus(es) is then multiplied by the difficulty multiplier:
+The amount of experience gained from identifying the ghost, completing optional objectives, recorded media, any investigation bonus(es), and the bone is then multiplied by the [[difficulty]] multiplier:
 *'''Amateur:''' 1x
 *'''Intermediate:''' 2x
 *'''Professional:''' 3x
@@ -63,16 +60,22 @@ The amount of experience gained from identifying the ghost, completing optional 
 *'''Insanity:''' 6x
 *'''Custom:''' 0x - 15x depending on settings
 
-If the player does not identify the correct ghost on a custom difficulty, their rewards will be rounded down to the nearest default difficulty (e.g. from 7x to 6x, which is the Insanity multiplier). Difficulty multipliers below 1x are not affected.
+If the player does not identify the correct ghost on a custom difficulty, their difficulty multiplier will be rounded down to the nearest default difficulty (e.g. from 7x to 6x, which is the Insanity multiplier). Difficulty multipliers below 1x are not affected.
 
-If the player is dead when the investigation ends, the difficulty multiplier is not applied if it is higher than 1x, and their experience gained is halved.
+If the player is dead when the investigation ends, their difficulty multiplier is lowered to 0.5x if it is higher than 1x.
 
-If the resulting EXP is not an integer value, it is then rounded down to the nearest integer.
+If any [[Daily and Weekly Tasks|daily or weekly task]] is completed, its reward is added after the difficulty multiplier has been applied and before the Blood Moon or double XP multipliers mentioned below.
+
+If the contract had Blood Moon [[weather]], the rewards will further be multiplied by 1.1.
+
+During a double XP event, the final reward is further multiplied by 2.
+
+After a multiplier has been applied, if the resulting value is not an integer value, it is rounded down to the nearest integer.
 
 ===Level progression===
 Players will unlock more equipment, difficulty levels, and maps as they progress.
 
-Prestige level doesn't change the amount of EXP for level up.
+Prestige level doesn't change the amount of XP for level up.
 {| class="mw-collapsible mw-collapsed fandom-table"
 !colspan="4"|Level progression details
 |-
@@ -681,7 +684,7 @@ Prestige level doesn't change the amount of EXP for level up.
 |}
 
 ==Trivia==
-*The theoretical maximum experience you can gain in a single contract is 45,888. This requires:
+*The theoretical maximum experience you can gain in a single contract is 49,148. This requires:
 **Playing during a double XP event
 **Playing in multiplayer
 **An [[Obake]]

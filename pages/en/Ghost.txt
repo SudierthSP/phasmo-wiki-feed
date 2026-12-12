@@ -1,14 +1,14 @@
 # Ghost
-# revid 25702  2026-12-11T16:02:57Z  by FutureApollo765
-# 备注: Clarify how custom difficulty affects ghost type selection.
-# sha256 d04234257c4c071ef40d8cd2af6911b08337f5266bedb225196482619912dd7b  bytes 25346
+# revid 25714  2026-12-11T16:47:13Z  by Darkhooper
+# 备注: 0x multiplier info would be on the Custom difficulty page, no need to mention it here.
+# sha256 c6074e85cce15f8513c0a54960e3cc634a5858a13f731d014813aa5331305fcc  bytes 25301
 # 源: https://phasmophobia.fandom.com/api.php
 
 [[File:2.png|alt=|right|310x310px]]
 '''Ghosts''' are the main focus of ''Phasmophobia''. Each ghost has a set of unique characteristics, including personal identifiers, abilities, and [[evidence]]s. Players must investigate some of these aspects to correctly identify the ghost. The ghost can [[Interaction|interact]] with its environment or perform [[ghost event]]s, and even attempt to kill the player by initiating [[hunt]]s.
 
 ==Characteristics==
-Each ghost in a contract has a unique identity consisting of the type of the ghost, gender, name, age, length of death, shyness (with respect to the [[Spirit Box]]), and a [[Ghost Model|physical model]] that is determined at the start of the contract. The ghost type is normally chosen at random. Selecting a specific ghost type in [[Difficulty/Custom|custom difficulty]] sets the reward multiplier to 0×. Most of its general behaviour (such as movement speed, hunting patterns, [[activity]], etc.) is based on the type of ghost, except for its willingness to respond to the spirit box in the presence of multiple people in the room, which is randomly set.
+Each ghost in a contract has a unique identity consisting of the type of the ghost, gender, name, age, length of death, shyness (with respect to the [[Spirit Box]]), and a [[Ghost Model|physical model]] that is determined at the start of the contract. The ghost type is normally chosen at random, unless forced through a [[Difficulty/Custom|custom difficulty]]. Most of its general behaviour (such as movement speed, hunting patterns, [[activity]], etc.) is based on the type of ghost, except for its willingness to respond to the spirit box in the presence of multiple people in the room, which is randomly set.
 
 ==Behaviour==
 Each contract, one ghost will spawn within the map in a certain room. This room is very often the favourite room, and the ghost will wander back to it if not the case. Ghosts cannot exit the investigation area; they cannot walk out of the exit doors even if they are wide open.

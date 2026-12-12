@@ -1,6 +1,7 @@
 # Igniter
-# revid 25367  2026-11-24T17:35:15Z  by Darkhooper
-# sha256 dd1b7f957fa6b5b7ae8e97b844b823595a0cce30a2963f202f5c3850435d6983  bytes 5327
+# revid 25723  2026-12-11T21:27:35Z  by Darkhooper
+# 备注: specified inventory slot and added history
+# sha256 af71dfab095c564d6f048ec343d72dd70886f6f35eba840ccf1bc5a92f585e3e  bytes 5435
 # 源: https://phasmophobia.fandom.com/api.php
 
 {{Equipment Template
@@ -30,7 +31,7 @@
 ==Usage==
 An igniter can be used either when held or when in the inventory. The igniter can be lit by pressing the {{Control|Primary Use}} key while holding it. Incense, fire sources and regular firelights can then be lit by aiming at the item and pressing the {{Control|Secondary Use}} key. Alternatively, if the igniter is offhand in the inventory, incense or firelight being held on-hand can be lit directly with {{Control|Primary Use}}. The igniter does not have to be lit prior in this case, as it will automatically turn off when placed offhand.
 
-Igniters take up their own special slot in the inventory, allowing for three other items to be carried with them.
+Igniters take up their own special slot in the inventory (the {{Control|fourth inventory slot}}), allowing for three other items to be carried with them.
 
 Igniters have a limited amount of usable time, depending on their tier:
 *Tier I: 10 matches per box with 10 seconds per match, for a total of 100 seconds (1 minute 40 seconds)
@@ -79,6 +80,9 @@ Tier I and II igniters are consumable, and will have to be repurchased after use
 |Igniters now have their own slot in the VR belt (When placing a tier 1 igniter in this slot, you won't be able to remove it again, until all matches have been drawn).
 |-
 |Firelights and Igniters will now be extinguished accurately in heavy rain. For example, they will no longer be extinguished under house porches and inside small tents.
+|-
+![[0.18.0.1]]
+|Igniters will default to inventory slot number 4.
 |}<br>
 {{EquipmentNav}}
 [[Category:Equipment]]

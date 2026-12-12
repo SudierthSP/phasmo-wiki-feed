@@ -1,6 +1,6 @@
 {
   "fmt": 2,
-  "updated": "2026-12-11T16:45:28.143Z",
+  "updated": "2026-12-12T08:31:48.375Z",
   "api": "https://phasmophobia.fandom.com/api.php",
   "pageCount": 383,
   "redirectCount": 57,
@@ -106,8 +106,8 @@
       "redirect": false
     },
     "Ghost": {
-      "revid": 25702,
-      "ts": "2026-12-11T16:02:57Z",
+      "revid": 25714,
+      "ts": "2026-12-11T16:47:13Z",
       "redirect": false
     },
     "Salt shaker": {
@@ -231,8 +231,8 @@
       "redirect": false
     },
     "Igniter": {
-      "revid": 25367,
-      "ts": "2026-11-24T17:35:15Z",
+      "revid": 25723,
+      "ts": "2026-12-11T21:27:35Z",
       "redirect": false
     },
     "Firelight": {
@@ -241,8 +241,8 @@
       "redirect": false
     },
     "Sound Sensor": {
-      "revid": 25704,
-      "ts": "2026-12-11T16:03:12Z",
+      "revid": 25715,
+      "ts": "2026-12-11T16:54:20Z",
       "redirect": false
     },
     "Video Camera": {
@@ -476,8 +476,8 @@
       "redirect": false
     },
     "Money": {
-      "revid": 25706,
-      "ts": "2026-12-11T16:04:38Z",
+      "revid": 25721,
+      "ts": "2026-12-11T21:04:55Z",
       "redirect": false
     },
     "Prison": {
@@ -781,8 +781,8 @@
       "redirect": false
     },
     "Experience": {
-      "revid": 25688,
-      "ts": "2026-12-11T13:04:59Z",
+      "revid": 25720,
+      "ts": "2026-12-11T21:04:53Z",
       "redirect": false
     },
     "Planned updates and features": {
@@ -1056,8 +1056,8 @@
       "redirect": false
     },
     "Main menu board": {
-      "revid": 25707,
-      "ts": "2026-12-11T16:04:41Z",
+      "revid": 25716,
+      "ts": "2026-12-11T17:05:56Z",
       "redirect": false
     },
     "0.7.0.1": {
@@ -1106,8 +1106,8 @@
       "redirect": false
     },
     "Special events": {
-      "revid": 25710,
-      "ts": "2026-12-11T16:20:16Z",
+      "revid": 25717,
+      "ts": "2026-12-11T17:19:27Z",
       "redirect": false
     },
     "0.7.1.2": {

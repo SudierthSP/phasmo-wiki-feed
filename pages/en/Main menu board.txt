@@ -1,7 +1,7 @@
 # Main menu board
-# revid 25707  2026-12-11T16:04:41Z  by FutureApollo765
-# 备注: Correct the loading-tip explanation of firelights and passive sanity drain.
-# sha256 8ef6948616ca05d4782bf4cb977aee2cfa4360c1e2d5e6e469346ddfa45c3488  bytes 2523
+# revid 25716  2026-12-11T17:05:56Z  by Darkhooper
+# 备注: the tip is really about lit/unlit rooms, not about firelights
+# sha256 d3a675664afefe4697e6d9dad252963b67a5718a581c5c7301648ece71c97d03  bytes 2468
 # 源: https://phasmophobia.fandom.com/api.php
 
 [[File:MainMenuBoard.png|300px|right]]
@@ -20,7 +20,7 @@ While loading into the map, the loading screen displays a random tip about gamep
 |The ghost's vision remains the same throughout the game. However, the player's vision is reduced to 1 meter if there is no source of light. This tip most likely encourages players to never take advantage of darkness (particularly during [[hunt]]s).
 |-
 |Don't stay in the dark too long
-| rowspan="2" |In an unlit room, a nearby lit [[Firelight|firelight]] reduces passive [[sanity]] drain by an amount that depends on its tier. Candles found on the map do not provide this protection. The lower the sanity, the more likely a ghost is to manifest itself or start hunting.
+| rowspan="2" |Staying in any unlit area drains [[sanity]], even if the player has its own source of light. [[Firelight]]s mitigate this drain. The lower the sanity, the more likely a ghost is to manifest itself or start hunting.
 |-
 |Keep your sanity high by staying in the light 
 |-

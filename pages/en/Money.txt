@@ -1,7 +1,7 @@
 # Money
-# revid 25706  2026-12-11T16:04:38Z  by FutureApollo765
-# 备注: Remove the outdated claim that money can only be spent on equipment.
-# sha256 db914e4c7cd232ef60d1041ee3128056bf3efebdc97c74a59c69df6af1cd2ca4  bytes 5237
+# revid 25721  2026-12-11T21:04:55Z  by Darkhooper
+# 备注: forgot to mention daily and weekly tasks in the order of multipliers
+# sha256 2ab5227687ff5450d4179b3779cbd26b3f23fb38c429990212d431da8d90b6ef  bytes 5488
 # 源: https://phasmophobia.fandom.com/api.php
 
 '''Money''' in ''Phasmophobia'' is used to purchase [[equipment]] to bring on investigations or [[cosmetics]].
@@ -12,7 +12,6 @@ Each [[player]] starts off with $0, and can earn money through finishing [[contr
 The amount of money the player has is listed in the [[Shop]] in the lobby.
 
 ===Earning money===
-[[ru:Деньги]]
 [[File:Postgamescreen contractpayment.png|thumb|227x227px|A contract payment summary on the whiteboard of the server lobby after finishing a custom difficulty game.]]
 Players gain money depending on the [[objectives]] they complete and additional secondary evidence that they find:
 {| class="article-table"
@@ -50,13 +49,10 @@ Players gain money depending on the [[objectives]] they complete and additional 
 |-
 |Large map
 |$50
-|-
-|Blood Moon [[weather]]
-|colspan="2"|+10%
 |}
 To get the additional Perfect Investigation Bonus of $50, the player must identify the correct ghost, complete all 3 objectives, collect the [[Bone Evidence|bone]], fill the journal with only unique media, and escape alive.
 
-The amount of money gained from ghost identification, optional objectives, recorded media, and any investigation bonus(es) is then multiplied by the [[difficulty]] multiplier:
+The amount of money gained from identifying the ghost, completing optional objectives, recorded media, any investigation bonus(es), and the bone is then multiplied by the [[difficulty]] multiplier:
 *'''Amateur:''' 1x
 *'''Intermediate:''' 2x
 *'''Professional:''' 3x
@@ -64,13 +60,17 @@ The amount of money gained from ghost identification, optional objectives, recor
 *'''Insanity:''' 6x
 *'''Custom:''' 0x - 15x depending on settings
 
-If the player does not identify the correct ghost on a custom difficulty, their rewards will be rounded down to the nearest default difficulty (e.g. from 7x to 6x, which is the Insanity multiplier). Difficulty multipliers below 1x are not affected.
+If the player does not identify the correct ghost on a custom difficulty, their difficulty multiplier will be rounded down to the nearest default difficulty (e.g. from 7x to 6x, which is the Insanity multiplier). Difficulty multipliers below 1x are not affected.
 
-If the player is dead when the investigation ends, the difficulty multiplier is not applied if it is higher 1x, and the money earned is halved.
+If the player is dead when the investigation ends, their difficulty multiplier is lowered to 0.5x if it is higher than 1x.
 
-If the resulting money is not an integer value, it is then rounded down to the nearest integer.
+If any [[Daily and Weekly Tasks|daily or weekly task]] is completed, its reward is added after the difficulty multiplier has been applied and before the Blood Moon or double XP multipliers mentioned below.
 
-A summary of all the money earned in a game will be displayed on the contract payment board after completing a contract.
+If the contract had Blood Moon [[weather]], the rewards will further be multiplied by 1.1.
+
+During a double XP event, the final reward is further multiplied by 2.
+
+After a multiplier has been applied, if the resulting value is not an integer value, it is rounded down to the nearest integer.
 
 ===Insurance===
 {{See also|Death#Post-game rewards}}
@@ -97,7 +97,7 @@ Insurance money is not multiplied by the difficulty multiplier.
 ==Trivia==
 *Given that the game is set in the United States, it is implied that the currency used is the US Dollar.
 *The limit on the amount of money one can have is $2,147,483,647 (2<sup>31</sup> − 1), the maximum value of a [https://learn.microsoft.com/en-us/dotnet/api/system.int32.maxvalue?view=net-8.0 Int32] variable (that is used to store the player money in the save file).
-*The theoretical maximum amount of money you can earn from a single contract is $45,888. This requires:
+*The theoretical maximum amount of money you can earn from a single contract is $49,148. This requires:
 **Playing during a double XP event
 **Playing in multiplayer
 **An [[Obake]]
@@ -115,3 +115,4 @@ Insurance money is not multiplied by the difficulty multiplier.
 
 [[Category:Gameplay]]
 [[fr:Argent]]
+[[ru:Деньги]]
