@@ -1,7 +1,7 @@
 # Spirit Box (Evidence)
-# revid 25117  2026-10-21T05:49:21Z  by Darkhooper
-# 备注: that mechanic is currently bugged
-# sha256 fb9545ab45fba73b0389a549912b094b97fde8874252d9cc93dc6c6199cfc30c  bytes 10278
+# revid 25765  2026-12-13T17:34:15Z  by Darkhooper
+# 备注: removed outdated mechanic in relation to recognized phrases increasing activity
+# sha256 d1c2c450b8d9c4fc82fba031864adcd2d3025c209bca73972453c1def07496f9  bytes 10192
 # 源: https://phasmophobia.fandom.com/api.php
 
 {{Evidence_Infobox
@@ -19,21 +19,20 @@
 In order to get a successful Spirit Box response from the ghost, all of the following is required:
 *The ghost has Spirit Box as one of its types of evidence.
 *The player must be in the same room as the ghost.
-*The player must be within a certain range of the ghost (3 meters with a Tier I, 4 meters with a Tier II, and 5 meters with a Tier III).
+*The ghost must be within 3, 4 or 5 metres of the Spirit Box for Tiers I, II and III, respectively. When asking a question, the player must be within 5 metres of the Spirit Box.
 *All lights in said room must be '''off'''.  Light emitted from equipment, including electronic and non-electronic equipment, does not affect this. Lights in other rooms, including rooms or hallways that are directly adjacent, may be left on, and any doors between the rooms can stay open.
 *Ghosts which respond only to "people who are alone" will respond only if there is a single person in the room at the moment the question is asked. If the ghost is noted to respond to everyone, the number of people in the room does not affect the ghost's ability to respond. If the [[difficulty]] has a setup time (e.g. Amateur and Intermediate), this will be indicated on the cork board and in the journal.
-*If all other conditions are met, there is a chance of the ghost responding per question asked. The chance depends on the tier of the Spirit Box: 50%, 60%, 70% for tiers 1, 2, 3, respectively.
-**The following mechanic is currently bugged and does not work at all: saying the ghost's name or [[Voice chat#Voice recognition|recognized phrases]] near the ghost will increase the response chances by 10% for 20 seconds.
+*If all other conditions are met, the chance of a response to a recognised question is 60%, 70% or 80% for Tiers I, II and III, respectively.
 
 If the player is particularly unlucky, a combination of these factors may cause the Spirit Box to repeatedly turn the LEDs red, or show an 'X', despite the ghost having Spirit Box as one of its evidences.
 
-Other than the need for the Spirit Box to be near the player, there are no further checks on where the Spirit Box itself is.
+For [[Spirit Box#Questioning|automatic attempts]], the ghost must be within the Spirit Box's detection range and the player must be less than 5 metres from the Spirit Box. The corresponding chances of a response are 40%, 50% and 60% for Tiers I, II and III, respectively.
 
 ===Answering===
 [[File:SpiritBoxAndYou.png|thumb|300px|The indicators for each Spirit Box tier.|right]]
 When a question is successfully registered, the Spirit Box will return one of two results:
 *If all the relevant conditions are met and the chance is successful, the ghost LED will turn white on a Tier I Spirit Box, the ghost icon will display on a Tier II Spirit Box, the response LEDs will turn white on a Tier III Spirit Box, and a distorted voice line will be heard through the Spirit Box. This is considered as evidence of Spirit Box.
-*If the ghost LED turns red on a Tier I Spirit Box, the 'X' icon displays on a Tier II Spirit Box, or the response LEDs turn red on a Tier III Spirit Box, one or more of the conditions [[#Evidence requirements|listed below]] have not been met.
+*If the ghost LED turns red on a Tier I Spirit Box, the 'X' icon displays on a Tier II Spirit Box, or the response LEDs turn red on a Tier III Spirit Box, one or more of the conditions [[#Evidence requirements|listed above]] have not been met.
 
 Note that the ghost may still respond ''audibly'' if the player asks questions while the Spirit Box is being interfered with. This also counts as Spirit Box evidence.
 

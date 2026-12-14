@@ -1,6 +1,7 @@
 # Deogen
-# revid 25254  2026-11-06T23:03:28Z  by Darkhooper
-# sha256 e763ae46728b58cdb4bdddbd6ead6eb1253d4c707d4e71b263ca5165f7a5c708  bytes 9868
+# revid 25754  2026-12-13T16:49:56Z  by FutureApollo765
+# 备注: Clarify when the Deogen can switch targets before its next scheduled check.
+# sha256 5fbeec4d2875288aaf16581f889272e1bd62414a991bf9d445a8380f34128eb0  bytes 9947
 # 源: https://phasmophobia.fandom.com/api.php
 
 {{Ghost
@@ -30,7 +31,7 @@ The Deogen is more likely to interact with [[door]]s compared to most other ghos
 ===Hunt===
 The Deogen's [[hunt]] sanity threshold is 40%, instead of the usual 50%.
 
-During a hunt, the Deogen always has line-of-sight with all players on the map; in other words, it does not use the "roaming" mechanic. When the hunt begins, the Deogen will pick the nearest player (by straight-line distance) to move towards. It will focus that player for 10 seconds before being able to check and repick the nearest target every 5-10 seconds throughout the hunt. One can also use [[Incense]] to stun the Deogen temporarily and force it to change its target when the smudge effect runs out.
+During a hunt, the Deogen always has line-of-sight with all players on the map; in other words, it does not use the "roaming" mechanic. When the hunt begins, the Deogen will pick the nearest player (by straight-line distance) to move towards. The Deogen checks for the nearest player again after 10 seconds and every 5–10 seconds thereafter. It may switch targets sooner if another player is closer to it than its current target and less than 2 metres away. One can also use [[Incense]] to stun the Deogen temporarily and force it to change its target when the smudge effect runs out.
 
 The Deogen moves at a speed based on its ''pathfinding'' distance to the target player and does not speed up due to line-of-sight:<ref>[https://www.reddit.com/r/PhasmophobiaGame/comments/v9q6my/-/ibyruhn ''"It's got nothing to do with LOS."'' cjdxn4, Developer (on Reddit). 11 June 2022.]</ref> <math>0.15 \text{m/s} \times 2^{\text{pathfinding distance} - 1}</math>, with a maximum limit at 3 m/s (above 5.32 m) and a minimum limit at 0.4 m/s (below 2.42 m).
 

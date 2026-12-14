@@ -1,6 +1,6 @@
 {
   "fmt": 2,
-  "updated": "2026-12-12T08:31:48.375Z",
+  "updated": "2026-12-14T04:44:55.118Z",
   "api": "https://phasmophobia.fandom.com/api.php",
   "pageCount": 383,
   "redirectCount": 57,
@@ -11,8 +11,8 @@
       "redirect": false
     },
     "Crucifix": {
-      "revid": 25121,
-      "ts": "2026-10-21T17:29:38Z",
+      "revid": 25726,
+      "ts": "2026-12-13T16:00:23Z",
       "redirect": false
     },
     "Hunt": {
@@ -31,8 +31,8 @@
       "redirect": false
     },
     "Freezing Temperatures": {
-      "revid": 23468,
-      "ts": "2026-05-12T16:49:30Z",
+      "revid": 25725,
+      "ts": "2026-12-13T16:00:06Z",
       "redirect": false
     },
     "Thermometer": {
@@ -51,8 +51,8 @@
       "redirect": false
     },
     "EMF Reader": {
-      "revid": 21385,
-      "ts": "2025-07-04T17:05:05Z",
+      "revid": 25785,
+      "ts": "2026-12-13T19:18:44Z",
       "redirect": false
     },
     "EMF Level 5": {
@@ -61,13 +61,13 @@
       "redirect": false
     },
     "Ultraviolet": {
-      "revid": 25315,
-      "ts": "2026-11-19T20:19:15Z",
+      "revid": 25781,
+      "ts": "2026-12-13T19:11:04Z",
       "redirect": false
     },
     "Ouija Board": {
-      "revid": 24861,
-      "ts": "2026-09-18T07:04:10Z",
+      "revid": 25777,
+      "ts": "2026-12-13T19:07:59Z",
       "redirect": false
     },
     "Smudge Stick": {
@@ -101,13 +101,13 @@
       "redirect": false
     },
     "Ghost Writing": {
-      "revid": 24151,
-      "ts": "2026-07-21T09:53:28Z",
+      "revid": 25745,
+      "ts": "2026-12-13T16:47:18Z",
       "redirect": false
     },
     "Ghost": {
-      "revid": 25714,
-      "ts": "2026-12-11T16:47:13Z",
+      "revid": 25770,
+      "ts": "2026-12-13T18:57:25Z",
       "redirect": false
     },
     "Salt shaker": {
@@ -136,8 +136,8 @@
       "redirect": false
     },
     "Motion Sensor": {
-      "revid": 21588,
-      "ts": "2025-08-08T20:24:13Z",
+      "revid": 25743,
+      "ts": "2026-12-13T16:46:52Z",
       "redirect": false
     },
     "Jinn": {
@@ -146,13 +146,13 @@
       "redirect": false
     },
     "Objectives": {
-      "revid": 25392,
-      "ts": "2026-11-25T18:23:25Z",
+      "revid": 25738,
+      "ts": "2026-12-13T16:44:47Z",
       "redirect": false
     },
     "Daily and Weekly Tasks": {
-      "revid": 25306,
-      "ts": "2026-11-16T19:14:03Z",
+      "revid": 25734,
+      "ts": "2026-12-13T16:08:53Z",
       "redirect": false
     },
     "Poltergeist": {
@@ -161,8 +161,8 @@
       "redirect": false
     },
     "UV Light": {
-      "revid": 21391,
-      "ts": "2025-07-04T17:26:51Z",
+      "revid": 25799,
+      "ts": "2026-12-13T22:28:32Z",
       "redirect": false
     },
     "Banshee": {
@@ -186,8 +186,8 @@
       "redirect": false
     },
     "Yurei": {
-      "revid": 25411,
-      "ts": "2026-11-27T01:50:05Z",
+      "revid": 25800,
+      "ts": "2026-12-14T00:57:33Z",
       "redirect": false
     },
     "Oni": {
@@ -201,8 +201,8 @@
       "redirect": false
     },
     "Fuse Box": {
-      "revid": 25119,
-      "ts": "2026-10-21T05:58:05Z",
+      "revid": 25797,
+      "ts": "2026-12-13T21:33:07Z",
       "redirect": false
     },
     "Sink": {
@@ -236,13 +236,13 @@
       "redirect": false
     },
     "Firelight": {
-      "revid": 25404,
-      "ts": "2026-11-26T16:52:59Z",
+      "revid": 25766,
+      "ts": "2026-12-13T18:17:19Z",
       "redirect": false
     },
     "Sound Sensor": {
-      "revid": 25715,
-      "ts": "2026-12-11T16:54:20Z",
+      "revid": 25757,
+      "ts": "2026-12-13T16:51:02Z",
       "redirect": false
     },
     "Video Camera": {
@@ -261,8 +261,8 @@
       "redirect": false
     },
     "Sanity Medication": {
-      "revid": 25193,
-      "ts": "2026-11-02T21:12:48Z",
+      "revid": 25756,
+      "ts": "2026-12-13T16:50:25Z",
       "redirect": false
     },
     "Infrared Light Sensor": {
@@ -271,18 +271,18 @@
       "redirect": false
     },
     "Ghost Writing Book": {
-      "revid": 23234,
-      "ts": "2026-04-20T15:39:58Z",
+      "revid": 25744,
+      "ts": "2026-12-13T16:47:05Z",
       "redirect": false
     },
     "Setup Phase": {
-      "revid": 25009,
-      "ts": "2026-09-21T03:27:59Z",
+      "revid": 25768,
+      "ts": "2026-12-13T18:41:39Z",
       "redirect": false
     },
     "Dirty Water": {
-      "revid": 24245,
-      "ts": "2026-07-24T04:34:56Z",
+      "revid": 25729,
+      "ts": "2026-12-13T16:06:59Z",
       "redirect": false
     },
     "Brownstone High School": {
@@ -331,8 +331,8 @@
       "redirect": false
     },
     "Difficulty": {
-      "revid": 25208,
-      "ts": "2026-11-06T01:11:18Z",
+      "revid": 25787,
+      "ts": "2026-12-13T19:19:19Z",
       "redirect": false
     },
     "Site Activity Monitor": {
@@ -346,18 +346,18 @@
       "redirect": false
     },
     "Sanity": {
-      "revid": 25196,
-      "ts": "2026-11-03T01:33:17Z",
+      "revid": 25767,
+      "ts": "2026-12-13T18:33:35Z",
       "redirect": false
     },
     "Ghost Event": {
-      "revid": 25452,
-      "ts": "2026-12-03T22:42:23Z",
+      "revid": 25776,
+      "ts": "2026-12-13T19:06:29Z",
       "redirect": false
     },
     "Player": {
-      "revid": 25695,
-      "ts": "2026-12-11T13:06:24Z",
+      "revid": 25749,
+      "ts": "2026-12-13T16:48:45Z",
       "redirect": false
     },
     "Objective Board": {
@@ -426,13 +426,13 @@
       "redirect": true
     },
     "Interaction": {
-      "revid": 24462,
-      "ts": "2026-08-18T02:58:17Z",
+      "revid": 25750,
+      "ts": "2026-12-13T16:48:51Z",
       "redirect": false
     },
     "Dead Body": {
-      "revid": 24246,
-      "ts": "2026-07-24T04:35:08Z",
+      "revid": 25727,
+      "ts": "2026-12-13T16:00:44Z",
       "redirect": false
     },
     "Death": {
@@ -451,8 +451,8 @@
       "redirect": false
     },
     "Basketball": {
-      "revid": 24004,
-      "ts": "2026-06-28T21:45:09Z",
+      "revid": 25742,
+      "ts": "2026-12-13T16:46:35Z",
       "redirect": false
     },
     "Contract": {
@@ -476,8 +476,8 @@
       "redirect": false
     },
     "Money": {
-      "revid": 25721,
-      "ts": "2026-12-11T21:04:55Z",
+      "revid": 25796,
+      "ts": "2026-12-13T20:44:20Z",
       "redirect": false
     },
     "Prison": {
@@ -491,8 +491,8 @@
       "redirect": true
     },
     "Glitches": {
-      "revid": 24292,
-      "ts": "2026-07-24T04:42:19Z",
+      "revid": 25739,
+      "ts": "2026-12-13T16:45:02Z",
       "redirect": false
     },
     "Community Challenge Pack": {
@@ -536,8 +536,8 @@
       "redirect": false
     },
     "Yokai": {
-      "revid": 25281,
-      "ts": "2026-11-07T00:08:01Z",
+      "revid": 25755,
+      "ts": "2026-12-13T16:50:19Z",
       "redirect": false
     },
     "Hantu": {
@@ -556,13 +556,13 @@
       "redirect": false
     },
     "Goryo": {
-      "revid": 25436,
-      "ts": "2026-11-30T14:50:39Z",
+      "revid": 25737,
+      "ts": "2026-12-13T16:44:17Z",
       "redirect": false
     },
     "Myling": {
-      "revid": 25438,
-      "ts": "2026-11-30T15:33:45Z",
+      "revid": 25790,
+      "ts": "2026-12-13T19:23:27Z",
       "redirect": false
     },
     "D.O.T.S. Projector": {
@@ -581,8 +581,8 @@
       "redirect": true
     },
     "Toy": {
-      "revid": 25640,
-      "ts": "2026-12-10T05:50:04Z",
+      "revid": 25773,
+      "ts": "2026-12-13T19:00:50Z",
       "redirect": false
     },
     "Fusebox": {
@@ -591,8 +591,8 @@
       "redirect": true
     },
     "Spirit Box (Evidence)": {
-      "revid": 25117,
-      "ts": "2026-10-21T05:49:21Z",
+      "revid": 25765,
+      "ts": "2026-12-13T17:34:15Z",
       "redirect": false
     },
     "D.O.T.S. Projector (Evidence)": {
@@ -616,13 +616,13 @@
       "redirect": false
     },
     "Guides/Surviving a hunt": {
-      "revid": 24261,
-      "ts": "2026-07-24T04:37:31Z",
+      "revid": 25740,
+      "ts": "2026-12-13T16:45:14Z",
       "redirect": false
     },
     "Guides/Identifying ghosts": {
-      "revid": 25668,
-      "ts": "2026-12-11T01:17:41Z",
+      "revid": 25798,
+      "ts": "2026-12-13T22:05:34Z",
       "redirect": false
     },
     "Guides/Common misconceptions": {
@@ -641,13 +641,13 @@
       "redirect": true
     },
     "Onryo": {
-      "revid": 25266,
-      "ts": "2026-11-06T23:22:23Z",
+      "revid": 25786,
+      "ts": "2026-12-13T19:19:08Z",
       "redirect": false
     },
     "The Twins": {
-      "revid": 25279,
-      "ts": "2026-11-07T00:07:23Z",
+      "revid": 25769,
+      "ts": "2026-12-13T18:50:57Z",
       "redirect": false
     },
     "Raiju": {
@@ -666,8 +666,8 @@
       "redirect": false
     },
     "Weather": {
-      "revid": 24460,
-      "ts": "2026-08-17T00:43:18Z",
+      "revid": 25741,
+      "ts": "2026-12-13T16:46:30Z",
       "redirect": false
     },
     "0.4.0": {
@@ -676,8 +676,8 @@
       "redirect": false
     },
     "Sound Monitor": {
-      "revid": 23414,
-      "ts": "2026-05-06T17:39:01Z",
+      "revid": 25758,
+      "ts": "2026-12-13T16:51:08Z",
       "redirect": false
     },
     "Updates": {
@@ -691,8 +691,8 @@
       "redirect": false
     },
     "Guides/Locating the ghost": {
-      "revid": 25679,
-      "ts": "2026-12-11T03:20:51Z",
+      "revid": 25779,
+      "ts": "2026-12-13T19:09:00Z",
       "redirect": false
     },
     "0.4.1.0": {
@@ -776,13 +776,13 @@
       "redirect": true
     },
     "Third-party tools": {
-      "revid": 25646,
-      "ts": "2026-12-10T09:11:58Z",
+      "revid": 25792,
+      "ts": "2026-12-13T19:26:58Z",
       "redirect": false
     },
     "Experience": {
-      "revid": 25720,
-      "ts": "2026-12-11T21:04:53Z",
+      "revid": 25795,
+      "ts": "2026-12-13T20:44:19Z",
       "redirect": false
     },
     "Planned updates and features": {
@@ -791,8 +791,8 @@
       "redirect": false
     },
     "The Mimic": {
-      "revid": 25274,
-      "ts": "2026-11-06T23:42:22Z",
+      "revid": 25788,
+      "ts": "2026-12-13T19:21:06Z",
       "redirect": false
     },
     "0.5.0": {
@@ -806,13 +806,13 @@
       "redirect": false
     },
     "Music Box": {
-      "revid": 25708,
-      "ts": "2026-12-11T16:09:49Z",
+      "revid": 25775,
+      "ts": "2026-12-13T19:06:11Z",
       "redirect": false
     },
     "Haunted Mirror": {
-      "revid": 25050,
-      "ts": "2026-10-04T16:22:16Z",
+      "revid": 25778,
+      "ts": "2026-12-13T19:08:27Z",
       "redirect": false
     },
     "Tarot Cards": {
@@ -871,8 +871,8 @@
       "redirect": false
     },
     "Voice chat": {
-      "revid": 25394,
-      "ts": "2026-11-25T20:55:14Z",
+      "revid": 25794,
+      "ts": "2026-12-13T20:28:20Z",
       "redirect": false
     },
     "0.5.2.0": {
@@ -981,8 +981,8 @@
       "redirect": false
     },
     "Deogen": {
-      "revid": 25254,
-      "ts": "2026-11-06T23:03:28Z",
+      "revid": 25754,
+      "ts": "2026-12-13T16:49:56Z",
       "redirect": false
     },
     "Moroi": {
@@ -991,8 +991,8 @@
       "redirect": false
     },
     "Thaye": {
-      "revid": 25705,
-      "ts": "2026-12-11T16:04:27Z",
+      "revid": 25771,
+      "ts": "2026-12-13T18:57:51Z",
       "redirect": false
     },
     "0.6.2.1": {
@@ -1031,8 +1031,8 @@
       "redirect": false
     },
     "Door": {
-      "revid": 25701,
-      "ts": "2026-12-11T16:02:54Z",
+      "revid": 25784,
+      "ts": "2026-12-13T19:17:08Z",
       "redirect": false
     },
     "Camp Woodwind": {
@@ -1041,8 +1041,8 @@
       "redirect": false
     },
     "Options": {
-      "revid": 25353,
-      "ts": "2026-11-24T14:56:29Z",
+      "revid": 25760,
+      "ts": "2026-12-13T16:52:02Z",
       "redirect": false
     },
     "Apocalypse Challenge": {
@@ -1106,8 +1106,8 @@
       "redirect": false
     },
     "Special events": {
-      "revid": 25717,
-      "ts": "2026-12-11T17:19:27Z",
+      "revid": 25793,
+      "ts": "2026-12-13T20:24:40Z",
       "redirect": false
     },
     "0.7.1.2": {
@@ -1496,8 +1496,8 @@
       "redirect": false
     },
     "Daily and Weekly Tasks/Rotation": {
-      "revid": 25429,
-      "ts": "2026-11-29T15:40:37Z",
+      "revid": 25728,
+      "ts": "2026-12-13T16:03:53Z",
       "redirect": false
     },
     "Difficulty/Custom": {
@@ -1631,8 +1631,8 @@
       "redirect": false
     },
     "Mannequin": {
-      "revid": 25643,
-      "ts": "2026-12-10T07:30:33Z",
+      "revid": 25772,
+      "ts": "2026-12-13T19:00:37Z",
       "redirect": false
     },
     "0.13.0": {
@@ -1641,8 +1641,8 @@
       "redirect": false
     },
     "Media": {
-      "revid": 25638,
-      "ts": "2026-12-10T04:20:59Z",
+      "revid": 25783,
+      "ts": "2026-12-13T19:16:58Z",
       "redirect": false
     },
     "Sound Recorder": {
@@ -1666,8 +1666,8 @@
       "redirect": false
     },
     "Light": {
-      "revid": 24273,
-      "ts": "2026-07-24T04:39:22Z",
+      "revid": 25782,
+      "ts": "2026-12-13T19:11:14Z",
       "redirect": false
     },
     "Radio": {
@@ -1806,8 +1806,8 @@
       "redirect": false
     },
     "Ball": {
-      "revid": 24255,
-      "ts": "2026-07-24T04:36:35Z",
+      "revid": 25752,
+      "ts": "2026-12-13T16:49:16Z",
       "redirect": false
     },
     "0.17.0": {

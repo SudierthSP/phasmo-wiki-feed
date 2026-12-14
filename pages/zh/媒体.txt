@@ -1,7 +1,7 @@
 # 媒体
-# revid 4309  2026-11-17T02:58:49Z  by 0y0w
-# 备注: 增加可录制影片 配电箱
-# sha256 a829e6eb199a184986a1faf3e028127f4823eab53e8c20902770427a472e7b00  bytes 7161
+# revid 4391  2026-12-13T19:44:12Z  by FutureApollo765
+# 备注: 依英文站 Media（r25783）和游戏简中便签校对八音盒、指纹、门及灯光条目
+# sha256 534fa92601fbd00ce177cc3328d839cf8d5c3fd4e695017770deebcbdf7889ee  bytes 7143
 # 源: https://phasmophobia.fandom.com/zh/api.php
 
 在调查过程中，玩家可以录制'''媒体'''以获得额外的金钱和经验奖励。可以在手册的“媒体”选项卡中看到录制的媒体。 
@@ -81,12 +81,12 @@
 |[[幻妖|Obake]] 指纹
 |$10 / 10 XP
 |$2 / 2 XP
-|它在变形…？
+|它在变形...?
 |-
 |[[指纹]]
 |$5 / 5 XP
 |$1 / 1 XP
-|The ghost left UV evidence!
+|鬼留下了紫外线证据！
 |-
 |[[脚印]]
 |$5 / 5 XP
@@ -121,7 +121,7 @@
 |[[八音盒]]
 |$5 / 5 XP
 | -
-|A music box, the song is nice but creepy.
+|一个八音盒，能播放动听但骇人的音乐。
 |-
 |[[通灵板]]
 |$5 / 5 XP
@@ -215,7 +215,7 @@
 |$2 / 2 XP
 |鬼踩盐了！
 |-
-|门被移动
+|[[门]]移动了
 |$5 / 5 XP
 |$1 / 1 XP
 |它动了这东西！
@@ -245,20 +245,20 @@
 |$1 / 1 XP
 |
 |-
-|灯光铩烁
+|灯光闪烁
 |$10 / 10 XP
 |$2 / 2 XP
-|The light is not supposed to do that!
+|灯光不该这样！
 |-
-|灯泡爆炸
+|灯泡爆裂
 |$10 / 10 XP
 |$2 / 2 XP
-|It blew out the light bulbs!
+|它吹灭了灯泡！
 |-
 |开关灯
 |$5 / 5 XP
 |$1 / 1 XP
-|The light switched on it's own.
+|灯自己动了。
 |-
 |检测到运动
 |$5 / 5 XP

@@ -1,7 +1,7 @@
 # Sanity Medication
-# revid 25193  2026-11-02T21:12:48Z  by Darkhooper
-# 备注: sanity restoration speed
-# sha256 594477e5cf90e524ed5e2a0afa3b6949cd13fa0f798f0c7840e80b07e335c685  bytes 8063
+# revid 25756  2026-12-13T16:50:25Z  by FutureApollo765
+# 备注: Clarify that another Tier III dose resets the sprint boost to 10 seconds.
+# sha256 a2c1288984a1b4ac4490a7b9d7a94ad886ba82dc22a3f8310924917ea4126592  bytes 8108
 # 源: https://phasmophobia.fandom.com/api.php
 
 {{Equipment Template
@@ -38,7 +38,7 @@
 *Insanity: 20%
 *Custom: 0% - 100%
 
-Consuming sanity medication will cause it to drop from the player's hand, and that item will no longer be consumable. Sanity medication cannot be consumed if the player's sanity is above 95%.
+Consuming sanity medication will cause it to drop from the player's hand, and that item will no longer be consumable. Sanity medication can only be consumed if the player's sanity is below 95%.
 
 Depending on the tier of the medication, the speed of restoration will differ. A constant quantity of sanity will be gained each second, adding up to the total amount of restoration after the following duration:
 *Tier I: 20 seconds
@@ -47,7 +47,7 @@ Depending on the tier of the medication, the speed of restoration will differ. A
 For example, consuming a Tier I sanity medication on Amateur difficulty will replenish sanity by a rate of 2% per second for 20 seconds.
 
 ===Tier III sprint boost===
-Once consumed, the Tier III sanity medication grants the player a sprint boost for 10 seconds, which means the player can run without exhaustion during that period. During the boost, the player can hear the heartbeat noise. After the boost, the user will normally consume the sprint stamina until they are exhausted. Consuming a Tier III sanity medication while a sprint boost is active doesn't extend the sprint boost time.
+Once consumed, the Tier III sanity medication grants the player a sprint boost for 10 seconds, which means the player can run without exhaustion during that period. During the boost, the player can hear the heartbeat noise. After the boost, the user will normally consume the sprint stamina until they are exhausted. Consuming another Tier III sanity medication while the sprint boost is active resets its duration to 10 seconds. The remaining durations do not stack.
 
 ==Tips==
 Strategically used, sanity medication can help to stave off hunts by bringing the average sanity back above the ghost's hunt sanity threshold. They can also be used to allow for further usage of [[cursed possession]]s such as [[Ouija Board]]s, to avoid breaking the possession. Sanity medication could even be used to identify ghosts based by seeing if they hunt above a certain threshold (e.g. [[Shade]]), or by performing a test for the [[Moroi]].

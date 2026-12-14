@@ -1,7 +1,7 @@
 # Experience
-# revid 25720  2026-12-11T21:04:53Z  by Darkhooper
-# 备注: forgot to mention daily and weekly tasks in the order of multipliers
-# sha256 69042de9ea91b0546c92fc020a2a84482e9827b4ba2c9c032703a7c02bfaee61  bytes 9443
+# revid 25795  2026-12-13T20:44:19Z  by Darkhooper
+# 备注: paragraph order
+# sha256 aaaf5e88d51c5b3e2d737c1c5fc617004a1e03c65f9c3be390e130f052676e89  bytes 9527
 # 源: https://phasmophobia.fandom.com/api.php
 
 '''Experience''' (or '''XP''') in ''Phasmophobia'' is used to unlock various [[equipment]] and [[difficulty|difficulties]].
@@ -60,17 +60,17 @@ The amount of experience gained from identifying the ghost, completing optional 
 *'''Insanity:''' 6x
 *'''Custom:''' 0x - 15x depending on settings
 
-If the player does not identify the correct ghost on a custom difficulty, their difficulty multiplier will be rounded down to the nearest default difficulty (e.g. from 7x to 6x, which is the Insanity multiplier). Difficulty multipliers below 1x are not affected.
+If the player incorrectly identifies the ghost on a custom difficulty with a multiplier greater than 1x, the multiplier is reduced to the next lower default difficulty multiplier. For example, a 6x multiplier is reduced to 4x, while a 7x multiplier is reduced to 6x.
 
 If the player is dead when the investigation ends, their difficulty multiplier is lowered to 0.5x if it is higher than 1x.
+
+After the difficulty multiplier is applied, the result is rounded to the nearest integer. Halfway values are rounded to the nearest even integer.
 
 If any [[Daily and Weekly Tasks|daily or weekly task]] is completed, its reward is added after the difficulty multiplier has been applied and before the Blood Moon or double XP multipliers mentioned below.
 
 If the contract had Blood Moon [[weather]], the rewards will further be multiplied by 1.1.
 
 During a double XP event, the final reward is further multiplied by 2.
-
-After a multiplier has been applied, if the resulting value is not an integer value, it is rounded down to the nearest integer.
 
 ===Level progression===
 Players will unlock more equipment, difficulty levels, and maps as they progress.
@@ -699,7 +699,7 @@ Prestige level doesn't change the amount of XP for level up.
 **Capturing the best possible [[media]] with Tier 3 [[equipment]] and using a glitch to get two unique photos of a same category that rewards 15 XP
 **Getting all the rewards from [[Daily and Weekly Tasks|daily and weekly tasks]] at the same time using a glitch
 ***The best daily and weekly tasks are only available on the 2nd, 11th, and 25th of the month during a [[Special events|special event]]
-*It is possible to calculate each level's cumulative XP needed. With <math>x</math> being the targeted level:
+*The following formulas approximate the cumulative XP required for each level. Small discrepancies may occur due to rounding. With <math>x</math> being the targeted level:
 **If <math>x\leq100</math>, the formula used is <math>100(x-1)^{1.73}</math> rounded down.
 **If <math>101\leq x\leq999</math>, the formula used is <math>283432+4971(x-100)</math>.
 **If <math>x>999</math>, the formula used is <math>4468929+100(x-900)^{1.73}</math> rounded down.

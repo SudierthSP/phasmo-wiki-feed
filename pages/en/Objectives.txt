@@ -1,7 +1,7 @@
 # Objectives
-# revid 25392  2026-11-25T18:23:25Z  by Darkhooper
-# 备注: 0.20 change
-# sha256 5eb04e7cc63d48aa2b0e123698ca516d434db5c7ee74144eabd4f0eb5b07ff03  bytes 9767
+# revid 25738  2026-12-13T16:44:47Z  by FutureApollo765
+# 备注: Correct the spelling of occurring.
+# sha256 dcdc85d407615ef3f36e47a5ee15ef06b39376936d77249f4241346729743c07  bytes 9768
 # 源: https://phasmophobia.fandom.com/api.php
 
 Players are assigned (optional) '''objectives''' during their investigations. Each [[contract]] has 4 objectives, one of which is always "Find the correct ghost type", and the other three are randomly chosen.
@@ -82,7 +82,7 @@ Objectives are displayed on the [[Objective Board|objective board]] and in the [
 |-
 |Have a member of your team witness a Ghost event
 |A ghost event has been triggered.
-|Use [[cursed possession]]s such as [[Tarot Cards]], the [[Music Box]], the [[Summoning Circle]] or the [[Monkey Paw]] to force a ghost event to occur. Otherwise, lower the average sanity to increase the chance of ghost events naturally occuring, and use Incense to prevent the ghost from hunting and allow more time for a ghost event to occur.
+|Use [[cursed possession]]s such as [[Tarot Cards]], the [[Music Box]], the [[Summoning Circle]] or the [[Monkey Paw]] to force a ghost event to occur. Otherwise, lower the average sanity to increase the chance of ghost events naturally occurring, and use Incense to prevent the ghost from hunting and allow more time for a ghost event to occur.
 |
 |25
 |-

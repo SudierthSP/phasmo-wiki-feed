@@ -1,7 +1,7 @@
 # Dirty Water
-# revid 24245  2026-07-24T04:34:56Z  by VVSlavik
-# 备注: Added the corresponding Russian interlanguage link
-# sha256 98d14b1af6a42d424f4c4e33bfe465e35d32d5acc36b692d67a8961d7d769baa  bytes 2637
+# revid 25729  2026-12-13T16:06:59Z  by FutureApollo765
+# 备注: Distinguish Dirty Water photos from sink interaction videos.
+# sha256 5e1716d980494735ceb6d14b93a1280d8cf12023a8af98ae62dacc0928220a59  bytes 2628
 # 源: https://phasmophobia.fandom.com/api.php
 
 {{Item_Template
@@ -18,7 +18,7 @@ Whether the sink has been activated before does not affect the ghost's ability t
 
 ===Rewards===
 {{Main|Media}}
-Taking a photo of dirty water or filming the faucet being opened by the ghost will yield a photo or a video labelled as '''Dirty Water''', and reward up to $7 and 7 XP, depending on the equipment tier and whether there is a Unique stamp. A dirty water photo can only be obtained once per sink, but dirty water videos can be obtained for multiple interactions on the same sink.
+Photographing dirty water will yield a '''Dirty Water''' photo. Filming the ghost turning on a tap will generally yield an '''Interaction''' video. Each can reward up to $7 and 7 XP, depending on the equipment tier and whether there is a Unique stamp. A dirty water photo can only be obtained once per sink, but multiple interactions with the same sink can be filmed.
 
 ==Tips==
 ===Reliability===

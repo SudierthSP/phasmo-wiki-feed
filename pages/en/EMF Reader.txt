@@ -1,7 +1,7 @@
 # EMF Reader
-# revid 21385  2025-07-04T17:05:05Z  by Darkhooper
-# 备注: tier 2 and 3 unlock levels
-# sha256 27901247bbca6592e2e288dd700841b15f975a027960275fe53f39d99f550b07  bytes 7597
+# revid 25785  2026-12-13T19:18:44Z  by FutureApollo765
+# 备注: Fix the link to the Level 3 object throw section on EMF.
+# sha256 e6bd0dd75b0023fbd07e37dc16fd84af6760e7abce24dac1aa958ed9f6f06119  bytes 7601
 # 源: https://phasmophobia.fandom.com/api.php
 
 {{Equipment Template
@@ -70,7 +70,7 @@ When detecting something that is not [[EMF Level 5]], it will create a beeping s
 !3
 |
 <center><span class="clr" style="color: #e8c252">Yellow</span></center>
-|[[EMF#Level 3: Throwing|Throwing an object]]
+|[[EMF#Level 3: Object throw|Throwing an object]]
 |-
 !4
 |

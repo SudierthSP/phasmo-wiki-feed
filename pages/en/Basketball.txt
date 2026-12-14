@@ -1,11 +1,11 @@
 # Basketball
-# revid 24004  2026-06-28T21:45:09Z  by VVSlavik
-# 备注: Добавлена ссылка на русскую статью / Added link to RU wiki ([[ru:...]])
-# sha256 877aedc05c98fbda1c7b42b1ca0e100b394ae2914c110ddde5f646de06209d9f  bytes 1141
+# revid 25742  2026-12-13T16:46:35Z  by FutureApollo765
+# 备注: Clarify when the scoreboard starts at zero and that scores are saved.
+# sha256 16ec7a23ad58d33692ee1cbf6d1fec8a806667ed0a8c1f2b5adf7ed08b489413  bytes 1245
 # 源: https://phasmophobia.fandom.com/api.php
 
 [[File:Minigame basketball.png|right|200px]]
-'''Basketball''' is a minigame in the [[lobby]]. Two balls and a basket are provided on the second floor behind the spawn area, along with an LCD scoreboard starting at zero. When a [[player]] makes a basket, the scoreboard updates. Basketball does not serve any purpose other than a pastime when waiting for players to ready up and start the main game.
+'''Basketball''' is a minigame in the [[lobby]]. Two balls and a basket are provided on the second floor behind the spawn area, along with an LCD scoreboard. The scoreboard displays the player's saved score, which starts at zero and persists between contracts and game sessions. When a [[player]] makes a basket, the scoreboard updates. Basketball does not serve any purpose other than a pastime when waiting for players to ready up and start the main game.
 
 ==Tips==
 

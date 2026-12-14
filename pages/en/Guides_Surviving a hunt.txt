@@ -1,7 +1,7 @@
 # Guides/Surviving a hunt
-# revid 24261  2026-07-24T04:37:31Z  by VVSlavik
-# 备注: Added the corresponding Russian interlanguage link
-# sha256 020b7eed40101efb5bb160975fd736fb644bef871060ca3a007cd5939dd32442  bytes 19401
+# revid 25740  2026-12-13T16:45:14Z  by FutureApollo765
+# 备注: Correct the spelling of occurred and therefore.
+# sha256 861cb950dbf8dff3f100bff91f0476b48816c3b4a3ba1d88a1f0a4d87c786b83  bytes 19404
 # 源: https://phasmophobia.fandom.com/api.php
 
 This [[Guides|guide]] demonstrates how to '''survive a ghost's hunting phase''' in ''Phasmophobia'', as well as necessary information to do so.
@@ -21,11 +21,11 @@ Hunts are not always easy to tell apart from other manifestation ghost events (e
 |-
 |[[Door]]s
 |No interaction
-|Singing/chasing event: All doors in the room where the event occured will close<br>All other events: No interaction
+|Singing/chasing event: All doors in the room where the event occurred will close<br>All other events: No interaction
 |-
 |Lights 
 |Will stay in same position and cannot be toggled until hunt ends<br />Will dim or flicker on ghost approach<br />Will immediately turn off as the hunt ends
-|Will either turn off at the start of the event, or have a small chance to either turn red, or shatter then break as the event ends<br />Cannot be toggled in the room where the event occured (only red-light/light shattering events)<br />Can be toggled in all rooms for all other events
+|Will either turn off at the start of the event, or have a small chance to either turn red, or shatter then break as the event ends<br />Cannot be toggled in the room where the event occurred (only red-light/light shattering events)<br />Can be toggled in all rooms for all other events
 |-
 |[[Ghost Model]] appearance
 |Always full model
@@ -130,7 +130,7 @@ As long as the Incense is burned near the ghost, its effects will be applied reg
 ===Looping the ghost===
 Some locations have furniture or walls that are located in such a way that players can loop around while the ghost is chasing them, such as [[Grafton Farmhouse]], where one can loop between the Dining Room, the Kitchen, and the Foyer, or around the kitchen islands in various houses. Looping takes advantage of the shape of the furniture or structure continually breaking line-of-sight, reducing the [[Hunt#Ghost speeds|ghost's acceleration]]. Generally, most looping is done around kitchen islands, and players usually crouch to slow the rate at which the ghost gains speed. Players looking for more intense gameplay may loop the ghost until the end of the hunt, but partial looping can also be used to run to a safer place or bide time. Looping can also be used to save other players, especially in Nightmare and Insanity difficulty if the ghost is chasing players towards a dead end. 
 
-If the player plans on looping, keep the lights in the room turned on to aid visibility. Looping will generally involve the ghost reversing direction; players should keep a lookout for when it does so. Looping is generally more dangerous if the ghost is a Phantom, has a speed advantage, or is a crawling ghost, and players may need to listen for the ghost's precise location or abandon looping altogether. If the player performing the strategy is confident, they may try to take pictures of the ghost while looping, though this usually requires the player to continually have line-of-sight with the ghost, making it accelerate. Crouching while looping the ghost can drastically reduce its time with line-of-sight to you, therefor also drastically reducing how quickly it accelerates. An Incense is ''highly'' recommended in case the ghost catches up with the player.
+If the player plans on looping, keep the lights in the room turned on to aid visibility. Looping will generally involve the ghost reversing direction; players should keep a lookout for when it does so. Looping is generally more dangerous if the ghost is a Phantom, has a speed advantage, or is a crawling ghost, and players may need to listen for the ghost's precise location or abandon looping altogether. If the player performing the strategy is confident, they may try to take pictures of the ghost while looping, though this usually requires the player to continually have line-of-sight with the ghost, making it accelerate. Crouching while looping the ghost can drastically reduce its time with line-of-sight to you, therefore also drastically reducing how quickly it accelerates. An Incense is ''highly'' recommended in case the ghost catches up with the player.
 
 *The [[Deogen]], [[Hantu]] and [[Thaye]] become slower than even the player's walking speed under certain conditions, and do not speed up with line-of-sight; looping these ghosts is generally much safer, and in the case of the Deogen, is essential for surviving against it.
 

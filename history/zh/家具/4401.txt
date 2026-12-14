@@ -1,0 +1,63 @@
+# 家具
+# revid 4401  2026-12-13T19:58:33Z  by FutureApollo765
+# 备注: 同步英文站 Mannequin（r25772）和 Toy（r25773），区分裁缝模特、人体模型和玩偶，补充视线及传送落点限制
+# sha256 b1a386141cc38543bd63acd44832425d2a5fa0a3890d504eaed03507bcf85e47  bytes 3193
+# 源: https://phasmophobia.fandom.com/zh/api.php
+
+'''家具'''主要是散落在[[地图]]各处的无用物品。[[玩家]]和[[鬼魂]]都可以与他们互动，鬼魂互动也提供证据或促进调查。
+
+==机制==
+鬼魂可以与附近的道具[[互动]]，通常是投掷它们，发出产生 [[EMF]] 3 级信号。各种道具会根据其材料的不同产生不同的音效。
+
+一些特殊的家具可以触发不同形式的互动：
+{| class="fandom-table"
+!家具
+!互动
+|-
+![[篮球]]和排球
+|除了作为[[大厅]]迷你游戏外，篮球还可以在[[褐石中学]]找到，而排球也可以在各种房屋地图中找到。这些球具有弹力物理特性，可以被鬼魂传送。
+|-
+!裁缝模特
+|鬼魂可以将模特原地旋转，或将它移到地图上的预设位置。
+|-
+!人体模型
+|鬼魂有 51% 的几率尝试改变姿势，30% 的几率尝试传送模型，19% 的几率尝试转动模型的头。详见[[#人体模型和玩偶|下文]]。
+|-
+!电话（各种类型）
+|老式电话可以响，而智能手机可以振动。此外，[[枫林营地]]小屋内的电话在附近的电视或[[电闸]]关闭后，有很小的几率被响起。
+|-
+!钢琴
+|鬼魂可以与钢琴互动，弹奏随机音符。玩家在与钢琴互动时会弹奏歌曲“Adrift”。
+|-
+![[土豆]]
+|参考合作伙伴 PsychoHypnotic。这种土豆可以在[[坦格活德街房屋]]厨房中央的柜子中和[[阳光牧场精神病院]]的烘焙房间中找到。当它与表面碰撞时，它会发出惊魂记的抽搐警报声音。
+|-
+![[泰迪熊]]和兔子
+|鬼魂可以投掷或传送这两种玩具。它还可以让泰迪熊发笑或将熊头转动 180 度。
+|-
+!玩偶
+|鬼魂有 70% 的几率尝试让玩偶说话，15.3% 的几率尝试改变姿势，9% 的几率尝试传送玩偶，5.7% 的几率尝试转头。
+|-
+!相框中的各种照片
+|Though there is no special interaction by the ghost, many of these photos are of pets of the developers, and various partners and staff of the official ''Phasmophobia'' Discord server.
+<br>The pets on display in various photo frames are:
+<br><small>''This list is incomplete''</small>
+;[[13 Willow Street]]
+*Willow (on entrance table, cjdxn's cat)
+*Ham (on wall, cat)
+*Bilbo (on hallway table, cjdxn's friend's cat)
+*Cheeseburger (in hallway, cat)
+
+;[[10 Ridgeview Court]]
+*Leeroy (on fireplace, Shuee's cat)
+|}
+
+=== 人体模型和玩偶 ===
+鬼魂尝试改变人体模型或玩偶的姿势，或将其传送到别处时，每隔 0.5 秒会检查一次是否有玩家正看着它。死亡的玩家也算在内。只要有一次检查时无人看见，鬼魂就能继续尝试。如果连续 10 秒都有人看着，鬼魂会放弃这次尝试。
+
+改变姿势时，模型或玩偶会转向最近的存活玩家。传送时，鬼魂会按随机顺序检查调查区域内的存活玩家。在每名玩家所在的房间里，鬼魂最多尝试 10 个位置，找不到合适的位置才会检查下一名玩家。落点从可生成骨头的区域中选取，须距该玩家至少 0.8 米，且所有玩家都看不到该处。
+
+传送本身不会产生 [[EMF]] 读数。传送后的姿势随机选取，可能与之前相同。
+
+{{MapFeatureNav}}
+[[Category:Item]]

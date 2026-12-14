@@ -1,7 +1,7 @@
 # Daily and Weekly Tasks
-# revid 25306  2026-11-16T19:14:03Z  by Darkhooper
-# 备注: added note about Survive hunts task
-# sha256 29c7a35339ab9770f0f12909d45b33b22d6a8dbe37bee5cf33654aac82d77dca  bytes 5509
+# revid 25734  2026-12-13T16:08:53Z  by FutureApollo765
+# 备注: Correct the unique UV photo target to 10 and include Obake fingerprints.
+# sha256 9784bf24fabf369fee6939f4185c6e3bf0749b0047ab51140ba0433157cac0a4  bytes 5543
 # 源: https://phasmophobia.fandom.com/api.php
 
 [[File:Tasks 0.8.1.png|300px|thumb|right|An example of the tasks that can be completed.]]
@@ -97,7 +97,7 @@ Weekly Tasks reset at midnight UTC every Monday.
 |500
 |-
 |Capture unique UV photos
-|Capture 20 unique [[Media#Photo evidence|photos]] of [[Ultraviolet#Fingerprints|fingerprints]] or [[Ultraviolet#Footprints|footprints]].
+|Capture 10 unique [[Media#Photo evidence|photos]] of [[Ultraviolet#Fingerprints|fingerprints]] or [[Ultraviolet#Footprints|footprints]], including [[Obake]] fingerprints.
 |500
 |-
 |Collect bones

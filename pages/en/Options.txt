@@ -1,6 +1,7 @@
 # Options
-# revid 25353  2026-11-24T14:56:29Z  by Darkhooper
-# sha256 84ce63c0a75f0509498c5c19bd6d691973a64a6a7684e78c2f7fd84fb278e737  bytes 7077
+# revid 25760  2026-12-13T16:52:02Z  by FutureApollo765
+# 备注: List the Voice and System Voice options on Windows and clarify the Danish setting.
+# sha256 f6900fd90336aef638d48257276f0aad4dd93d57609dc74a959b9938f8f80d39  bytes 7266
 # 源: https://phasmophobia.fandom.com/api.php
 
 Users can change several '''options''' in-game.
@@ -12,13 +13,13 @@ Users can change several '''options''' in-game.
 !Default
 |-
 |Text
-|Sets the game language for most interfaces.<br>Supported languages: English, Brazilian Portuguese, Spanish, Portuguese, German, French, Italian, Czech, Polish, Russian, Japanese, Korean, Turkish, Simplified Chinese, Traditional Chinese, Dutch, Greek, Norwegian, Romanian, Swedish, Ukranian, Bulgarian, Finnish, Hungarian, Danish, Arabic, Catalan, Latin Spanish
+|Sets the game language for most interfaces.<br>Supported languages: English, Brazilian Portuguese, Spanish, Portuguese, German, French, Italian, Czech, Polish, Russian, Japanese, Korean, Turkish, Simplified Chinese, Traditional Chinese, Dutch, Greek, Norwegian, Romanian, Swedish, Ukrainian, Bulgarian, Finnish, Hungarian, Danish, Arabic, Catalan, Latin Spanish
 |English
 |-
 |Voice
 |Sets the language for voice recognition.<br>Supported languages:
-*All of the above (Voice)
-*English, Portuguese, French, German, Italian, Spanish, Chinese, Japanese (System Voice)<ref group="note">Danish is a supported Windows Voice Recognition language but it is not known whether Phasmophobia supports Danish (System Voice).</ref>
+*English, Brazilian Portuguese, Spanish, Portuguese, German, French, Italian, Czech, Russian, Japanese, Turkish, Simplified Chinese, Traditional Chinese, Dutch, Greek, Swedish, Ukrainian, Arabic, Catalan (Voice on Windows)
+*English, Spanish, German, French, Japanese, Simplified Chinese, Traditional Chinese (System Voice on Windows 10 and 11)<ref group="note">Selecting Danish as the voice language on Windows displays "None" for voice recognition.</ref>
 |English
 |-
 |Voice Recognition Mode

@@ -1,7 +1,7 @@
 # Player
-# revid 25695  2026-12-11T13:06:24Z  by FutureApollo765
-# 备注: Document the 0.21.0 player character visual update.
-# sha256 0d955791d894988b046356e10a1602d8f2a96e4f2475f54306e5c377cb72cb8b  bytes 7264
+# revid 25749  2026-12-13T16:48:45Z  by FutureApollo765
+# 备注: Correct the reach for ordinary non-VR interactions and pickups.
+# sha256 b9724ad5e2848d8815a0194b02bcafa5167cd1c5acef6b47f05fd0f25d0f2278  bytes 7276
 # 源: https://phasmophobia.fandom.com/api.php
 
 The '''player''' is the main character being controlled in ''Phasmophobia''.
@@ -13,7 +13,7 @@ Non-VR players can carry up to 4 pieces of [[equipment]], including one special 
 By default, the player {{Control|walks}} at 1.6 m/s, and can {{Control|sprint}} at 3 m/s for a maximum of 3 seconds. The sprint stamina regenerates at the same frequency as its depletion 2 seconds after the player stops sprinting. If the sprint stamina is completely depleted, the player must wait 5 seconds before being able to sprint again. Sprinting and player speed can be customised via custom [[difficulty]] settings. VR players also have the option of a "teleport circle" (point-and-trigger) which allows for moving a short distance at a time. The player's stamina does not decrease if the sprint key is held down without simultaneously pressing a movement key.<!-- VR players can use the teleport circle to bypass the cooldown.-->
 
 ==Interaction==
-Players can {{Control|pick up}} or {{Control|interact}} with objects within 1.6 metres. They can grab [[door]]s within 3 metres.
+Non-VR players can {{Control|pick up}} or {{Control|interact}} with most objects within 1.8 metres. They can grab [[door]]s within 3 metres.
 
 ==Death==
 {{Main|Death}}

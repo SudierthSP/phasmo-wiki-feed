@@ -1,7 +1,7 @@
 # Guides/Locating the ghost
-# revid 25679  2026-12-11T03:20:51Z  by Darkhooper
-# 备注: simplified a paragraph and removed unnecessary reference
-# sha256 c2942c8e8fada93eadc822b01ba7f20521a80992c618b77cf62d5d3943e89006  bytes 20980
+# revid 25779  2026-12-13T19:09:00Z  by FutureApollo765
+# 备注: Correct Music Box ranges, Ouija Board and voodoo doll costs, and the limits of The Hermit and the activity wish.
+# sha256 bd1b1dbf232a20dbace5a523c34fe99e221b491c7d352442c71b7de77d2f54f1  bytes 20558
 # 源: https://phasmophobia.fandom.com/api.php
 
 This [[Guides|guide]] will teach you how to '''locate the ghost''' in ''Phasmophobia''.
@@ -80,28 +80,28 @@ Some maps have special mechanics to keep in mind:
 
 ==Using [[Cursed possession|cursed possessions]]==
 ;[[Haunted Mirror]]
-Using a haunted mirror will show the interior of the favourite room. The danger of using a haunted mirror is the rapid [[sanity]] drain, and once the user's sanity reaches zero, a [[Hunt#Cursed hunt|cursed hunt]] will be initiated. The haunted mirror is best used very early into the game, allowing players to setup equipment early.
+Using a haunted mirror will show the interior of the favourite room. The danger of using a haunted mirror is the rapid [[sanity]] drain, and once the user's sanity reaches zero, a [[Hunt#Cursed hunts|cursed hunt]] will be initiated. Using the mirror early gives players more time to set up equipment.
 
 ;[[Music Box]]
-Activating a music box will cause the ghost to sing along with the tune, and the ghost's singing will be louder the closer you are to it. Players can then listen closely for the direction where the singing is coming from. While its singing can only be heard if the music box is within 20 metres of it, the music box will otherwise function globally. Players should weigh finding the ghost against prematurely starting a hunt or capitalizing on the triggered ghost event, especially on smaller maps where ghost is more likely to be nearby.
+Listen for the direction of the ghost's singing when the music box is playing. The range at which the ghost sings along is 20 metres on small maps, 30 metres on medium maps and 40 metres on large maps, measured from the music box. Bringing the box too close to the ghost risks triggering a cursed hunt.
 
 ;[[Ouija Board]]
-If spawned, a Ouija Board can be used to ask questions about the ghost's location such:
+Players can ask the Ouija Board questions about the ghost's location, such as:
 *"Where are you?"
 *"What is your room?"
 *"What is your favorite room?"
 
 The Ouija Board will always reply with the ghost's ''current'' room and ''not'' the favourite room, no matter how the question is phrased. The name of the room that it gives is sometimes obvious (e.g. "Kitchen", "Foyer") but other times, the name of an unfamiliar room can be only determined by placing [[Sound Sensor|sound sensors]] in each room and referring to the name listed on the [[Sound Monitor]]. As the ghost may have moved to a different room by the time the player figures out the answer and makes their way to the room, answers should only be interpreted as a general direction and not a pin-point indication.
 
-Note that location questions will deduct a whopping 50% sanity from the player who asked it. If the player does not have enough sanity to "pay" for the question, the Ouija Board will break and trigger a [[Hunt#Cursed hunt|cursed hunt]]. Therefore, it is recommended that the player asks early into the game when sanity is generally still high.
+These questions cost 50% sanity. If the player asking has 50% sanity or less, the board will break and trigger a [[Hunt#Cursed hunts|cursed hunt]] instead of answering. Ask early while sanity is still high.
 
 ;[[Voodoo Doll]]
-The voodoo doll can be used to force the ghost to perform an interaction, which can be found as described in the earlier section. Note that each pin inserted deducts 5% of sanity from the user, while pushing the heart pin (or having not enough sanity) will deduct 10% of their sanity ''and'' start a cursed hunt.
+The voodoo doll can be used to force the ghost to perform an interaction, which can be found as described in the earlier section. Each ordinary pin costs 5% sanity. The heart pin costs 10% and triggers a cursed hunt. Using the doll at 0% sanity pushes in all remaining pins and can also trigger a cursed hunt.
 
 ;[[Tarot Cards]]
 Several cards may help to identify the ghost's current location or favourite room:
-*''The Tower'' tarot card will double the rate of ghost activity for the next 20 seconds.
-*''The Hermit'' will trap the ghost in its favourite room for 90 seconds, but will not prevent ghost events or hunts; if it hunts from a certain room within the specified duration, then that will be the favourite room. However, manifestation ghost events will still teleport the ghost, ignoring the card's effects.
+*''The Tower'' increases the chance of passing the [[Activity|activity check]] for 20 seconds. Listen for interactions during this time.
+*''The Hermit'' makes the ghost walk back to its favourite room and prevents it from roaming for 90 seconds. The ghost can still hunt on the way back or be moved by a ghost event, so a hunt's starting location does not necessarily reveal the favourite room.
 *If your risk tolerance is high, pulling a ''Death'' card can help to identify where the ghost was when it started its hunt.
 
 Most other possible cards are less useful in terms of finding where the ghost is, or even detrimental to the player, and hence usage of these cards should be carefully considered.
@@ -110,8 +110,8 @@ Most other possible cards are less useful in terms of finding where the ghost is
 
 ;[[Monkey Paw]]
 A few wishes from the Monkey Paw can be used to assist in locating the ghost, with an added complication for the specific wish used:
-*"I wish to trap the ghost" will lock the ghost in its favourite room, and prevent it from doing anything for 60.5 seconds. This is not very useful in singleplayer, as all doors in the room where the wish was called upon will also lock, trapping the wisher, but in multiplayer, the rest of the team can simply walk around and find whichever other room is locked down to find the ghost's location. Alternatively, if the map has a room that can be exited without going through a door, the wish can be used there in singleplayer without trapping the wisher. This should be done with a degree of haste, however, as after the end of this duration, the ghost will begin a hunt. The player calling on this wish should also have Incense handy in case they end up getting locked in ''with'' the ghost.
-*"I wish for activity" will double the rate of ''all'' ghost activity, including interactions, events, roaming, and abilities, for two minutes. However, the fuse box will permanently break, and exit doors will be locked for two minutes.
+*"I wish to trap the ghost" locks the doors of the favourite room for 60 seconds. The ghost cannot hunt, roam or use its abilities for 60.5 seconds. This is not very useful in singleplayer, as all doors in the room where the wish was called upon will also lock, trapping the wisher, but in multiplayer, the rest of the team can simply walk around and find whichever other room is locked down to find the ghost's location. Alternatively, if the map has a room that can be exited without going through a door, the wish can be used there in singleplayer without trapping the wisher. Work quickly, as the ghost will attempt to hunt after 60.5 seconds. The player calling on this wish should also have Incense handy in case they end up getting locked in ''with'' the ghost.
+*"I wish for activity" makes the ghost more likely to pass its [[Activity|activity check]] for two minutes, giving players more opportunities to hear or see an interaction. However, the fuse box will permanently break, and exit doors will be locked for two minutes.
 *"I wish to be sane" changes the ghost's favourite room (unless the ghost is a [[Goryo]]). While this is a hindrance in most cases, it can be useful on larger maps where the ghost is in a very distant room (such as the Kitchen and its side rooms in [[Sunny Meadows Mental Institution|Sunny Meadows]]) or an extremely large room (such as the Basketball Court in [[Brownstone High School]]) both of which can hinder investigations greatly, and forcing it to pick a new one is desirable, especially if sanity has dropped to the point where the ghost is chain-hunting and preventing further investigation.
 
 ==Other equipment and evidences==

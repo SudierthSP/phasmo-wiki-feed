@@ -1,7 +1,7 @@
 # Ghost Writing Book
-# revid 23234  2026-04-20T15:39:58Z  by Darkhooper
-# 备注: Took info out of Advanced mechanics table
-# sha256 99f04ff1d6777882b5a85d9713a173e25f25aef8ac1852436a9a0b29fcfaecfc  bytes 5424
+# revid 25744  2026-12-13T16:47:05Z  by FutureApollo765
+# 备注: Correct the interval between writing attempts and fix a typo.
+# sha256 7e1486a4eea726fdf5447ec890fbf8f7184960b16d759a1da83dcd8cad56bbfa  bytes 5442
 # 源: https://phasmophobia.fandom.com/api.php
 
 {{Equipment Template
@@ -33,7 +33,7 @@
 A translucent preview of the Ghost Writing Book opened will appear while the player is aiming at a surface and holding down the {{Control|Secondary Use}} button. The book will be placed when the button is released.
 
 ===Function===
-If [[Ghost Writing]] is a piece of evidence, the ghost will try to write in a book every 45 to 90 seconds and the chance to succeed depends on the ghost writing book tier: 51%, 67%, 76% for tiers 1, 2, 3, respectively. The timer starts as soon as the equipment is loaded and is different for each book.
+If [[Ghost Writing]] is a piece of evidence, the ghost will try to write in a book at random intervals of 45 to 89 seconds and the chance to succeed depends on the ghost writing book tier: 51%, 67%, 76% for tiers 1, 2, 3, respectively. The timer starts as soon as the equipment is loaded and is different for each book.
 
 When the interaction succeeds, the book will slightly levitate and the pencil/pen will start to frantically scribble on the pages visually and audibly, followed by the pencil/pen being thrown on the ground. An [[EMF]] Level 2 reading is also created, with a 33% chance of it being [[EMF Level 5]] instead if this is one of the ghost's types of [[evidence]]. The ghost will not write in the book if it is closed and/or out of range.
 
@@ -45,7 +45,7 @@ Taking a photo of the Ghost Writing Book after it has been written in will yield
 
 ==Strategies==
 *If placed within the vision of an active [[Video Camera|video camera]], you can use the [[Video Feed]] in the truck to watch ghost writing books and see if ghost writing is occurring. While it may be much more difficult to see if there are any markings in the pages on camera, more observant players may check if the pen is missing from the book to determine if ghost writing has occurred or not.
-*A nearby [[Sound Sensor|sound sensor]] can also be used to monitor a Ghost Writing Book from the truck; this will allow players to hear the sound of Ghost Writing occuring without having to actively monitor the book.
+*A nearby [[Sound Sensor|sound sensor]] can also be used to monitor a Ghost Writing Book from the truck; this will allow players to hear the sound of Ghost Writing occurring without having to actively monitor the book.
 
 ==Possible Writing Patterns==
 {{Main|Ghost Writing}}

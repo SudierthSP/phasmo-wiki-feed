@@ -1,7 +1,7 @@
 # Sound Monitor
-# revid 23414  2026-05-06T17:39:01Z  by Darkhooper
-# 备注: added EquipmentNav template
-# sha256 70f810ef07c52f19081eeb877efe2e8e83ec47fe6f7fbaa63e83d310dbd0a73a  bytes 1345
+# revid 25758  2026-12-13T16:51:08Z  by FutureApollo765
+# 备注: Clarify the monitor scale and when a bar may fluctuate during a hunt.
+# sha256 eb48ac0da71b3d97328c151191c12ed9152ea47f5c2992cd7dc46a3c2fb8d17c  bytes 1511
 # 源: https://phasmophobia.fandom.com/api.php
 
 <!--TODO: replace image with new display-->[[File:Sound monitor 0.6.png|alt=A Sound Sensor picking up noise from the utility room of Tanglewood Street House.|thumb|The monitor showing sound picked up by a sound sensor placed in a Utility room.]]
@@ -9,7 +9,7 @@ The '''Sound Monitor''' is a screen in the [[Truck]] labelled "Sound Sensors". T
 
 Sounds picked up on the sensors will show as a yellow bar indicated in percentage, depending on the volume of the noise detected, and it will play a live audio feed into the Truck, potentially allowing for [[Evidence]] such as [[EMF Level 5]] and [[Ghost Writing]] without having to be inside the building.
 
-0.1 dB picked up on a [[Parabolic Microphone]] is equivalent to 1% on the Sound Monitor.
+The percentage on the sound monitor cannot be converted directly to the decibel reading on a [[Parabolic Microphone]]. During a [[hunt]], the bar for an unmuted sensor in the ghost's current room may fluctuate even when the sensor is picking up no sound.
 
 Using sound sensors and keeping an eye on the sound monitor can be useful in finding the ghost's location early.
 {{EquipmentNav}}

@@ -1,0 +1,20 @@
+# Ball
+# revid 25752  2026-12-13T16:49:16Z  by FutureApollo765
+# 备注: Distinguish the EMF readings of ordinary campsite basketballs from special ball interactions.
+# sha256 9e551842d0d782f614cb8125e528d818456a0bc9b6ee2d6aaba69b8302e46caa  bytes 1012
+# 源: https://phasmophobia.fandom.com/api.php
+
+[[File:Balls.png|320x180px|thumb|Various balls on [[Maple Lodge Campsite]].]]
+'''Balls''' are [[prop]]s found in some [[map]]s.
+
+==Mechanics==
+Balls can be {{Control|picked up}} and {{Control|thrown}} by players, and interacted with by [[ghost]]s. Some balls may have bouncy physics such as basketballs or footballs.
+
+When a ghost [[Interaction|interacts]] with a ball, following standard interaction rules, it will throw it. If the ball is a basketball or a volleyball, it also has a chance to teleport it somewhere else in the investigation area. These special interactions create an [[EMF]] Level 2 reading on the ball, with a 33% chance of it being [[EMF Level 5]] instead if the ghost has this evidence. Some basketballs at [[Maple Lodge Campsite]] and [[Camp Woodwind]] can only be thrown like ordinary props. These give an EMF Level 3 reading when thrown, with the same chance of an EMF Level 5 reading.
+
+==See also==
+*[[Basketball]]
+{{MapFeatureNav}}
+[[ru:Мяч]]
+[[Category:Map Features]]
+[[fr:Ballon]]

@@ -1,7 +1,7 @@
 # Guides/Identifying ghosts
-# revid 25668  2026-12-11T01:17:41Z  by FutureApollo765
-# 备注: Add the Sound Recorder to the Banshee identification tip.
-# sha256 83124da27267c39f41d77956fab44daec3647a93134fe368425ae5ee348a1b64  bytes 16183
+# revid 25798  2026-12-13T22:05:34Z  by Darkhooper
+# 备注: The Twins - this is the intended behavior. Due to a bug, all hunts currently start at The Twins' current location
+# sha256 d93cd4652fe52c271cdb9ac127a9520237cc9b3df79892a23afb4da67d3343ec  bytes 16329
 # 源: https://phasmophobia.fandom.com/api.php
 
 This guide will teach you how to identify ghosts in ''Phasmophobia''.<!--thoughts on grouping by behaviour instead of (or in addition to) ghost? also todo: add images-->
@@ -25,7 +25,7 @@ Freezing Temperatures can be confirmed using the [[thermometer]] with a reading 
 Ghost Orbs can be viewed via [[Video Camera|video cameras]] and appear as a small dot that glides around slowly, flashing in and out of existence. Unless the [[ghost room]] changes on higher difficulties, they will remain in the same room, but will move around the room from time to time. Take care in observing them in snow or foggy weather; snow will never go upwards while Ghost Orbs may move in any direction, while fog may make it harder to see.
 
 ===[[Ghost Writing]]===
-Ghost Writing works similar to the D.O.T.S. Projector in that the player simply waits for it appear.
+Place a [[Ghost Writing Book]] near the ghost and wait for it to write in the open book.
 
 ===[[Spirit Box (Evidence)|Spirit Box]]===
 When asking questions using the Spirit Box, ensure that the lights are off in the room, have only the questioner in the room if the ghost is stated to respond only to people who are alone (or on Professional difficulties and higher), and ask multiple times per room to improve accuracy. The ghost must be within the Spirit Box's range. Doing this only after the ghost has been located is usually less tedious. [[Motion Sensor]]s can help pinpointing the ghost's exact location.
@@ -50,9 +50,9 @@ The following section is for ways to identify or eliminate ghosts via specific t
 |
 *Base speed of 1.53 m/s
 *Line-of-sight acceleration to maximum speed over 8.67 seconds instead of 13
-*Hunt ends if reaches player inside an official [[Hiding Spots|hiding spot]]
+*The hunt ends if the Aswang reaches a player inside an available [[Hiding Spots|hiding spot]] recognised by the game
 |
-*Can move during the grace period
+*Can move towards the player who escaped this way during the grace period of the next hunt
 |-
 ![[Banshee]]
 | 
@@ -74,7 +74,7 @@ The following section is for ways to identify or eliminate ghosts via specific t
 |-
 ![[Deildegast]]
 |
-*Fixed speed of 3.0 m/s, decreased by 0.1 m/s for each item the player has interacted with before the hunt, until a minimum speed of 0.4 m/s
+*Fixed hunt speed of 3 m/s minus 0.1 m/s for each distinct [[prop]] players interact with outside hunts, down to 0.4 m/s. The count resets after a hunt or a successful [[crucifix]] use
 |
 |-
 ![[Demon]]
@@ -88,7 +88,7 @@ The following section is for ways to identify or eliminate ghosts via specific t
 ![[Deogen]]
 |
 *Has guaranteed [[Spirit Box (Evidence)|Spirit Box]] when at least 1 type of evidence is available
-*Always knows the location of all players, and speed is based on distance to currently targeted player (3 m/s when further than 5.32 metres, 0.4 m/s when closer than 2.42 metres)
+*Always knows the location of all players. Speed depends on the length of the path to its target (3 m/s when further than 5.32 metres, 0.4 m/s when closer than 2.42 metres)
 *More visible during hunts
 *Chance of emitting breathing via Spirit Box
 |
@@ -130,7 +130,7 @@ The following section is for ways to identify or eliminate ghosts via specific t
 |-
 ![[Kormos]]
 |
-*Cannot perform mist form and chasing ghost events
+*Can only perform standing and singing ghost events
 *Cannot see the player unless they move within 5 metres
 *Can detect the player's footstep sounds
 *Base speed of 1.7 m/s, multiplied by 1.3 if the player is detected further than 5 metres away
@@ -153,13 +153,13 @@ The following section is for ways to identify or eliminate ghosts via specific t
 *Has guaranteed [[Spirit Box (Evidence)|Spirit Box]] when at least 1 type of evidence is available
 *A cursed player has double passive sanity drain, and lights no longer stop it
 *Base speed based on current average sanity; slowest at 1.5 m/s above 45% sanity, fastest at 2.25 m/s below 5% sanity
-*Incense blinds the Moroi for 50% longer
+*Incense blinds the Moroi for 7 seconds instead of 5
 |
 |-
 ![[Myling]]
 |
 *Footsteps and vocalisations can only be heard within 12 metres instead of 20
-*Can produce two paranormal sounds on the Parabolic Microphone or the Sound Recorder within 80 seconds
+*Can produce two [[Paranormal Sound|paranormal sounds]] less than 80 seconds apart without a voice command
 |
 |-
 ![[Obake]]
@@ -212,7 +212,7 @@ The following section is for ways to identify or eliminate ghosts via specific t
 |-
 ![[Raiju]]
 |
-*Fixed speed of 2.5 m/s if at least one piece of active electronic equipment nearby, standard speed otherwise
+*Fixed speed of 2.5 m/s if at least one piece of active electronic equipment is nearby, standard speed otherwise
 *Electronic interference range during ghost events or hunts is 15 metres instead of 10 metres
 |
 *Hunt sanity threshold of 65% if at least one piece of active electronic equipment nearby, 50% otherwise
@@ -224,7 +224,7 @@ The following section is for ways to identify or eliminate ghosts via specific t
 |-
 ![[Shade]]
 |
-*Cannot perform interactions, ghost events, or hunts if at least one player is in the same room as the ghost
+*Cannot initiate a normal hunt or ghost event while a player is in its room. Most interactions are also prevented, with exceptions such as those forced by [[Voice chat#Voice commands|voice commands]]
 *If summoned by a [[Summoning Circle]], a [[Music Box]], or a [[Monkey Paw]], has a chance of appearing as a shadow instead of a full form during the ghost event phase
 |
 *Above 50% average sanity, increasing sanity means decreasing chance of ghost events
@@ -248,12 +248,12 @@ The following section is for ways to identify or eliminate ghosts via specific t
 ![[The Mimic]]
 |
 *Ghost Orbs as "secondary evidence" in addition to main evidence types; this means that they will always be present, even on 0-evidence difficulties
-*Randomly mimics another ghost, along with all its abilities and behaviour. Will change every 30 seconds to 2 minutes, but not during hunts
+*Can imitate different ghost types between hunts. After the first selection, it attempts to change every 30 seconds to 2 minutes. It can select the same type again and cannot change during a hunt or ghost event
 |
 |-
 ![[The Twins]]
 |
-*Has two separate interaction ranges. Occasionally, will interact with the environment almost simultaneously (within 1 second) using these two ranges; noticing two interactions occurring in very quick succession at two separate locations can indicate The Twins
+*Can attempt two interactions in succession, first within the normal range and then within a larger range after a delay of 1 or 2 seconds
 *Base speed of 1.5 m/s if hunt starts from where the ghost actually is, 1.9 m/s if it starts from the location where the large-range interaction occurred
 |
 *Noticing interactions far away from the favourite room (especially on larger maps) could indicate The Twins
@@ -274,23 +274,23 @@ The following section is for ways to identify or eliminate ghosts via specific t
 |-
 ![[Yurei]]
 |
-*Occasionally drains sanity of all nearby players by 15% and closes a door smoothly
+*Can close a door and drain 15% sanity from players in the investigation area on the same floor and within 7.5 metres of the ghost
 **The exit door can be affected by this ability, making this ghost the only one that can interact with it outside of ghost events and hunts
-*Cannot slightly move doors outside of hunts
+*Fully opens or closes hinged and sliding doors outside of hunts
 |
 *Cannot roam out of favourite room for 90 seconds if cleansed
 |}
 
 ==Other tips==
 ===Elimination by negatives===
-If you can be sure that the ghost will not provide a particular piece of evidence, you can eliminate all ghosts that have that piece of evidence. This also works on Nightmare difficulty, but requires two negatives instead; for example, if you can be sure that the ghost will not give both Ultraviolet and Freezing Temperatures, then you can eliminate four ghosts: Demon, Hantu, Jinn, and The Mimic. Conclusively eliminating evidence may be trickier for chance-related evidence like EMF Level 5, for example. This strategy is more useful if you are unable to easily find evidence in the first place.
+With all three types of evidence available, ruling out one type eliminates all ghosts that have it. On Nightmare, one type is hidden, so check for guaranteed evidence first. For example, ruling out Ultraviolet eliminates the Obake and ruling out Freezing Temperatures eliminates the Hantu. If both are ruled out, the Demon, Jinn and The Mimic can also be eliminated, as each must give at least one of the two. A single interaction without fingerprints is not enough to rule out Ultraviolet.
 
 ===Speed-altering defensive equipment===
 Some higher-tier defensive equipment, such as Tier III Salt and Tier II and III Incense, can temporarily reduce or even halt the ghost's movement entirely, potentially masking the unique movement behavior of several ghost types. Past being mindful of these attributes, if the ghost needs to be identified through its speed or movement, using lower tier defensive items that do not affect the ghost's movement can be considered, although this will require giving up the significant power of these higher tier items.
 
 ==See also==
 *[[Ghost#Evidence]]
-*[[Ghost#Ghost types]]
+*[[Ghost#Types of ghosts]]
 
 [[ru:Руководства/Определение типа призрака]]
 [[Category:Guides]]

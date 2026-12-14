@@ -1,6 +1,7 @@
 # The Mimic
-# revid 25274  2026-11-06T23:42:22Z  by Darkhooper
-# sha256 79419497838af51bba562b690a060ebba6afcaa679674df2657bc470a56cf974  bytes 9312
+# revid 25788  2026-12-13T19:21:06Z  by FutureApollo765
+# 备注: Clarify repeat imitations and how The Mimic picks a missing Banshee target.
+# sha256 3dcccd11b8849e20907745b1c570db2f22a159106817128f53960413aa771119  bytes 9401
 # 源: https://phasmophobia.fandom.com/api.php
 
 {{Ghost
@@ -25,12 +26,12 @@ The Mimic is able to imitate any type of ghost, and inherit all of its features 
 
 When imitating a type of ghost, The Mimic will not copy its types of evidence, and will not necessarily provide its guaranteed type of evidence on reduced-evidence [[difficulty|difficulties]] such as Insanity, but can copy features related to evidence. For example, it is able to copy the [[Obake]]'s six-fingered handprints or the [[Deogen]]'s breathing, as The Mimic has Ultraviolet and Spirit Box as evidence, but it cannot copy the [[Goryo]]'s trait of only appearing on a [[Video Camera|video camera]] when in a [[D.O.T.S. Projector (Evidence)|D.O.T.S. state]], as The Mimic does not have D.O.T.S. Projector as one of its types of evidence.
 
-The Mimic will always start in the "blank" state (in which it essentially mimics itself)<ref>https://imgur.com/a/koydG4H</ref> at the beginning of a contract. When this is the case, it will act as a default ghost and have no special abilities. It will attempt to change 1 minute after an [[exit door]] has been opened for the first time, then every 30 seconds to 2 minutes.<ref group="note">There is a bug where if the host leaves the game, The Mimic will be reset to its blank state and will no longer imitate other ghost types.</ref> When the timer is over, the change is queued until The Mimic ends its current state, meaning it cannot change ''during'' a hunt/ghost event/etc.
+The Mimic will always start in the "blank" state (in which it essentially mimics itself)<ref>https://imgur.com/a/koydG4H</ref> at the beginning of a contract. When this is the case, it will act as a default ghost and have no special abilities. It will attempt to change 1 minute after an [[exit door]] has been opened for the first time, then every 30 seconds to 2 minutes. It can select the same ghost type twice in a row or return to its blank state.<ref group="note">There is a bug where if the host leaves the game, The Mimic will be reset to its blank state and will no longer imitate other ghost types.</ref> When the timer is over, the change is queued until The Mimic ends its current state, meaning it cannot change ''during'' a hunt/ghost event/etc.
 
 The Mimic cannot imitate the [[Banshee]] or the [[Dayan]] if it is itself male (i.e. using a male [[ghost model]], male vocalizations, and a male name).
 
 The Mimic, when imitating some specific ghost types, will have some specific behaviours, listed below:
-*[[Banshee]]: It initially has no target. Once the first non-cursed hunt is attempted, a target is chosen randomly.<!-- but this hunt attempt will be failed.-->
+*[[Banshee]]: If The Mimic has no target when it attempts a non-cursed hunt, it selects the first living player in the player list as its target. That hunt attempt fails.
 *[[Deogen]]: Only the host player can see its flickering rate during hunts, and obtain/hear/record its paranormal breathing on the [[Spirit Box]].
 *[[Hantu]]: Only the host player can see its cold breath during hunts.
 *[[Kormos]]: It can see further than 5 metres away.

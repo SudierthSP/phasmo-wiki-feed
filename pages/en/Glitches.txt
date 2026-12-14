@@ -1,7 +1,7 @@
 # Glitches
-# revid 24292  2026-07-24T04:42:19Z  by VVSlavik
-# 备注: Added the corresponding Russian interlanguage link
-# sha256 93241bdd86f7b3d464cc522db08fea26eb4e3fb57db0b54b64bab30d9673d504  bytes 9641
+# revid 25739  2026-12-13T16:45:02Z  by FutureApollo765
+# 备注: Correct the spelling of occurring.
+# sha256 5f8095533e3982daddeb5ba12459c949de6acf4b3fb74a99aaa5c4a33401fca1  bytes 9642
 # 源: https://phasmophobia.fandom.com/api.php
 
 <big>'''This page is not an official list of bugs.'''</big>
@@ -100,7 +100,7 @@ The following behaviours, although they may seem unexpected, are features workin
 * The Goryo changing favorite room after using the "I wish for sanity" wish on the Monkey Paw.
 * UV flashlights not working when flashlights are disabled in the custom difficulty settings.
 * Summoning Circle candles extinguishing right after lighting them when at 0% sanity.
-* Crucifixes being used while inside the truck. Although very unexpected (usually occuring on [[42 Edgefield Road]] due to the proximity of the truck to the house), this is simply due to the range-based functionality of the crucifix.
+* Crucifixes being used while inside the truck. Although very unexpected (usually occurring on [[42 Edgefield Road]] due to the proximity of the truck to the house), this is simply due to the range-based functionality of the crucifix.
 * Labeled photos with no visible subject in the frame. Photos are intentionally not synched over with other players for performance reasons, therefore it is possible that photos taken by other players may appear incongruent in the journal.
 * Not being able to take photos of some interactions like opened doors or thrown objects. Since [[0.13.0]], photos of certain subjects have been removed, and must now instead be recorded using a [[Video Camera]].
 

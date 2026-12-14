@@ -1,7 +1,7 @@
 # Media
-# revid 25638  2026-12-10T04:20:59Z  by Darkhooper
-# 备注: added Paranormal music (from what we currently know, only one specific guitar of Edgefield can give this sound)
-# sha256 d8cc49efc04c00a2d1095f849bca53aea3bdf59db8a0ef5c605fc3367b596ada  bytes 10023
+# revid 25783  2026-12-13T19:16:58Z  by FutureApollo765
+# 备注: Match four sticky notes to their in-game English text.
+# sha256 b8a7d49d94b8f2e554341e691ee84126d413172e531b5c025f659c4525fb5852  bytes 10017
 # 源: https://phasmophobia.fandom.com/api.php
 
 During the investigation, players can record '''media''' for additional money and experience rewards. Recorded media can be seen in the Media tab in the [[journal]]. 
@@ -45,7 +45,7 @@ Photo evidence can be collected by taking a photo of certain items with the [[Ph
 |Translucent Ghost
 |$15 / 15 XP
 |$3 / 3 XP
-|The distorted shape of a... person?
+|The distorted shape of a...person?
 |-
 |[[Ghost Event#Mist Form|Mist Form]]
 |$15 / 15 XP
@@ -92,7 +92,7 @@ Photo evidence can be collected by taking a photo of certain items with the [[Ph
 |[[Obake]] Fingerprint
 |$10 / 10 XP
 |$2 / 2 XP
-|Is it shapeshifing...?
+|Is it shapeshifting...?
 |-
 |[[Ultraviolet#Fingerprints|Fingerprint]]
 |$5 / 5 XP
@@ -132,7 +132,7 @@ Photo evidence can be collected by taking a photo of certain items with the [[Ph
 |[[Music Box]]
 |$5 / 5 XP
 | -
-|A music box, the song is nice but creepy.
+|A music box, the song is nice, but creepy.
 |-
 |[[Ouija Board]]
 |$5 / 5 XP
@@ -279,7 +279,7 @@ Video evidence can be collected by recording a video of certain items with the [
 |Lights Switched
 |$5 / 5 XP
 |$1 / 1 XP
-|The light switched on it's [sic] own.
+|The light switched on its own.
 |-
 |[[Fuse Box]]
 |$5 / 5 XP

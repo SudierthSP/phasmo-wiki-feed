@@ -1,7 +1,7 @@
 # UV Light
-# revid 21391  2025-07-04T17:26:51Z  by Darkhooper
-# 备注: tier 2 and 3 unlock levels
-# sha256 dc45e5b1cd4ea3c45d6de347a0921910d413e3021f92abe0b83fb88ff43f03fb  bytes 4651
+# revid 25799  2026-12-13T22:28:32Z  by Darkhooper
+# 备注: re-added the reason to shake the glowstick
+# sha256 60239d10ddc255005cb6b641288a1300beac40db339ede543130c648b6eacfe1  bytes 4825
 # 源: https://phasmophobia.fandom.com/api.php
 
 {{Equipment Template
@@ -21,7 +21,7 @@
  | tier i purpose=This UV flashlight has a long-distance narrow beam of light, perfect for quickly searching for fingerprints and footprints without having to move too far.<br>It also charges prints much faster than the Glowstick.
  | tier i ability=<span style="color: #008000;">UV Charge Time: 5<br>Spotlight: Narrow</span><br><span style="color: #ff0000;">Electronic</span>
  | tier ii description=A small glowstick filled with a clear, oily liquid, mixed with fluorescent dye. Snapping the stick causes a reaction to illuminate the surrounding area with a bright colour.
- | tier ii purpose=Use this Glowstick to grant an area light that slowly fades over time. Once the light has dulled, give it another shake to replenish some of the light.<br>Ghosts can leave behind fingerprints and footprints in certain situations, use your UV light to reveal these. Shining UV light on these will charge them up over a frew seconds. Once charged you can remove the UV light and still have visibility of the prints, perfect for taking a photo.
+ | tier ii purpose=Use this Glowstick to grant an area light that slowly fades over time. Once the light has dulled, give it another shake to replenish some of the light.<br>Ghosts can leave behind fingerprints and footprints in certain situations, use your UV light to reveal these. Shining UV light on these will charge them up over a few seconds. Once charged you can remove the UV light and still have visibility of the prints, perfect for taking a photo.
  | tier ii ability=<span style="color: #008000;">Duration (s): 60<br>UV Charge Time: 10<br>Area Light</span>
  | tier iii description=The UV Light Pro flashlight features nearly 80 individual bulbs, illuminating massive areas with light.
  | tier iii purpose=With a much wider output and brighter source, this flashlight will allow even faster charging and finding of UV fingerprints or footprints.
@@ -32,16 +32,16 @@ The '''UV light''' is a buyable starter item used to detect [[Ultraviolet]] evid
 ==Usage==
 The UV light can be enabled using the {{Control|toggle}} key while holding it. The UV light can be activated at the same time as a standard [[flashlight]], but any visible fingerprints or footprints may contrast poorly and be hard to see under their light. The UV light projects purple light and this light is weak relative to flashlights. The Tier I and III UV Lights will not work if [[Flashlight]]s are turned off in [[Difficulty#Custom|custom difficulty]] settings.
 
-[[Ghost]]s that give ultraviolet evidence can leave prints on certain surfaces doors, light switches, and windows. They may also leave prints on floors after stepping through [[salt]]. These prints become visible and green when a UV light is shone towards them.
+[[Ghost]]s that give ultraviolet evidence can leave prints on certain surfaces such as doors, light switches, and windows. They may also leave prints on floors after stepping through [[salt]]. These prints glow green under UV light. Fully charging a print takes 5 seconds with Tier I, 2.5 seconds with Tier II and 1.5 seconds with Tier III. The in-game description lists a charge time of 10 seconds for Tier II.
 
-The Tier I UV Light is a flashlight with a narrow spotlight. It counts as an [[Equipment#Electronic equipment|electronic equipment]]. So it will flicker rapidly near a manifesting ghost and will attract the ghost during a [[hunt]] when it is nearby.
+The Tier I UV Light is a flashlight with a narrow spotlight. As a piece of [[Equipment#Mechanics|electronic equipment]], it flickers near a manifesting ghost and can attract the ghost during a [[hunt]] if held while switched on.
 
-Tier II UV Light is a small glowstick. When activated, it glows brightly for 1 minute, then fades to half intensity over the next 10 seconds. After dimming, the glowstick can be shaken with {{Control|primary use}} to revitalize the light it produces.
+The Tier II UV Light is a small glowstick. It takes about 2 seconds to reach full brightness and stays bright for 1 minute. Over the next 10 seconds, the glowstick dims and its range decreases from 1.5 metres to 0.5 metres. The player can shake it with {{Control|primary use}} as soon as it starts to dim to revitalize the light it produces.
 
-The tier III UV Light is also a flashlight. However, it has a much wider spotlight and a lesser charge time than tier I. It also counts as an electronic equipment.
+The Tier III UV Light is also an electronic flashlight, with a wider beam and a shorter charge time than Tier I.
 
 ==Tips==
-*As of patch 0.9.0, UV prints must be illuminated by a UV light to take a successful photo.
+*A print can still be photographed after the UV light is removed, as long as it is still glowing.
 *Many regard the Tier II UV Light as superior to the Tier I and III versions, due to the fact that the player can simply throw the glowstick on the floor and it will continuously illuminate any prints nearby, and it is also not an electronic, allowing the player to use it as a light source during hunts without the ghost detecting it.
 
 ==History==

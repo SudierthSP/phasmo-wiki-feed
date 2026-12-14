@@ -1,7 +1,6 @@
 # Voice chat
-# revid 25394  2026-11-25T20:55:14Z  by Darkhooper
-# 备注: added voice commands section with info from dataminers
-# sha256 339c28300e11645a8c7d98cf9b22805ba364a04be3a879df3474350c3eb5e6e3  bytes 6828
+# revid 25794  2026-12-13T20:28:20Z  by Darkhooper
+# sha256 58020464b0fc7dd84c0e28139a916c342097bce1f2577951d4c96c7c61d82158  bytes 6804
 # 源: https://phasmophobia.fandom.com/api.php
 
 '''Voice chat''' is the primary mode of communication in ''Phasmophobia''.
@@ -35,7 +34,7 @@ Global chat can only be activated via push-to-talk. Global chat cannot be used b
 Using global chat within 9 metres of a ghost (2.5 metres for a Yokai) during a hunt will attract the ghost to the player, regardless of whether the player is speaking or not. Doing this will also cause a static noise to be played for all players instead of any microphone audio. One player using global chat will not attract the ghost to other players, regardless of if the speaker is inside or outside the investigation area.
 
 ==Voice recognition==
-Voice recognition is used for recognition of phrases said by the player to elicit reactions from the ghost. Players can change the voice recognition system that is used ("Voice" or "System Voice"), as well as the voice recognition language. While "Voice" supports all existing languages that are available on the game, "System Voice" only supports English, French, German, Japanese, Chinese, and Spanish. Both local and global chat work normally.
+Voice recognition is used for recognition of phrases said by the player to elicit reactions from the ghost. Players can change the voice recognition system that is used ("Voice" or "System Voice"), as well as the voice recognition language. On Windows 10 and 11, "Voice" supports 19 language options, 7 of which are also supported by "System Voice" (see [[Options#Game|Options]]). Both local and global chat work normally.
 
 When voice recognition is set up correctly, the player can use either local or global voice chat to communicate with the ghost using the [[Spirit Box]], the [[Ouija Board]], or the [[Monkey Paw]]. Voice recognition can be disabled entirely and replaced by a UI if the player switches to the "Text" mode.
 

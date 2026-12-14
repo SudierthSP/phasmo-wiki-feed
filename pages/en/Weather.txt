@@ -1,7 +1,7 @@
 # Weather
-# revid 24460  2026-08-17T00:43:18Z  by Darkhooper
-# 备注: lightning strike cooldown on Heavy Rain
-# sha256 cf542383ab3dac6fdc23e4ed69b47ff094c037d2b5937014b8d40f252f852333  bytes 6235
+# revid 25741  2026-12-13T16:46:30Z  by FutureApollo765
+# 备注: Clarify how a Blood Moon affects the passive sanity drain multiplier.
+# sha256 7a745f0b6ad570a679faacd24aba8ec49226243ac0f8e2c80f98b84c42769237  bytes 6238
 # 源: https://phasmophobia.fandom.com/api.php
 
 {{Quote
@@ -61,7 +61,7 @@ The map is covered in a thick mist, obscuring visibility. The fog dissipates ins
 
 ==Blood Moon==
 [[File:Blood Moon weather.png|400px|thumb|[[Sunny Meadows Mental Institution|Sunny Meadows]] with Blood Moon weather.]]
-This weather provides a red sky and a light rain. The [[ghost]] becomes 15% faster during [[hunt]]s, the passive [[sanity]] drain rate is increased by 100%, the [[Ghost Event|ghost event]] rate is increased, and the [[contract]] payout is increased by 10%.
+This weather provides a red sky and a light rain. The [[ghost]] becomes 15% faster during [[hunt]]s, the passive [[sanity]] drain multiplier is increased by 1, the [[Ghost Event|ghost event]] rate is increased, and the [[contract]] payout is increased by 10%.
 
 Changing the weather using a [[Monkey Paw]] will not remove the Blood Moon's gameplay effects but does remove the visual rain.
 

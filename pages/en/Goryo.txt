@@ -1,6 +1,7 @@
 # Goryo
-# revid 25436  2026-11-30T14:50:39Z  by Darkhooper
-# sha256 251f9b7c189cba3f5f3c3af475694b52b49314d4193eb24d03d0c7327f551865  bytes 7029
+# revid 25737  2026-12-13T16:44:17Z  by FutureApollo765
+# 备注: Fix the spelling of definitively.
+# sha256 e477aa38984788456a63547b6ef045099170760154ec2072c01005d0356ae542  bytes 7031
 # 源: https://phasmophobia.fandom.com/api.php
 
 {{Ghost
@@ -62,7 +63,7 @@ Ghost events only need the player to be ''somewhat'' near the ghost, and the gho
 
 If the player did not obtain D.O.T.S. Projector as one of the ghost's evidence types on reduced-evidence difficulties (1/2 evidence), then the Goryo can be safely ruled out.
 
-If the Monkey Paw is available, using the sanity wish can defitively identify the Goryo as it is the only ghost that will not change its favourite room through this wish.
+If the Monkey Paw is available, using the sanity wish can definitively identify the Goryo as it is the only ghost that will not change its favourite room through this wish.
 
 On a custom difficulty with 0 evidence and without the Monkey Paw, the Goryo can only be identified through its favourite room and roaming limitations. As these are not definitive indications (other ghosts can also not change favourite rooms/roam far), at best only an educated guess based on its movements can be made; Try waiting a while to see if the ghost changes favourite rooms at low sanity, or use motion sensors and salt to track how far it travels in one go. The ghost always hunting from the same room can also indicate a Goryo, especially if the custom difficulty has a high roaming frequency.
 

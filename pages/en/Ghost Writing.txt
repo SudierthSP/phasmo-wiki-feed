@@ -1,7 +1,7 @@
 # Ghost Writing
-# revid 24151  2026-07-21T09:53:28Z  by Darkhooper
-# 备注: correct link to Spirit Box Evidence page
-# sha256 f7fce6bcea041d41df2d51fdad2a2e83cbf159cc8f0089ba59dc8156cbccde69  bytes 4688
+# revid 25745  2026-12-13T16:47:18Z  by FutureApollo765
+# 备注: Correct the writing interval and the number of Tier II writing patterns.
+# sha256 f81e75927751928bb5c461952138ce407d033d266f7dec18b7ef8cc44861b799  bytes 4709
 # 源: https://phasmophobia.fandom.com/api.php
 
 {{Evidence_Infobox
@@ -10,15 +10,15 @@
 '''Ghost Writing''' is a piece of [[evidence]] used to determine which [[ghost]] is haunting a location. It can be obtained by using a [[Ghost Writing Book]] with an applicable ghost.
 
 ==Mechanics==
-If Ghost Writing is a piece of evidence, the ghost will try to write in an opened [[Ghost Writing Book]] every 45 to 90 seconds and the chance to succeed depends on the ghost writing book tier: 51%, 67%, 76% for tiers 1, 2, 3, respectively. The timer starts as soon as the equipment is loaded and is different for each book.
+If Ghost Writing is a piece of evidence, the ghost will try to write in an opened [[Ghost Writing Book]] at random intervals of 45 to 89 seconds and the chance to succeed depends on the ghost writing book tier: 51%, 67%, 76% for tiers 1, 2, 3, respectively. The timer starts as soon as the equipment is loaded and is different for each book.
 
 Ghost Writing cannot be given if the Ghost Writing Book is closed and/or the ghost is outside of its range. However, if the interaction succeeds, the book will rise and the pencil/pen will start to frantically scribble on the pages visually and audibly. An [[EMF]] Level 2 reading will also be created (33% chance of being an [[EMF Level 5]] reading instead if the ghost has EMF Level 5 as [[evidence]]).
 
-There are several different types of Ghost Writing that a ghost can put in the book, with the tier I and tier III books both having three, and the tier II book having six. Each has an equal chance of occurring and the type of writing does not narrow down the type of ghost any more than the fact that the ghost writes in the book at all. Each book may contain different types of writing.
+There are several different types of Ghost Writing that a ghost can put in the book, with the tier I and tier III books both having three, and the tier II book having seven. Each has an equal chance of occurring and the type of writing does not narrow down the type of ghost any more than the fact that the ghost writes in the book at all. Each book may contain different types of writing.
 
 ===Rewards===
 {{Main|Media}}
-Taking a photo of the Ghost Writing Book after it has been written in will yield a photo labelled as '''Ghost Writing''', and reward up to $7 and 7 XP, depending on the tier of the [[Photo Camera]] and whether there is a Unique stamp. A video and a sound labelled as '''Ghost Writing''', each awarding up to $12 and 12 XP, can also be recorded when the ghost is writing in the book.
+Taking a photo of the Ghost Writing Book after it has been written in will yield a photo labelled as '''Ghost Writing''', and reward up to $12 and 12 XP, depending on the tier of the [[Photo Camera]] and whether there is a Unique stamp. A video and a sound labelled as '''Ghost Writing''', each awarding up to $12 and 12 XP, can also be recorded when the ghost is writing in the book.
 
 ==Tips==
 *If a ghost throws a Ghost Writing Book, then it either does not have Ghost Writing as evidence, or is hiding it on reduced-evidence [[difficulty|difficulties]].

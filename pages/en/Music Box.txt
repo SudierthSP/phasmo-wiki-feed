@@ -1,7 +1,7 @@
 # Music Box
-# revid 25708  2026-12-11T16:09:49Z  by Darkhooper
-# 备注: images from reworked maps
-# sha256 cc801be95575c77186445dfb1360117efb3896d7fecbc66f24fcbe7f1ed80b5f  bytes 7999
+# revid 25775  2026-12-13T19:06:11Z  by FutureApollo765
+# 备注: Distinguish the event timer from time spent walking, clarify impacts and add the Yokai’s event range.
+# sha256 de065eda100845d2fb371ce7685d708c29e7eca3f7c9814e4270545e6365b4f1  bytes 8140
 # 源: https://phasmophobia.fandom.com/api.php
 
 {{Item_Template
@@ -22,13 +22,13 @@ When picked up, the music box will open (this does not mean it has been activate
 
 Once activated, if the ghost is within 20 metres (small maps), 30 metres (medium maps) or 40 metres (large maps) of the music box, it will sing along, broadcasting its current location while remaining invisible.
 
-If the music box is within 5 metres of the ghost, it will trigger a [[ghost event]] where the ghost manifests and begins to walk towards the box. The music box can be handheld or {{Control|placed}} on the floor, the latter being the only safe way to discard the box without triggering a cursed hunt before the ghost event. In all cases, the box will close once it stops playing.
+If the music box is within 5 metres of the ghost, it can trigger a [[ghost event]] where the ghost manifests and begins to walk towards the box. The music box can be handheld or {{Control|placed}} on the floor, the latter being the only safe way to discard the box without triggering a cursed hunt before the ghost event. In all cases, the box will close once it stops playing.
 
 ===Cursed hunt===
-While using the music box, a [[Hunt#Cursed_hunt|cursed hunt]] will be initiated if one of the following occurs:
+While using the music box, a [[Hunt#Cursed hunts|cursed hunt]] will be initiated if one of the following occurs:
 *The ghost's head<ref group="note">Each ghost model has the same "head" height, meaning the head of a crawling model is located where it would be if the ghost was standing.</ref> is within 1 metre of the box
-*The ghost walks during the box-triggered ghost event for more than 5 seconds
-*The box is thrown while the tune is playing
+*The ghost event lasts more than 5 seconds, even if the ghost is unable to move towards the box
+*The box hits a surface at a relative speed greater than 3.5 m/s after being dropped or thrown while the tune is playing
 *The player reaches or is already at 0% [[sanity]]
 
 By avoiding all of the above, it is possible to use the music box without causing any hunt:
@@ -46,7 +46,7 @@ If the music box is brought outside, the box will close. If the music is also pl
 
 ===Ghosts===
 *The [[Shade]] has a chance of appearing as a black shadow rather than in its full form while walking towards the box.
-*For the [[Yokai]], the cursed hunt initiated from the ghost reaching the box triggers if its head is within 0.5 metres of the box instead of 1 metre.
+*The [[Yokai]] must be within 2.5 metres of the music box to trigger the ghost event instead of 5 metres. It triggers a cursed hunt when its head is within 0.5 metres of the box instead of 1 metre.
 
 ===Rewards===
 {{Main|Media}}

@@ -1,6 +1,7 @@
 # Ouija Board
-# revid 24861  2026-09-18T07:04:10Z  by Darkhooper
-# sha256 1060991ca02cffb0cbe9c4ea150cda966f4d749cb04764a97700b249138005fa  bytes 12498
+# revid 25777  2026-12-13T19:07:59Z  by FutureApollo765
+# 备注: Clarify the 5 m proximity check, the 4 m answer threshold and saying goodbye at 0% sanity. Fix hunt links.
+# sha256 ae3b6e36bdde31fc71202f67328bcbd2c38a4b78be6b37848a77bb529e504fe8  bytes 12582
 # 源: https://phasmophobia.fandom.com/api.php
 
 {{Item Template
@@ -41,9 +42,9 @@ Whether a ghost is "shy" or not does not affect its ability to respond through t
 [[File:Broken Ouija Board.jpg|thumb|202x202px|A broken Ouija Board]]
 To deactivate the Ouija Board, any nearby player must say "Goodbye", which will make the planchette disappear. The Ouija Board can then be left alone safely. The Ouija Board will also deactivate automatically if the player holds the board and exits the investigation area.
 
-The Ouija board will burn and break apart, initiating a [[Hunt#Cursed hunt|cursed hunt]], if:
-*There is no player within 5 meters of a still-active board (leaving this range applies)
-*The player currently asking questions has less sanity than required to "pay" for the question
+The Ouija Board will burn and break apart, initiating a [[Hunt#Cursed hunts|cursed hunt]], if:
+*All living players are at least 5 metres from the active board when it checks their distance (roughly once per second)
+*The sanity cost of the question is greater than or equal to the player's remaining sanity. Saying "Goodbye" is still possible at 0% sanity.
 *The phrase "hide and seek" (or similar) is said (see [[#Questions|Questions]])
 If there are no players inside when the board breaks, it will not trigger a hunt, but will still extend the duration of later hunts.
 
@@ -95,7 +96,7 @@ Note that if a question does not get a response, it is not considered a valid qu
 |Yes
 |-
 |'''Proximity'''
-|Responds with "Yes" if the ghost is within 4 metres of the Ouija Board, otherwise "No".
+|Responds with "Yes" if the ghost is less than 4 metres from the Ouija Board, otherwise "No".
 |
 *"Are you here?"
 *"Are you close?"
@@ -268,7 +269,7 @@ Note that if a question does not get a response, it is not considered a valid qu
 |Polo
 |-
 |'''Hide and seek'''
-|The Ouija Board will initiate a countdown from 5 to 0, after which, the board breaks and the ghost begins a [[Hunt#Cursed hunt|cursed hunt]].<ref group="note">The Ouija Board will instantly break instead of doing a countdown if the player asking this question has no sanity left.</ref>
+|The Ouija Board will initiate a countdown from 5 to 0, after which, the board breaks and the ghost begins a [[Hunt#Cursed hunts|cursed hunt]].<ref group="note">The Ouija Board will instantly break instead of doing a countdown if the player asking this question has no sanity left.</ref>
 |
 *"Hide and seek"
 |''Counts down from 5 to 0''

@@ -1,6 +1,7 @@
 # Third-party tools
-# revid 25646  2026-12-10T09:11:58Z  by Jobus00
-# sha256 a23498f9e36a5f14b9c853cfe4cc06134b4cb7e5b4dc9b30ed2448dd730fc0b9  bytes 8036
+# revid 25792  2026-12-13T19:26:58Z  by SeverelyZero
+# 备注: Update to own, marked as up to date
+# sha256 809fa24aafff4561997a558e4f6060d8f94d5f0b4f4e03c63fdefe9680d169aa  bytes 8409
 # 源: https://phasmophobia.fandom.com/api.php
 
 This page provides a list of '''third-party tools''' you may use to aid your investigations in ''Phasmophobia''.
@@ -17,6 +18,41 @@ Note that this list mainly consists of external websites or programs that do not
 !Last update
 !Author
 |-
+|Unofficial Phasmophobia Cheat Sheet
+|Primary Evidence, Secondary Evidence, Ghost Information, 0 Evidence Guide, Weekly Challenge Mode, Blood Moon mode, Timer (Smudge, Cooldown, Hunt), Passive and Active Sanity Drain tool, Maps, Footsteps, Ghost Counter, Nightmare Mode, Insanity Mode, Sync, Phrases, Voice Control
+|Website (Mobile Friendly)
+|[https://tybayn.github.io/phasmo-cheat-sheet/ Website]<br>[https://discord.gg/afpvC7Bf7Y Discord]
+|[[0.21.0.1]]
+|Ty Bayn (Zero-Network), Fantismal (maps)
+|-
+|ZN-Desktop-Link
+|Software (hotkeys,overlay, in-game text chat)
+|Desktop App (In-game Overlay)
+|[https://tybayn.github.io/phasmo-cheat-sheet/ Website] (Download in bottom of Links tab)<br>[https://discord.gg/afpvC7Bf7Y Discord]
+|[[0.21.0.1]]
+|Ty Bayn (Zero-Network)
+|-
+|Difficulty Builder
+|Custom Difficulties, interactive, shared
+|Website
+|[https://zero-network.net/phasmo-cheat-sheet/difficulty-builder/ Website]<br>[https://discord.gg/afpvC7Bf7Y Discord]
+|[[0.21.0.1]]
+|Ty Bayn (Zero-Network)
+|-
+|Map Explorer
+|Maps, ranges, interactive, shared
+|Website (Mobile Friendly)
+|[https://zero-network.net/phasmo-cheat-sheet/map-explorer/ Website]<br>[https://discord.gg/afpvC7Bf7Y Discord]
+||[[0.21.0.1]]
+|Ty Bayn (Zero-Network), Fantismal (maps)
+|-
+|PhasWEB
+|Primary Evidence, Secondary Evidence, Ghost Information, Ghost Speed Calculator, Footstep Audio Previews, Hunt Blink Previews, Obake Shapeshift Simulation, Timer (Smudge, Hunt Cooldown), Nightmare Mode, Insanity Mode, 0 Sanity / 0 Evidence Mode, Multiplayer Sync
+|Website (mobile-friendly)
+|[https://phas-web.vercel.app/ Website]
+|[[0.21.0]]
+|QESleepy
+|-
 |PhasmoHelper
 |Primary Evidence, Secondary Evidence, Ghost Information, Phrases, Nightmare Mode
 |Website (mobile-friendly)
@@ -30,34 +66,6 @@ Note that this list mainly consists of external websites or programs that do not
 |[https://play.google.com/store/apps/details?id=com.TritiumGaming.phasmophobiaevidencepicker Google Play]<br>[https://discord.gg/C9XCCQY3dA Discord]
 |[[0.19.1.0]]
 |TritiumStudios
-|-
-|Unofficial Phasmophobia Cheat Sheet
-|Primary Evidence, Secondary Evidence, Ghost Information, 0 Evidence Guide, Weekly Challenge Mode, Blood Moon mode, Timer (Smudge, Cooldown, Hunt), Passive and Active Sanity Drain tool, Maps, Footsteps, Ghost Counter, Nightmare Mode, Insanity Mode, Sync, Phrases, Voice Control
-|Website (Mobile Friendly)
-|[https://tybayn.github.io/phasmo-cheat-sheet/ Website]<br>[https://discord.gg/afpvC7Bf7Y Discord]
-|[[0.19.0]]
-|Ty Bayn (Zero-Network), Fantismal (maps)
-|-
-|ZN-Desktop-Link
-|Software (hotkeys,overlay, in-game text chat)
-|Desktop App (In-game Overlay)
-|[https://tybayn.github.io/phasmo-cheat-sheet/ Website] (Download in bottom of Links tab)<br>[https://discord.gg/afpvC7Bf7Y Discord]
-|[[0.19.0]]
-|Ty Bayn (Zero-Network)
-|-
-|Difficulty Builder
-|Custom Difficulties, interactive, shared
-|Website
-|[https://zero-network.net/phasmo-cheat-sheet/difficulty-builder/ Website]<br>[https://discord.gg/afpvC7Bf7Y Discord]
-|[[0.19.0]]
-|Ty Bayn (Zero-Network)
-|-
-|Map Explorer
-|Maps, ranges, interactive, shared
-|Website (Mobile Friendly)
-|[https://zero-network.net/phasmo-cheat-sheet/map-explorer/ Website]<br>[https://discord.gg/afpvC7Bf7Y Discord]
-||[[0.19.0]]
-|Ty Bayn (Zero-Network), Fantismal (maps)
 |-
 |PhasmoSync
 |Primary Evidence, Secondary Evidence, Ghost Information, Timer (Smudge, Cooldown, Hunt), Interactive Maps, BPM Tracker, Contract Mode Multiplayer Sync, Forensic Markers.

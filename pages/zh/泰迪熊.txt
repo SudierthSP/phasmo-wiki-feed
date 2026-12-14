@@ -1,13 +1,16 @@
 # 泰迪熊
-# revid 2855  2023-03-18T04:46:27Z  by Skaijie
-# sha256 f5f0e7f59b930cad11cb0d478659ecc85e4c9a47d61cd4157e397f4053e82558  bytes 1031
+# revid 4402  2026-12-13T19:58:43Z  by FutureApollo765
+# 备注: 依英文站 Toy（r25773）说明泰迪熊移动时也可能转头，补充附身玩具录音奖励
+# sha256 6d608e9052b856e2dd6f72a7d34543c95f8fe256777d561bb230e945faa4d1e0  bytes 1334
 # 源: https://phasmophobia.fandom.com/zh/api.php
 
 [[File:Teddy_maple_yellowtent (1).png|thumb|right|upright=1.5|营地黄色帐篷里的泰迪熊。]]
 '''泰迪熊'''是一件鬼魂会与之互动的玩具。
 == 机制==
 [[File:Teddy Bear with head turned around Bleasdale Farmhouse.png|thumb|right|upright=1.5|头被鬼拧了180°的泰迪熊]]
-鬼与泰迪熊互动的方式：咯咯笑、投掷、传送泰迪熊或拧头。
+[[鬼魂]]可以投掷泰迪熊、将它传送到别处、让它咯咯笑，或将它的头转动 180 度。鬼魂移动或传送泰迪熊时，也可能在同一次[[互动]]中转动它的头。
+
+用[[录音机]]录下泰迪熊的笑声，可获得标为'''附身玩具'''的[[媒体|录音]]。奖励取决于录音机等级和录音是否为独特媒体，最高为 $7 和 7 XP。
 
 == 位置 ==
 [[File:Teddy Bears 4.png|thumb|right|upright=1.5|[[格拉夫顿农舍]]杂物间的所有4只泰迪熊]]

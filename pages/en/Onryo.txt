@@ -1,7 +1,7 @@
 # Onryo
-# revid 25266  2026-11-06T23:22:23Z  by Darkhooper
-# 备注: strengths and weaknesses in the Ghost template are in relation to what is written in the journal
-# sha256 1da07b93d28555559074147957760fab7bbf81594f71363c91a8ddcd332d8bbf  bytes 9589
+# revid 25786  2026-12-13T19:19:08Z  by FutureApollo765
+# 备注: Fix the idle state link to Ghost § Behaviour.
+# sha256 56a7dab893569c52fd28466d6867183afe617634b9194985b308c2b85411c1d0  bytes 9590
 # 源: https://phasmophobia.fandom.com/api.php
 
 {{Ghost
@@ -51,7 +51,7 @@ The Onryo's flame blowing frequency increases the more dead players there are:
 Contrary to the [[journal]]'s description, flames do not make the Onryo more likely to leave a room.<ref>https://youtu.be/orMdTJvdOVM?t=2288</ref>
 
 ===Ability===
-The Onryo checks a counter of flame blowouts each time it exits the [[Ghost#Behavior|idle state]].<ref group="note">There is a bug where the counter is reset to 0 if the host leaves the game.</ref> If the counter is greater than or equal to 3, and provided there is currently no hunt cooldown and no [[incense]]'s cleansing effect, the Onryo will use its ability, which resets the blowout counter to 0 before initiating a hunt regardless of current average [[sanity]]. This hunt can be blocked by the [[setup phase]] still being active, a [[crucifix]], or another flame.
+The Onryo checks a counter of flame blowouts each time it exits the [[Ghost#Behaviour|idle state]].<ref group="note">There is a bug where the counter is reset to 0 if the host leaves the game.</ref> If the counter is greater than or equal to 3, and provided there is currently no hunt cooldown and no [[incense]]'s cleansing effect, the Onryo will use its ability, which resets the blowout counter to 0 before initiating a hunt regardless of current average [[sanity]]. This hunt can be blocked by the [[setup phase]] still being active, a [[crucifix]], or another flame.
 *A flame preventing a hunt or blown out during a hunt will still increase the counter by 1.
 *If the counter reaches 3 during a hunt or an incense's cleansing effect, it will instantly reset to 0 and cancel the Onryo's ability.
 

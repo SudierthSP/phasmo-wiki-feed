@@ -1,6 +1,7 @@
 # Freezing Temperatures
-# revid 23468  2026-05-12T16:49:30Z  by Darkhooper
-# sha256 d125d7b9aac3d5a31c3e10b4699bb02418c71ccc54e31bced8665f5860b8b926  bytes 4513
+# revid 25725  2026-12-13T16:00:06Z  by FutureApollo765
+# 备注: Update the maximum reward for a Freezing Temperatures photo.
+# sha256 7ee198ad8b340f7a9424dfb0c4e697c68cf443410ba6e819047a65f5c3e371ee  bytes 4515
 # 源: https://phasmophobia.fandom.com/api.php
 
 {{Evidence_Infobox
@@ -17,7 +18,7 @@ Freezing Temperatures can only be confirmed if the [[thermometer]] reads a tempe
 
 ===Rewards===
 {{Main|Media}}
-Taking a photo of the thermometer while it is displaying a freezing temperature will yield a '''Freezing Temperatures''' photo, rewarding up to $7 and 7 XP, depending on the tier of the [[Photo Camera]].
+Taking a photo of the thermometer while it is displaying a freezing temperature will yield a '''Freezing Temperatures''' photo, rewarding up to $12 and 12 XP, depending on the tier of the [[Photo Camera]].
 
 ==Tips==
 ===Ghost location and temperatures===

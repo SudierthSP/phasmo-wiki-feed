@@ -1,7 +1,7 @@
 # Motion Sensor
-# revid 21588  2025-08-08T20:24:13Z  by Darkhooper
-# 备注: replaced airball by mist form
-# sha256 4c33e44c34e67387ac982b80a7f4d622cf640ce34a829a0eb6929f2cf3df842a  bytes 6550
+# revid 25743  2026-12-13T16:46:52Z  by FutureApollo765
+# 备注: Remove mist form from the trigger list per 0.13.0 and describe the Tier I and II beams.
+# sha256 693c8109a45d52a1abe4c788fc4bf7d1d73845b64f382392d6ef252d43f5dec0  bytes 6459
 # 源: https://phasmophobia.fandom.com/api.php
 
 {{Equipment Template
@@ -32,12 +32,12 @@
 A motion sensor can used by {{Control|placing}} it. After being placed, it can be turned off by {{Control|interacting}} with it.
 
 ===Tier I===
-The Tier I Motion Sensor can either be placed on the wall or on the floor. When placed, the sensor will emit a red laser beam, indicating its effective detection distance. If it is placed on a wall, it will also display on the [[Site Map]] in the [[truck]] as a red bar.
+The Tier I Motion Sensor can either be placed on the wall or on the floor. When placed, the sensor will emit a red laser beam up to 1.5 metres long. If it is placed on a wall, it will also display on the [[Site Map]] in the [[truck]] as a red bar.
 
-When a [[player]] (even if they are dead and spectating), the ghost, the [[Ghost Event#Mist Form|mist form]], or an object passes through its laser beam, the motion sensor will emit a bright light for 2 seconds. The bar on the site map will also turn green for 6 seconds, and an audible beep will play from the monitor. Motion sensors that are not displayed will still play the beep.
+When a [[player]] (even if they are dead and spectating), the ghost, or an object passes through its laser beam, the motion sensor will emit a bright light for 2 seconds. The bar on the site map will also turn green for 6 seconds, and an audible beep will play from the monitor. Motion sensors that are not displayed will still play the beep.
 
 ===Tier II===
-The Tier II Motion Sensor is similar to the Tier I Motion Sensor and adds a conical mode which can be switched to by {{Control|interacting}} with it. The conical mode allows the sensor to have a second laser beam that can help players track the ghost's movement more accurately, as its lights will be emitted from left to right, or from right to left, depending on the direction of the movement. Additionally, the Tier II Motion Sensor will directly emit an audible beep when it detects movement.
+The Tier II Motion Sensor is similar to the Tier I Motion Sensor and adds a conical mode which can be switched to by {{Control|interacting}} with it. In either mode, each beam extends up to 1.5 metres. In conical mode, the two beams form an angle of approximately 45°. The lights flash from left to right or from right to left, depending on the direction of movement. Additionally, the Tier II Motion Sensor will directly emit an audible beep when it detects movement.
 
 ===Tier III===
 The Tier III Motion Sensor can only be placed on the floor and has a 1.5-metre spherical range that is displayed as a red circle on the site map in the truck. When the ghost enters this range, the sensor will quickly rotate to the location it detected the ghost, and will emit a small light and an audible beep. On the site map, the red circle will turn green for 6 seconds. When the ghost exits the range, the sensor will only rotate to the location it detected the ghost and emit a light, without beeping.

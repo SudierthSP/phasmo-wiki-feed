@@ -1,7 +1,7 @@
 # 证据
-# revid 4176  2026-07-08T08:20:51Z  by Fanta1109
-# 备注: /* 媒体证据 */
-# sha256 65376d2b24ce08a2b7b9d60aa722832e90ffcbe823272ea4db2c1136aefe88c9  bytes 13238
+# revid 4417  2026-12-13T20:17:23Z  by FutureApollo765
+# 备注: 依英文站 Evidence（r25451）及 The Mimic（r25788）补入界灵，修复图标链接，区分必留证据、额外灵球和媒体线索
+# sha256 1c73bd2c33b301f1ff691b3c924bf90f6fc9a31c0eb9366696fac014a4f88399  bytes 13890
 # 源: https://phasmophobia.fandom.com/zh/api.php
 
 '''证据'''用于探明鬼魂类型。每种鬼都有3个证据。玩家可以使用[[手册]]记录获得的证据并推断出鬼魂类型。
@@ -110,29 +110,31 @@
 |-
 | style="text-align:left;" |[[奥班博]]|| || || || ||[[File:Fingerprints_3.png|24x24px|link=紫外线]]||[[File:ClosedBook_Render.png|24x24px|link=鬼魂笔迹]]||[[File:DOTS_projector_sprite.webp|24x24px|link=点阵投影仪]]
 |-
-| style="text-align:left;" |[[加鲁]]||[[File:EMFReader_Render.png|24x24px|link=EMF5级]]|| ||[[File:SpiritBox_Render.png|24x24px|link=通灵盒]]|| ||[[File:Fingerprints_3.png|24x24px|link=紫外线]]|| ||
+| style="text-align:left;" |[[加鲁]]||[[File:EMFReader_Render.png|24x24px|link=EMF 5级]]|| ||[[File:SpiritBox_Render.png|24x24px|link=通灵盒]]|| ||[[File:Fingerprints_3.png|24x24px|link=紫外线]]|| ||
 |-
-| style="text-align:left;" |[[达魇]]||[[File:EMFReader_Render.png|24x24px|link=EMF5级]]||[[File:GhostOrb_Sprite.png|24x24px|link=Ghost Orb]]||[[File:SpiritBox_Render.png|24x24px|link=通灵盒]]|| || || ||
+| style="text-align:left;" |[[达魇]]||[[File:EMFReader_Render.png|24x24px|link=EMF 5级]]||[[File:GhostOrb_Sprite.png|24x24px|link=灵球]]||[[File:SpiritBox_Render.png|24x24px|link=通灵盒]]|| || || ||
 |-
 | style="text-align:left;" |[[阿斯旺]]|| || || ||[[File:Thermometer_Render.png|24x24px|link=刺骨寒温]]|| ||[[File:ClosedBook_Render.png|24x24px|link=鬼魂笔迹]]||[[File:DOTS_projector_sprite.webp|24x24px|link=点阵投影仪]]
 |-
 | style="text-align:left;" |[[盲灵]]|| ||[[File:GhostOrb_Sprite.png|24x24px|link=灵球]]||[[File:SpiritBox_Render.png|24x24px|link=通灵盒]]|| ||[[File:Fingerprints_3.png|24x24px|link=紫外线]]|| ||
+|-
+| style="text-align:left;" |[[界灵|界灵/擾物靈]]||[[File:EMFReader_Render.png|24x24px|link=EMF 5级]]|| || || || || [[File:ClosedBook_Render.png|24x24px|link=鬼魂笔迹]]||[[File:DOTS_projector_sprite.webp|24x24px|link=点阵投影仪]]
 |}
 
-有些鬼魂在噩梦难度是必有某些证据：
-*'''雾影：'''[[通灵盒]] 
-*'''御灵：'''[[点阵投影仪]]
-*'''寒魔：'''[[刺骨寒温]]
-*'''魔洛伊：'''[[通灵盒]]
-*'''幻妖：'''[[紫外线]]
-*'''拟魂：'''[[灵球]]
+当[[难度]]设为提供 1 或 2 项证据时，下列鬼魂一定会保留对应的证据。
+* [[雾影]]和[[魔洛伊]]必定保留[[通灵盒证据|通灵盒]]。
+* [[御灵]]必定保留[[点阵投影仪]]。
+* [[寒魔]]必定保留[[刺骨寒温]]。
+* [[幻妖]]必定保留[[紫外线]]。
+
+提供 0 项证据时，上述规则不适用。[[拟魂]]的灵球是额外的表现，即使设置为 0 项证据也会出现。它的三项常规证据都可能被隐藏。
 
 == 媒体证据 ==
 ''主条目：[[媒体]]''
 
 在游戏中可以使用[[相机]]、[[摄像机]]或[[录音机]]来采集媒体证据。
 
-一些特殊媒体证据可以直接唯一确定鬼魂的类型：
+以下媒体能提供辨别鬼魂的线索。[[拟魂]]也能模仿部分表现，例如在本局保留紫外线时留下幻妖的特殊指纹，或在保留通灵盒时发出雾影的呼吸声。它不能模仿御灵的点阵影像。
 * 御靈攝像機中的[[点阵投影仪]]證據([[御灵#能力|御灵能力]])
 * 幻妖指纹的照片证据([[幻妖#能力|幻妖能力]])
 * 幻妖变形的视频证据([[幻妖#獵殺|幻妖獵殺]])

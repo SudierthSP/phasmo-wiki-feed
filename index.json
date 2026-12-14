@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-12T08:31:48.082Z",
+  "generated": "2026-12-14T04:44:54.831Z",
   "counts": {
     "en": 326,
     "zh": 290
@@ -16,8 +16,8 @@
       {
         "t": "Crucifix",
         "f": "pages/en/Crucifix.txt",
-        "b": 7966,
-        "r": 25121,
+        "b": 7861,
+        "r": 25726,
         "x": "{{Equipment Template | tier i img=Crucifix090_T1.png | tier ii img=Crucifix090_T2.png | tier iii img=Crucifix090_T3.png | price=$30 | maxamount=2 | uses=Depends | starter=No | tier i level=7 | tier ii level=34 | tier iii"
       },
       {
@@ -44,8 +44,8 @@
       {
         "t": "Freezing Temperatures",
         "f": "pages/en/Freezing Temperatures.txt",
-        "b": 4722,
-        "r": 23468,
+        "b": 4800,
+        "r": 25725,
         "x": "{{Evidence_Infobox |detected_by=[[File:Thermometer_Render.png|24x24px|link=Thermometer]] [[Thermometer]] |image1=Thermometer_Render.png }}{{Quote|speaker=The Journal|quote=All ghosts make rooms cold, however, some have b"
       },
       {
@@ -72,8 +72,8 @@
       {
         "t": "EMF Reader",
         "f": "pages/en/EMF Reader.txt",
-        "b": 7832,
-        "r": 21385,
+        "b": 7871,
+        "r": 25785,
         "x": "{{Equipment Template | tier i img=EMF090_T1.png | tier ii img=EMF090_T2.png | tier iii img=EMF090_T3.png | price=$45 | maxamount=2 | uses= | starter=Yes | tier i level= | tier ii level=18 | tier iii level=46 | tier i des"
       },
       {
@@ -86,15 +86,15 @@
       {
         "t": "Ultraviolet",
         "f": "pages/en/Ultraviolet.txt",
-        "b": 9281,
-        "r": 25315,
+        "b": 9573,
+        "r": 25781,
         "x": "{{Evidence_Infobox |image1=Fingerprints_3.png |detected_by=[[File:UVLight_Render.png|24x24px|link=UV Light]] [[UV Light]] }} {{Quote|speaker=The Journal|quote=Some Ghosts have been known to leave fingerprints on objects "
       },
       {
         "t": "Ouija Board",
         "f": "pages/en/Ouija Board.txt",
-        "b": 12698,
-        "r": 24861,
+        "b": 12904,
+        "r": 25777,
         "x": "{{Item Template | img= Ouija Board New.png | imgcaption = | price = | maxamount = 1 | uses = Reusable | starter = | level = | description = The ghost can be asked questions to get definitive information at the cost of pl"
       },
       {
@@ -135,15 +135,15 @@
       {
         "t": "Ghost Writing",
         "f": "pages/en/Ghost Writing.txt",
-        "b": 4940,
-        "r": 24151,
+        "b": 4998,
+        "r": 25745,
         "x": "{{Evidence_Infobox |image1=OpenBook_Patterns.gif|detected_by=[[Ghost Writing Book]] }}{{Quote|speaker=The Journal|quote=Some Ghosts are able to write inside of books if given the proper tools to do so.}} '''Ghost Writing"
       },
       {
         "t": "Ghost",
         "f": "pages/en/Ghost.txt",
-        "b": 25592,
-        "r": 25714,
+        "b": 25617,
+        "r": 25770,
         "x": "[[File:2.png|alt=|right|310x310px]] '''Ghosts''' are the main focus of ''Phasmophobia''. Each ghost has a set of unique characteristics, including personal identifiers, abilities, and [[evidence]]s. Players must investig"
       },
       {
@@ -177,8 +177,8 @@
       {
         "t": "Motion Sensor",
         "f": "pages/en/Motion Sensor.txt",
-        "b": 6791,
-        "r": 21588,
+        "b": 6763,
+        "r": 25743,
         "x": "{{Equipment Template | tier i img=MotionSensor090_T1.png | tier ii img=MotionSensor090_T2.png | tier iii img=MotionSensor090_T3.png | price=$100 | maxamount=4 | uses=Reusable | starter=No | tier i level=3 | tier ii level"
       },
       {
@@ -191,15 +191,15 @@
       {
         "t": "Objectives",
         "f": "pages/en/Objectives.txt",
-        "b": 9987,
-        "r": 25392,
+        "b": 10016,
+        "r": 25738,
         "x": "Players are assigned (optional) '''objectives''' during their investigations. Each [[contract]] has 4 objectives, one of which is always \"Find the correct ghost type\", and the other three are randomly chosen. Objectives "
       },
       {
         "t": "Daily and Weekly Tasks",
         "f": "pages/en/Daily and Weekly Tasks.txt",
-        "b": 5765,
-        "r": 25306,
+        "b": 5841,
+        "r": 25734,
         "x": "[[File:Tasks 0.8.1.png|300px|thumb|right|An example of the tasks that can be completed.]] '''Daily Tasks''' and '''Weekly Tasks''' are additional goals that provide bonus income when completed. Most tasks on a given day "
       },
       {
@@ -212,8 +212,8 @@
       {
         "t": "UV Light",
         "f": "pages/en/UV Light.txt",
-        "b": 4884,
-        "r": 21391,
+        "b": 5074,
+        "r": 25799,
         "x": "{{Equipment Template | tier i img=UV090_T2.png | tier ii img=UV090_T1.png | tier iii img=UV090_T3.png | price=$35 | maxamount=2 | uses= | starter=Yes | tier i level= | tier ii level=18 | tier iii level=46 | tier i descri"
       },
       {
@@ -247,8 +247,8 @@
       {
         "t": "Yurei",
         "f": "pages/en/Yurei.txt",
-        "b": 9084,
-        "r": 25411,
+        "b": 9123,
+        "r": 25800,
         "x": "{{Ghost |image1=Yurei Discovered.jpg |abiliti(es)=*May randomly shut a door and deduct nearby players' sanity |weakness(es)=*Will be temporarily confined to its room after smudging |Evidence1=[[File:DOTS_projector_sprite"
       },
       {
@@ -268,8 +268,8 @@
       {
         "t": "Fuse Box",
         "f": "pages/en/Fuse Box.txt",
-        "b": 5582,
-        "r": 25119,
+        "b": 5359,
+        "r": 25797,
         "x": "{{Item Template |img=Fusebox 0.7 small.png |imgcaption=A fuse box in the garage of [[42 Edgefield Road]]. }}The '''fuse box''', '''breaker''', or '''generator''' is found on [[map]]s and may be turned on or off to power "
       },
       {
@@ -310,15 +310,15 @@
       {
         "t": "Firelight",
         "f": "pages/en/Firelight.txt",
-        "b": 9040,
-        "r": 25404,
+        "b": 9150,
+        "r": 25766,
         "x": "{{Equipment Template | tier i img=FireLight090_T1.png | tier ii img=FireLight090_T2.png | tier iii img=FireLight090_T3.png | price=$15 | maxamount=4 | uses= | starter=No | tier i level=12 | tier ii level=37 | tier iii le"
       },
       {
         "t": "Sound Sensor",
         "f": "pages/en/Sound Sensor.txt",
-        "b": 6167,
-        "r": 25715,
+        "b": 6164,
+        "r": 25757,
         "x": "{{Equipment Template | tier i img=SoundSensor090_T1.png | tier ii img=SoundSensor090_T2.png | tier iii img=SoundSensor090_T3.png | price=$80 | maxamount=4 | uses=Reusable | starter=No | tier i level=10 | tier ii level=32"
       },
       {
@@ -345,8 +345,8 @@
       {
         "t": "Sanity Medication",
         "f": "pages/en/Sanity Medication.txt",
-        "b": 8303,
-        "r": 25193,
+        "b": 8402,
+        "r": 25756,
         "x": "{{Equipment Template | tier i img=Med090_T1.png | tier ii img=Med090_T2.png | tier iii img=Med090_T3.png | price=$20 | maxamount=4 | uses=1 | starter=No | tier i level=14 | tier ii level=39 | tier iii level=75 | tier i d"
       },
       {
@@ -359,22 +359,22 @@
       {
         "t": "Ghost Writing Book",
         "f": "pages/en/Ghost Writing Book.txt",
-        "b": 5682,
-        "r": 23234,
+        "b": 5725,
+        "r": 25744,
         "x": "{{Equipment Template | tier i img=WritingBook090_T1.png | tier ii img=WritingBook090_T2.png | tier iii img=WritingBook090_T3.png | price=$40 | maxamount=2 | uses=1 | starter=Yes | tier i level= | tier ii level=23 | tier "
       },
       {
         "t": "Setup Phase",
         "f": "pages/en/Setup Phase.txt",
-        "b": 2407,
-        "r": 25009,
-        "x": "The '''setup phase''' is the starting phase of a game. During this phase, players can explore the location, collect and set up [[equipment|equipments]], and locate the [[ghost]] before it can initiate a [[hunt]]. == Mech"
+        "b": 2607,
+        "r": 25768,
+        "x": "The '''setup phase''' is the starting phase of a game. During this phase, players can explore the location, collect and set up [[equipment]], and locate the [[ghost]] before it can initiate a [[hunt]]. ==Mechanics== The "
       },
       {
         "t": "Dirty Water",
         "f": "pages/en/Dirty Water.txt",
-        "b": 2895,
-        "r": 24245,
+        "b": 2903,
+        "r": 25729,
         "x": "{{Item_Template |img=Dirty water 0.6.1.2.png |imgcaption=A bathroom sink filled with dirty water |description= }}'''Dirty water''' is murky brown water that appears in [[sink]]s, triggered by a [[ghost]]. This can be use"
       },
       {
@@ -443,8 +443,8 @@
       {
         "t": "Difficulty",
         "f": "pages/en/Difficulty.txt",
-        "b": 13942,
-        "r": 25208,
+        "b": 13949,
+        "r": 25787,
         "x": "[[File:Difficulty Selection.png|thumb|300x300px|The contract difficulty selection screen]]'''Difficulties''' in ''Phasmophobia'' adjust the player experience according to their skill. There are five main '''difficulties'"
       },
       {
@@ -464,22 +464,22 @@
       {
         "t": "Sanity",
         "f": "pages/en/Sanity.txt",
-        "b": 9200,
-        "r": 25196,
+        "b": 9450,
+        "r": 25767,
         "x": "'''Sanity''' is a value which determines a number of things during gameplay. Sanity usually begins at 100% at the start of a game and decreases as the game progresses. The lower the average sanity, the more likely a ghos"
       },
       {
         "t": "Ghost Event",
         "f": "pages/en/Ghost Event.txt",
-        "b": 10920,
-        "r": 25452,
+        "b": 10942,
+        "r": 25776,
         "x": "A '''ghost event''' is a manifestation of the [[ghost]] in the mortal world other than a [[hunt]] and which does not directly interact with the environment (unlike an [[interaction]]). Ghost events vary from full on phys"
       },
       {
         "t": "Player",
         "f": "pages/en/Player.txt",
-        "b": 7525,
-        "r": 25695,
+        "b": 7549,
+        "r": 25749,
         "x": "The '''player''' is the main character being controlled in ''Phasmophobia''. ==Carrying items== Non-VR players can carry up to 4 pieces of [[equipment]], including one special slot for [[Igniter|igniters]].<!-- Verify: V"
       },
       {
@@ -534,15 +534,15 @@
       {
         "t": "Interaction",
         "f": "pages/en/Interaction.txt",
-        "b": 3072,
-        "r": 24462,
+        "b": 3153,
+        "r": 25750,
         "x": "An '''interaction''' is a core mechanic in ''Phasmophobia''. It is an occurrence of the [[ghost]] affecting its environment and items within it, and is one of the key parts of [[Activity|ghost activity]]. Although not [["
       },
       {
         "t": "Dead Body",
         "f": "pages/en/Dead Body.txt",
-        "b": 1614,
-        "r": 24246,
+        "b": 1618,
+        "r": 25727,
         "x": "[[ru:Труп]] [[File:DeadBodyPrison.png|300px|thumb|A dead body in Admin Hallway on Prison]] A '''dead body''' is the corpse of a player that was [[death|killed]] by the [[ghost]] during a [[hunt]], drew ''The Hanged Man''"
       },
       {
@@ -569,9 +569,9 @@
       {
         "t": "Basketball",
         "f": "pages/en/Basketball.txt",
-        "b": 1449,
-        "r": 24004,
-        "x": "[[File:Minigame basketball.png|right|200px]] '''Basketball''' is a minigame in the [[lobby]]. Two balls and a basket are provided on the second floor behind the spawn area, along with an LCD scoreboard starting at zero. "
+        "b": 1528,
+        "r": 25742,
+        "x": "[[File:Minigame basketball.png|right|200px]] '''Basketball''' is a minigame in the [[lobby]]. Two balls and a basket are provided on the second floor behind the spawn area, along with an LCD scoreboard. The scoreboard di"
       },
       {
         "t": "Contract",
@@ -604,8 +604,8 @@
       {
         "t": "Money",
         "f": "pages/en/Money.txt",
-        "b": 5760,
-        "r": 25721,
+        "b": 5729,
+        "r": 25796,
         "x": "'''Money''' in ''Phasmophobia'' is used to purchase [[equipment]] to bring on investigations or [[cosmetics]]. ==Mechanics== Each [[player]] starts off with $0, and can earn money through finishing [[contract]]s, complet"
       },
       {
@@ -618,8 +618,8 @@
       {
         "t": "Glitches",
         "f": "pages/en/Glitches.txt",
-        "b": 9896,
-        "r": 24292,
+        "b": 9888,
+        "r": 25739,
         "x": "<big>'''This page is not an official list of bugs.'''</big> <blockquote>This Wiki is not moderated by, nor affiliated with, the official ''Phasmophobia'' developers or its volunteer staff in the official ''Discord'' serv"
       },
       {
@@ -660,8 +660,8 @@
       {
         "t": "Yokai",
         "f": "pages/en/Yokai.txt",
-        "b": 7068,
-        "r": 25281,
+        "b": 6772,
+        "r": 25755,
         "x": "{{Ghost |image1=Yokai Discovered.jpg |strength=*Talking near it will temporarily increase the hunting threshold and interaction rate |weakness(es)=*When hunting, it can only hear voices and detect electronics within a sh"
       },
       {
@@ -688,15 +688,15 @@
       {
         "t": "Goryo",
         "f": "pages/en/Goryo.txt",
-        "b": 7222,
-        "r": 25436,
+        "b": 7273,
+        "r": 25737,
         "x": "{{Ghost |image1=Goryo Discovered.jpg |strength=*Shows itself in [[D.O.T.S. Projector (Evidence)|D.O.T.S.]] only on [[Video Camera|video cameras]] and when no players are nearby |weakness(es)=*Less likely to roam *Cannot "
       },
       {
         "t": "Myling",
         "f": "pages/en/Myling.txt",
-        "b": 6726,
-        "r": 25438,
+        "b": 6985,
+        "r": 25790,
         "x": "{{Ghost |image1=Myling Discovered.jpg |strength=*Has quieter footsteps and vocalizations during hunts when far away |abiliti(es)= |weakness(es)=*Produces paranormal sounds more often |Evidence1=[[File:EMFReader_Render.pn"
       },
       {
@@ -709,15 +709,15 @@
       {
         "t": "Toy",
         "f": "pages/en/Toy.txt",
-        "b": 3168,
-        "r": 25640,
+        "b": 3383,
+        "r": 25773,
         "x": "'''Toys''' are props which the [[ghost]] can interact with. ==Mechanics== [[File:Teddy Bear.png|right|120x120px|thumb|A Teddy bear in [[Sunny Meadows Mental Institution|Sunny Meadows]].]] ;Teddy bears When a ghost [[Inte"
       },
       {
         "t": "Spirit Box (Evidence)",
         "f": "pages/en/Spirit Box (Evidence).txt",
-        "b": 10532,
-        "r": 25117,
+        "b": 10492,
+        "r": 25765,
         "x": "{{Evidence_Infobox |detected_by=[[File:SpiritBox_Render.png|24x24px|link=Spirit Box]] [[Spirit Box]] |title1=Spirit Box |image1=SpiritBox_Ghost.png |caption1=The icon shown on a Tier 2 [[Spirit Box]] during a Ghost respo"
       },
       {
@@ -751,15 +751,15 @@
       {
         "t": "Guides/Surviving a hunt",
         "f": "pages/en/Guides_Surviving a hunt.txt",
-        "b": 19672,
-        "r": 24261,
+        "b": 19679,
+        "r": 25740,
         "x": "This [[Guides|guide]] demonstrates how to '''survive a ghost's hunting phase''' in ''Phasmophobia'', as well as necessary information to do so. During regular gameplay, and not taking into account the use of certain [[cu"
       },
       {
         "t": "Guides/Identifying ghosts",
         "f": "pages/en/Guides_Identifying ghosts.txt",
-        "b": 16470,
-        "r": 25668,
+        "b": 16667,
+        "r": 25798,
         "x": "This guide will teach you how to identify ghosts in ''Phasmophobia''.<!--thoughts on grouping by behaviour instead of (or in addition to) ghost? also todo: add images--> ==Using evidences== The standard way of identifyin"
       },
       {
@@ -779,15 +779,15 @@
       {
         "t": "Onryo",
         "f": "pages/en/Onryo.txt",
-        "b": 9889,
-        "r": 25266,
+        "b": 9845,
+        "r": 25786,
         "x": "{{Ghost |image1=Onryo Discovered.jpg |strength= *Can sometimes hunt at any sanity after blowing out a flame *Blows out fiery objects (candles, campfire) more often with more dead people |weakness(es)= *Presence of flames"
       },
       {
         "t": "The Twins",
         "f": "pages/en/The Twins.txt",
-        "b": 8836,
-        "r": 25279,
+        "b": 8889,
+        "r": 25769,
         "x": "{{Ghost |image1=The Twins Discovered.jpg |strength=*Can hunt from a different place than expected |abiliti(es)=*Differing speeds depending on which twin hunts |weakness(es)=*Can interact with the environment simultaneous"
       },
       {
@@ -814,8 +814,8 @@
       {
         "t": "Weather",
         "f": "pages/en/Weather.txt",
-        "b": 6480,
-        "r": 24460,
+        "b": 6518,
+        "r": 25741,
         "x": "{{Quote |Each time you start a contract, the location will have different weather, adding new layers of gameplay and making each contract feel unique. Change in temperature will make finding the ghost's location more dif"
       },
       {
@@ -828,8 +828,8 @@
       {
         "t": "Sound Monitor",
         "f": "pages/en/Sound Monitor.txt",
-        "b": 1584,
-        "r": 23414,
+        "b": 1797,
+        "r": 25758,
         "x": "<!--TODO: replace image with new display-->[[File:Sound monitor 0.6.png|alt=A Sound Sensor picking up noise from the utility room of Tanglewood Street House.|thumb|The monitor showing sound picked up by a sound sensor pl"
       },
       {
@@ -849,8 +849,8 @@
       {
         "t": "Guides/Locating the ghost",
         "f": "pages/en/Guides_Locating the ghost.txt",
-        "b": 21261,
-        "r": 25679,
+        "b": 20900,
+        "r": 25779,
         "x": "This [[Guides|guide]] will teach you how to '''locate the ghost''' in ''Phasmophobia''. Depending on the [[ghost]] type, the difficulty level as well as direct player activity determining where the ghost currently is on "
       },
       {
@@ -961,15 +961,15 @@
       {
         "t": "Third-party tools",
         "f": "pages/en/Third-party tools.txt",
-        "b": 8238,
-        "r": 25646,
+        "b": 8662,
+        "r": 25792,
         "x": "This page provides a list of '''third-party tools''' you may use to aid your investigations in ''Phasmophobia''. Note that this list mainly consists of external websites or programs that do not modify the game files. Mod"
       },
       {
         "t": "Experience",
         "f": "pages/en/Experience.txt",
-        "b": 9720,
-        "r": 25720,
+        "b": 9751,
+        "r": 25795,
         "x": "'''Experience''' (or '''XP''') in ''Phasmophobia'' is used to unlock various [[equipment]] and [[difficulty|difficulties]]. ==Mechanics== Each player starts off at level 1 with 0 XP, and earns XP through finishing [[cont"
       },
       {
@@ -982,8 +982,8 @@
       {
         "t": "The Mimic",
         "f": "pages/en/The Mimic.txt",
-        "b": 9509,
-        "r": 25274,
+        "b": 9689,
+        "r": 25788,
         "x": "{{Ghost |image1=The Mimic Discovered.jpg |strength= *Mimics other ghost types one after another for brief periods of time |weakness(es)= *Will always produce false [[Ghost Orb]]s |Evidence1=[[File:Thermometer_Render.png|"
       },
       {
@@ -1003,15 +1003,15 @@
       {
         "t": "Music Box",
         "f": "pages/en/Music Box.txt",
-        "b": 8232,
-        "r": 25708,
+        "b": 8456,
+        "r": 25775,
         "x": "{{Item_Template |img=Music box display.jpg |imgcaption= |maxamount=1 |uses=1 |description= }}{{Quote|speaker=Objective Board|quote=A music box, the song is nice, but creepy.}} The '''music box''' is a [[Cursed Possession"
       },
       {
         "t": "Haunted Mirror",
         "f": "pages/en/Haunted Mirror.txt",
-        "b": 3621,
-        "r": 25050,
+        "b": 3802,
+        "r": 25778,
         "x": "{{Item_Template |img=Cursed Mirror.jpg |imgcaption= |uses= |description= }}{{Quote|speaker=Objective Board|quote=This mirror made me feel...weird.}} The '''Haunted Mirror''' is a [[Cursed Possession|cursed possession]] t"
       },
       {
@@ -1080,8 +1080,8 @@
       {
         "t": "Voice chat",
         "f": "pages/en/Voice chat.txt",
-        "b": 7091,
-        "r": 25394,
+        "b": 7002,
+        "r": 25794,
         "x": "'''Voice chat''' is the primary mode of communication in ''Phasmophobia''. ==Player chat== Voice chat is used to communicate between players. ''Phasmophobia'' uses the Vivox voice chat system. [[Death|Dead]] players can "
       },
       {
@@ -1199,8 +1199,8 @@
       {
         "t": "Deogen",
         "f": "pages/en/Deogen.txt",
-        "b": 10062,
-        "r": 25254,
+        "b": 10232,
+        "r": 25754,
         "x": "{{Ghost |image1=Deogen Discovered.jpg |strength= *Always knows where players are during a hunt *Moves at a high speed with no player nearby |abiliti(es)=*Can produce a unique response through the [[Spirit Box]] |weakness"
       },
       {
@@ -1213,8 +1213,8 @@
       {
         "t": "Thaye",
         "f": "pages/en/Thaye.txt",
-        "b": 8377,
-        "r": 25705,
+        "b": 8388,
+        "r": 25771,
         "x": "{{Ghost |image1=Thaye Discovered.jpg |strength= *Very active at the beginning of a contract *Hunts at a higher sanity threshold when young |weakness(es)= *The more time players spend near it, the quieter and slower it be"
       },
       {
@@ -1269,8 +1269,8 @@
       {
         "t": "Door",
         "f": "pages/en/Door.txt",
-        "b": 6930,
-        "r": 25701,
+        "b": 7059,
+        "r": 25784,
         "x": "'''Doors''' are map elements that play an important role in ''Phasmophobia''. They are crucial to the game's mechanics and provide help during investigations. ==Types of doors== All [[map]]s contain doors of some sort. T"
       },
       {
@@ -1283,8 +1283,8 @@
       {
         "t": "Options",
         "f": "pages/en/Options.txt",
-        "b": 7272,
-        "r": 25353,
+        "b": 7559,
+        "r": 25760,
         "x": "Users can change several '''options''' in-game. == Game == {| class=\"fandom-table\" !Option !Description !Default |- |Text |Sets the game language for most interfaces.<br>Supported languages: English, Brazilian Portuguese"
       },
       {
@@ -1346,9 +1346,9 @@
       {
         "t": "Special events",
         "f": "pages/en/Special events.txt",
-        "b": 28067,
-        "r": 25717,
-        "x": "This page lists '''special events''' that have occured within ''Phasmophobia''. Some events will give out trophies, which will be displayed in the [[lobby]]. ==2020== {| class=\"mw-collapsible mw-collapsed fandom-table\" s"
+        "b": 28123,
+        "r": 25793,
+        "x": "This page lists '''special events''' that have occurred within ''Phasmophobia''. Some events will give out trophies, which will be displayed in the [[lobby]]. ==2020== {| class=\"mw-collapsible mw-collapsed fandom-table\" "
       },
       {
         "t": "0.7.1.2",
@@ -1794,9 +1794,9 @@
       {
         "t": "Daily and Weekly Tasks/Rotation",
         "f": "pages/en/Daily and Weekly Tasks_Rotation.txt",
-        "b": 11685,
-        "r": 25429,
-        "x": "The '''daily and weekly tasks''' given to the player are predetermined instead of being completely random. There are 31 predetermined groups of 4 daily tasks, and 52 predetermined groups of 4 weekly tasks. These groups a"
+        "b": 11679,
+        "r": 25728,
+        "x": "The '''daily and weekly tasks''' given to the player are predetermined instead of being completely random. The 31 groups of daily tasks are determined by the day of the month, while weekly tasks are determined by the ISO"
       },
       {
         "t": "Difficulty/Custom",
@@ -1927,8 +1927,8 @@
       {
         "t": "Mannequin",
         "f": "pages/en/Mannequin.txt",
-        "b": 2549,
-        "r": 25643,
+        "b": 2785,
+        "r": 25772,
         "x": "'''Mannequins''' are props that the [[ghost]] can interact with. They are most commonly found in garages and basements. ==Mechanics== Players cannot interact with or move dress forms/mannequins in any way. ;Dress Form Dr"
       },
       {
@@ -1941,8 +1941,8 @@
       {
         "t": "Media",
         "f": "pages/en/Media.txt",
-        "b": 10339,
-        "r": 25638,
+        "b": 10281,
+        "r": 25783,
         "x": "During the investigation, players can record '''media''' for additional money and experience rewards. Recorded media can be seen in the Media tab in the [[journal]]. ==Mechanics== During a [[contract]], when a subject of"
       },
       {
@@ -1976,8 +1976,8 @@
       {
         "t": "Light",
         "f": "pages/en/Light.txt",
-        "b": 4042,
-        "r": 24273,
+        "b": 4156,
+        "r": 25782,
         "x": "[[File:Ceiling Light.png|thumb|A ceiling light in [[6 Tanglewood Drive]].]] [[File:Bedside Lamp.png|thumb|A bedside lamp in [[13 Willow Street]].]] '''Lights''' are a map feature that facilitate navigation across the inv"
       },
       {
@@ -2130,8 +2130,8 @@
       {
         "t": "Ball",
         "f": "pages/en/Ball.txt",
-        "b": 1053,
-        "r": 24255,
+        "b": 1313,
+        "r": 25752,
         "x": "[[File:Balls.png|320x180px|thumb|Various balls on [[Maple Lodge Campsite]].]] '''Balls''' are [[prop]]s found in some [[map]]s. ==Mechanics== Balls can be {{Control|picked up}} and {{Control|thrown}} by players, and inte"
       },
       {
@@ -2321,8 +2321,8 @@
       {
         "t": "鬼魂",
         "f": "pages/zh/鬼魂.txt",
-        "b": 20707,
-        "r": 4294,
+        "b": 21512,
+        "r": 4418,
         "x": "{{stub}} ''{{about|不同类型的鬼魂|鬼魂活动相关信息|鬼魂活动}}'' [[File:2.png|alt=|thumb|310x310px]] 鬼魂是[[恐鬼症]]的重点。<big>''鬼魂''</big>''是猝死之人的灵魂''。玩家的主要[[目标]]是进入并探索废弃的[[地图|闹鬼之地]]以获取超自然[[证据]]。勘察[[鬼魂活动]]，''探明鬼魂类型''。鬼魂会随机与环境互动、触发[[鬼魂事件]]、甚至发起[[猎"
       },
       {
@@ -2335,9 +2335,9 @@
       {
         "t": "EMF 5级",
         "f": "pages/zh/EMF 5级.txt",
-        "b": 1573,
-        "r": 3655,
-        "x": "{{Evidence_Infobox |detected_by=[[File:EMFReader_Render.png|24x24px|link=EMF读取仪]] [[EMF读取仪]] |image1=EMF_Level_5.jpg }}EMF 5级是一件决定鬼魂类型的[[证据]]。 你可以使用 [[EMF读取仪]]检测出附近的[[EMF]]等级。 == 运作方式 == 当鬼魂与环境互动时（见[[EMF|EMF鬼魂互动]]），例如鬼魂把"
+        "b": 2340,
+        "r": 4405,
+        "x": "{{Evidence_Infobox |detected_by=[[File:EMFReader_Render.png|24x24px|link=EMF读取仪]] [[EMF读取仪]] |image1=EMF_Level_5.jpg }}EMF 5级是用于辨别[[鬼魂]]类型的一项[[证据]]。 你可以使用 [[EMF读取仪]]检测出附近的[[EMF]]等级。 == 运作方式 == 如果本局给出 EMF 5 级证据，每次原本会产生 [["
       },
       {
         "t": "点阵投影仪",
@@ -2349,8 +2349,8 @@
       {
         "t": "证据",
         "f": "pages/zh/证据.txt",
-        "b": 13463,
-        "r": 4176,
+        "b": 14245,
+        "r": 4417,
         "x": "'''证据'''用于探明鬼魂类型。每种鬼都有3个证据。玩家可以使用[[手册]]记录获得的证据并推断出鬼魂类型。 == 全部证据 == 目前共有7种证据： {| class=\"article-table\" |- |[[点阵投影仪]] |- |[[EMF 5级]] |- |[[紫外线]] |- |[[刺骨寒温]] |- |[[灵球]] |- |[[鬼魂笔迹]] |- |[[通灵盒]] |} == 鬼魂证据== {| class=\"sorta"
       },
       {
@@ -2363,8 +2363,8 @@
       {
         "t": "EMF读取仪",
         "f": "pages/zh/EMF读取仪.txt",
-        "b": 5617,
-        "r": 3581,
+        "b": 5956,
+        "r": 4404,
         "x": "{{Equipment Template | tier i img=EMF090_T1.png | tier ii img=EMF090_T2.png | tier iii img=EMF090_T3.png | price=$45 | maxamount=2 | uses= | starter=是 | tier i level= | tier ii level=20 | tier iii level=52 | tier i descr"
       },
       {
@@ -2391,22 +2391,22 @@
       {
         "t": "鬼魂事件",
         "f": "pages/zh/鬼魂事件.txt",
-        "b": 5797,
-        "r": 4059,
-        "x": "'''鬼魂事件'''，为鬼魂在「人间」现形的现象。 == 机制 == ===触发鬼魂事件=== 玩家在调查区域并且在鬼魂 15 米附近（同楼）时，有几率随机发生鬼魂事件、并在鬼魂在事件开始时的地方生成 [[EMF]] 4级信号。每个事件都会随机选（够靠近的）玩家为目标，这跟[[女妖]]目标无关。如果鬼魂现身，那么鬼魂会传送到目标的房间。 鬼魂事件完全随机且仅受玩家[[理智]]影响，低理智增加事件几率。通过[[诅咒之物]]触发鬼魂事件将无"
+        "b": 6604,
+        "r": 4415,
+        "x": "'''鬼魂事件'''，为鬼魂在「人间」现形的现象。 == 机制 == ===触发鬼魂事件=== 普通鬼魂事件通常以调查区域内距离鬼魂最近的存活玩家为目标。玩家需与鬼魂在同一楼层，距离不超过 15 米。[[女妖]]的猎杀目标不会因此被优先选中。鬼魂现身时会传送到目标附近，通常与目标至少相距 2 米。烟雾团事件不会使鬼魂传送。事件开始时，鬼魂所在的位置会产生 [[EMF]] 4 级读数。 鬼魂的活动越频繁，通常越容易触发鬼魂事件。血月期间、"
       },
       {
         "t": "猎杀",
         "f": "pages/zh/猎杀.txt",
-        "b": 21597,
-        "r": 4310,
+        "b": 22327,
+        "r": 4419,
         "x": "<div class=\"mw-collapsible mw-collapsed\" style=\"width: 300px; float: right;\"> '''<span style=\"color: yellow;\">图片包含闪烁的灯光</span>''' <div class=\"mw-collapsible-content\">[[File:Electronic interference 0.4.0.gif|right|338x196"
       },
       {
         "t": "难度",
         "f": "pages/zh/难度.txt",
-        "b": 7315,
-        "r": 3813,
+        "b": 7639,
+        "r": 4406,
         "x": "[[File:难度选项.jpg|thumb|300px|难度选择画面]]恐鬼症共有5种预设'''难度'''：业余、中级、专家、噩梦和疯狂。玩家也能设定自定义难度。所有难度的[[部署期]]、[[鬼魂活动]]、[[猎杀]]期和奖励都有所不同。 玩家可设定三个自定义难度。 == 难度 == === 业余 === <blockquote>''推荐新猎鬼师使用的难度''</blockquote> * 一般金钱和经验奖励 * 5分钟部署时间 * 鬼"
       },
       {
@@ -2531,8 +2531,8 @@
       {
         "t": "鬼婴",
         "f": "pages/zh/鬼婴.txt",
-        "b": 3534,
-        "r": 3710,
+        "b": 4194,
+        "r": 4394,
         "x": "{{Ghost |image1=发现鬼婴.jpg |abiliti(es)=*獵殺更安靜 |Evidence1=[[File:EMFReader_Render.png|32x32px|link=EMF 5级]] |Evidence2=[[File:Fingerprints_3.png|32x32px|link=指纹]] |Evidence3=[[File:ClosedBook_Render.png|32x32px|link=鬼魂笔迹]]"
       },
       {
@@ -2566,8 +2566,8 @@
       {
         "t": "暗影",
         "f": "pages/zh/暗影.txt",
-        "b": 4488,
-        "r": 3724,
+        "b": 4860,
+        "r": 4414,
         "x": "{{Ghost |image1=发现暗影.jpg | strength= *互動少，更難找鬼 |abiliti(es)=*附近有人時很少進行互動。 | weakness(es)= *獵殺理智閾值較低 |Evidence1=[[File:EMFReader_Render.png|32x32px|link=EMF 5级]] |Evidence2=[[File:ClosedBook_Render.png|32x32px|link=鬼魂笔迹]]"
       },
       {
@@ -2587,15 +2587,15 @@
       {
         "t": "妖怪",
         "f": "pages/zh/妖怪.txt",
-        "b": 3438,
-        "r": 3889,
+        "b": 3728,
+        "r": 4382,
         "x": "{{Ghost |image1=发现妖怪.jpg |abiliti(es)=*在它附近說話會激怒它，增加攻擊慾望 |weakness(es)=*它獵殺時只能聽到附近的聲音 |Evidence1=[[File:SpiritBox_Render.png|32x32px|link=通灵盒证据]] |Evidence2=[[File:GhostOrb_Sprite.png|32x32px|link=灵球]] |Evidence3=[[File:"
       },
       {
         "t": "幽灵",
         "f": "pages/zh/幽灵.txt",
-        "b": 5325,
-        "r": 4369,
+        "b": 5984,
+        "r": 4395,
         "x": "{{Ghost |image1=发现幽灵.jpg |abiliti(es)=*關閉一扇門並降低玩家理智 |weakness(es)=*點熏香使它暫時不能離開鬼房 |Evidence1=[[File:GhostOrb_Sprite.png|32x32px|link=灵球]] |Evidence2=[[File:Thermometer_Render.png|32x32px|link=刺骨寒温]] |Evidence3=[[File:DOTS"
       },
       {
@@ -2720,9 +2720,9 @@
       {
         "t": "部署期",
         "f": "pages/zh/部署期.txt",
-        "b": 1202,
-        "r": 3367,
-        "x": "'''部署期'''是游戏开始时让玩家部署[[装备]]和寻找鬼魂的安全时间。 == 机制== 部署期时间取决于难度： {| class=\"article-table\" |+ !难度 !时间 |- |业余 |5 分钟 |- |中级 |2 分钟 |- |专家、噩梦、疯狂 |无 |} 部署期倒计时显示在[[厢式货车|货车]]监控显示器上方的的计时器，打开正门后才会开始计时。在这段时间内，玩家在黑暗里的[[理智]]降低速度会比较慢（原数的约70%"
+        "b": 1596,
+        "r": 4398,
+        "x": "'''部署期'''是游戏开始时让玩家部署[[装备]]和寻找鬼魂的安全时间。 == 机制== 部署期时间取决于难度： {| class=\"article-table\" |+ !难度 !时间 |- |业余 |5 分钟 |- |中级 |2 分钟 |- |专家、噩梦、疯狂 |无 |} 首次打开[[出口门]]后，[[厢式货车|货车]]监控屏上方的计时器开始倒计时。部署期内，玩家在黑暗中被动消耗[[理智]]的速度约为平时的 70%。如果[[难度]]"
       },
       {
         "t": "万圣节更新",
@@ -2748,8 +2748,8 @@
       {
         "t": "怨灵",
         "f": "pages/zh/怨灵.txt",
-        "b": 5491,
-        "r": 3980,
+        "b": 5914,
+        "r": 4396,
         "x": "{{Ghost | image1=发现怨灵.jpg | strength= *熄滅火焰時發起攻擊 | abiliti(es)=*更頻繁地吹蠟燭 | weakness(es)= *附近有火焰時不太可能會獵殺 |Evidence1=[[File:SpiritBox_Render.png|24x24px|alt=通灵盒|link=通灵盒]] |Evidence2=[[File:GhostOrb_Sprite.png|24x24px|alt=灵"
       },
       {
@@ -2762,8 +2762,8 @@
       {
         "t": "孪魂",
         "f": "pages/zh/孪魂.txt",
-        "b": 3224,
-        "r": 3811,
+        "b": 3351,
+        "r": 4409,
         "x": "{{Ghost | image1=发现孪魂.jpg | strength= *可在意料外的地方獵殺 | abiliti(es)= *獵殺速度可能不一樣 | weakness(es)= *它們經常會同時與環境互動 | Evidence1=[[File:EMFReader_Render.png|24x24px|alt=EMF 5级|link=EMF 5级]] | Evidence2=[[File:SpiritBox_Render.png|2"
       },
       {
@@ -2797,8 +2797,8 @@
       {
         "t": "EMF",
         "f": "pages/zh/EMF.txt",
-        "b": 2578,
-        "r": 3750,
+        "b": 2978,
+        "r": 4403,
         "x": "电磁场简称'''EMF'''，会在鬼魂与环境互动时发出。 EMF可使用[[EMF读取仪]]读取，让玩家根据EMF等级推断出[[鬼魂活动]]。 == EMF等级 == 鬼魂与环境互动或进入某些状态时会触发EMF信号。 共有4种发出EMF的类型：互动、投掷、现身和证据。EMF信号会在20秒后消失。 {| class=\"wikitable\" |+ ! EMF 等级 !! 鬼魂活动 |- ! 1 | 无，默认状态 |- ! 2 | [[#2级："
       },
       {
@@ -2811,15 +2811,15 @@
       {
         "t": "理智",
         "f": "pages/zh/理智.txt",
-        "b": 4979,
-        "r": 3885,
+        "b": 5857,
+        "r": 4397,
         "x": "'''理智'''是恐鬼症的一项核心机制，它决定很多游戏因素，玩家理智越低，灵异现象越可能发生。 ==机制== 理智分为个人理智和所有玩家的平均理智。 在[[厢式货车|货车]]的[[理智显示屏]]上可以看见所有玩家的理智（除了噩梦与疯狂难度，以及自定义难度中将“理智显示屏”关闭的难度）。个人理智会以±2%的实际值波动，平均理智则以（±2% * 人数）的实际值波动。 *例：三人游戏的实际平均值为 65%，那么理智屏会显示 59% - 71%"
       },
       {
         "t": "通灵板",
         "f": "pages/zh/通灵板.txt",
-        "b": 7174,
-        "r": 3905,
+        "b": 7995,
+        "r": 4399,
         "x": "{{Item Template | img= Ouija Board New.png | imgcaption = | price = | maxamount = | uses = | starter = | level = | description = 消耗玩家理智获取鬼魂信息 }}'''通灵板'''是一件消耗理智与鬼魂交流的[[诅咒之物]]。 == 机制 == 作为诅咒之物之一，通灵板在预设[[难度]]中（疯狂难度以外）有七分之一"
       },
       {
@@ -2846,9 +2846,9 @@
       {
         "t": "指南/辨别鬼魂特征",
         "f": "pages/zh/指南_辨别鬼魂特征.txt",
-        "b": 26693,
-        "r": 3281,
-        "x": "本指南将教你识别鬼魂。 == 使用证据 == 识别鬼魂的标准方法是收集[[证据]]。以下列表简要介绍了如何收集证据；更多信息可以在各自的页面中找到。 === [[点阵投影仪]] === 当鬼魂进入“点阵状态”时，点阵投影仪范围内会出现一个鬼魂的投影。 === [[EMF 5级]] === 当鬼魂与门或者物体互动时，使用[[EMF读取仪]]检查互动处是否有EMF 5 级的读数。如果鬼魂有EMF 5 级作为证据，那么此处的EMF 2 级或者"
+        "b": 26772,
+        "r": 4420,
+        "x": "本指南将教你识别鬼魂。 == 使用证据 == 识别鬼魂的标准方法是收集[[证据]]。以下列表简要介绍了如何收集证据；更多信息可以在各自的页面中找到。 === [[点阵投影仪]] === 当鬼魂进入“点阵状态”时，点阵投影仪范围内会出现一个鬼魂的投影。 === [[EMF 5级]] === 鬼魂与门或物品互动后，用[[EMF读取仪]]检查互动位置。如果本局会提供 EMF 5 级证据，原本产生 2 级或 3 级信号的互动有三分之一的几率产生"
       },
       {
         "t": "监狱",
@@ -2888,8 +2888,8 @@
       {
         "t": "巫毒娃娃",
         "f": "pages/zh/巫毒娃娃.txt",
-        "b": 1595,
-        "r": 3985,
+        "b": 1793,
+        "r": 4385,
         "x": "{{Item_Template |img=Voodoo Doll New.jpg |imgcaption=有纽扣眼睛和缝合嘴唇的巫毒娃娃。 |price= |maxamount= |uses=10 |starter= |level= |description= }}'''巫毒娃娃'''是一件强制[[鬼魂]]互动的[[诅咒之物]]。 == 用法 == [[File:Phasmophobia-How-to-Find-Smudge-Stick"
       },
       {
@@ -2930,8 +2930,8 @@
       {
         "t": "塔罗牌",
         "f": "pages/zh/塔罗牌.txt",
-        "b": 3286,
-        "r": 4087,
+        "b": 3522,
+        "r": 4386,
         "x": "{{Item_Template |img=Tarot Cards.png |imgcaption= |uses=10 |description= }}塔羅牌是在[[圣诞节更新|聖誕節更新]]中新增的物品。 == 介绍 == 這些神秘的卡牌是我們在調查中發現的最吸引人的物品。 每副牌包含十張隨機牌，它們都有不同的超自然屬性。抽牌可能會對玩家和附近鬼魂產生各種效果。 有些牌雖然有用，但也可能有負面效果，例如：降低理智、鬼魂攻擊，甚至猝死。 "
       },
       {
@@ -2944,9 +2944,9 @@
       {
         "t": "门",
         "f": "pages/zh/门.txt",
-        "b": 3932,
-        "r": 3947,
-        "x": "==介绍== 门是恐鬼症里最常见的一种物体。游戏里的所有门都需要按住鼠标左键推拉才能开关。 == 机制 == 大多数的门会“链接”到一个或多个房间。这是机制上的链接，不只是所看得到的链接。 [[鬼魂]]能随机与各种门互动。除了[[雾影]]以外，鬼魂不能看穿门，但所有鬼魂能穿过门，无论猎杀是否。 鬼魂不能穿过出口门，即使门是打开的。但能穿过锁住的[[枫树营地]]木屋玻璃门。 有[[指纹]]证据的鬼魂会在门上留下指纹。 鬼魂与门互动可获得["
+        "b": 4441,
+        "r": 4392,
+        "x": "==介绍== 在非 VR 模式下，玩家通常可以按住互动键（默认鼠标左键），移动视角来推拉门。 == 机制 == 大多数的门会“链接”到一个或多个房间。这是机制上的链接，不只是所看得到的链接。 [[鬼魂]]能与门[[互动]]。鬼魂可以穿过房间之间的门，但门会阻挡它的视线。[[雾影]]仍然能知道玩家的位置。 鬼魂与铰链门互动时，门有 85% 的几率先晃动再开关。这个几率不适用于滑门和帐篷门。 鬼魂不能穿过出口门，即使门是打开的。但能穿过锁住"
       },
       {
         "t": "大厅",
@@ -2958,8 +2958,8 @@
       {
         "t": "拟魂",
         "f": "pages/zh/拟魂.txt",
-        "b": 5376,
-        "r": 4072,
+        "b": 5843,
+        "r": 4393,
         "x": "{{Ghost | image1=发现拟魂.jpg | strength= *模仿其它鬼 | weakness(es)= *可看見靈球 | Evidence1=[[File:SpiritBox_Render.png|24x24px|alt=Spirit Box|link=通灵盒]] | Evidence2=[[File:Fingerprints_3.png|24x24px|alt=Fingerprints|link=指纹]] | Evi"
       },
       {
@@ -2972,22 +2972,22 @@
       {
         "t": "召唤阵",
         "f": "pages/zh/召唤阵.txt",
-        "b": 2206,
-        "r": 3991,
+        "b": 2849,
+        "r": 4400,
         "x": "{{Item_Template |img=Circle.png |imgcaption= |uses=1 |description= }}'''召唤阵'''是一件召唤[[鬼魂]]的[[诅咒之物]]。 ==描述== 一些地方会有血红蜡烛围绕的血绘五芒星。点燃所有五根蜡烛将召唤出鬼魂并将其暂时困住；此时是拍照的最佳时刻。 确保在鬼魂挣脱束缚前逃脱。 == 机制 == 作为一件诅咒之物，召唤阵在预设[[难度]]中（疯狂难度以外）有七分之一的几"
       },
       {
         "t": "闹鬼魔镜",
         "f": "pages/zh/闹鬼魔镜.txt",
-        "b": 1770,
-        "r": 3983,
+        "b": 2175,
+        "r": 4384,
         "x": "{{Item_Template |img=Haunted mirror.png |imgcaption= |uses= |description= }}'''闹鬼魔镜'''是一件可以定位[[鬼魂房间]]的[[诅咒之物]]。 == 介绍 == 如果你找到了这面椭圆形镜子，你可以用它寻找鬼魂最常出现的房间。捡起并激活它就能窥视冥域。 注意：窥视冥域会快速消耗理智。 == 机制 == [[File:魔镜用法.gif|thumb|200px|魔"
       },
       {
         "t": "八音盒",
         "f": "pages/zh/八音盒.txt",
-        "b": 3207,
-        "r": 3495,
+        "b": 3779,
+        "r": 4381,
         "x": "{{Item_Template |img=Music Box.png |imgcaption= |maxamount=1 |uses=1 |description= }}'''八音盒'''是一件可以定位[[鬼魂]]位置的[[诅咒之物]]。 == 介绍 == 这个复杂的小音乐盒的唯一用途是与死者沟通。 激活手中八音盒会播放幽冥曲，鬼魂有时会伴着难以忘却的阴律吟唱。 别靠太近，你可能会打断出神音乐，从而激怒鬼魂。 == 机制 == 作为一件"
       },
       {
@@ -3007,9 +3007,9 @@
       {
         "t": "泰迪熊",
         "f": "pages/zh/泰迪熊.txt",
-        "b": 1227,
-        "r": 2855,
-        "x": "[[File:Teddy_maple_yellowtent (1).png|thumb|right|upright=1.5|营地黄色帐篷里的泰迪熊。]] '''泰迪熊'''是一件鬼魂会与之互动的玩具。 == 机制== [[File:Teddy Bear with head turned around Bleasdale Farmhouse.png|thumb|right|upright=1.5|头被鬼拧了180°的泰迪熊]] 鬼与泰迪熊"
+        "b": 1649,
+        "r": 4402,
+        "x": "[[File:Teddy_maple_yellowtent (1).png|thumb|right|upright=1.5|营地黄色帐篷里的泰迪熊。]] '''泰迪熊'''是一件鬼魂会与之互动的玩具。 == 机制== [[File:Teddy Bear with head turned around Bleasdale Farmhouse.png|thumb|right|upright=1.5|头被鬼拧了180°的泰迪熊]] [[鬼魂]"
       },
       {
         "t": "0.5.0.2",
@@ -3021,8 +3021,8 @@
       {
         "t": "指南/定位鬼魂位置",
         "f": "pages/zh/指南_定位鬼魂位置.txt",
-        "b": 13296,
-        "r": 2663,
+        "b": 12525,
+        "r": 4388,
         "x": "本指南将教你定位鬼魂位置。 == 鬼魂房间 == {{Main|鬼魂房间}} 区分[[鬼魂房间]]和[[鬼魂]]当前所在房间很重要。[[鬼魂房间]]是一个由代码指定的房间，鬼魂在每次[[猎杀]]结束的时候会瞬移回到这里，并且[[灵球]]也会在这里出现。另一方面，鬼魂当前所在房间不一定是鬼魂房间。[[鬼魂活动]]只会在鬼魂周围一定距离发生。 ==定位鬼魂== ===使用装备和证据=== ;[[EMF读取仪]] 利用听力与 EMF 读取仪，"
       },
       {
@@ -3147,8 +3147,8 @@
       {
         "t": "雾影",
         "f": "pages/zh/雾影.txt",
-        "b": 5543,
-        "r": 3893,
+        "b": 5899,
+        "r": 4410,
         "x": "{{Ghost | image1=发现雾影.jpg | strength= *獵殺中總是知道玩家位置 *獵殺沒人附近時移速很快 | abiliti(es)= *透過通靈盒可獲得獨特回應音效 | weakness(es)= *它需要大量的能量成形，且在接近目標時行動非常緩慢 | Evidence1=[[File:SpiritBox_Render.png|24x24px|alt=通灵盒|link=通灵盒]] | Evidence2=[[Fi"
       },
       {
@@ -3161,15 +3161,15 @@
       {
         "t": "魔洛伊",
         "f": "pages/zh/魔洛伊.txt",
-        "b": 4444,
-        "r": 4104,
+        "b": 4831,
+        "r": 4407,
         "x": "{{Ghost | image1=发现魔洛伊.jpg | Evidence1=[[File:SpiritBox_Render.png|24x24px|alt=Spirit Box|link=通灵盒]] | Evidence2=[[File:ClosedBook_Render.png|24x24px|alt=Ghost Writing|link=鬼魂笔迹]] | Evidence3=[[File:Thermometer_Render.pn"
       },
       {
         "t": "刹耶",
         "f": "pages/zh/刹耶.txt",
-        "b": 5250,
-        "r": 3958,
+        "b": 4904,
+        "r": 4416,
         "x": "{{Ghost |image1=发现刹耶.jpg |strength=*有人首次進入鬼房後，它會變得活躍、警戒和敏捷。 |weakness(es)=*它會隨著待在鬼房的時間愈長而變弱，行動遲緩且攻擊性減弱 |Evidence1=[[File:GhostOrb_Sprite.png|24x24px|link=灵球]] |Evidence2=[[File:ClosedBook_Render.png|24x24px|alt=鬼魂笔迹|link"
       },
       {
@@ -3455,8 +3455,8 @@
       {
         "t": "猴爪",
         "f": "pages/zh/猴爪.txt",
-        "b": 4202,
-        "r": 4366,
+        "b": 4498,
+        "r": 4387,
         "x": "{{Item_Template |img=Monkey Paw.jpg |imgcaption= |uses=3-5 (根据难度而定) |description= }}'''猴爪'''是能让玩家许愿的[[诅咒之物]]。 == 机制== 作为一件诅咒之物，猴爪在预设难度中（疯狂难度以外）有七分之一的几率生成。 猴爪的使用次数根据奖励倍数而定： * 0x – 1x: 5次 * 1.01x – 2x: 4次 * 2.01x+: 3次 在调查区"
       },
       {
@@ -3560,15 +3560,15 @@
       {
         "t": "紫外线",
         "f": "pages/zh/紫外线.txt",
-        "b": 4380,
-        "r": 4066,
+        "b": 4729,
+        "r": 4390,
         "x": "{{Evidence_Infobox |image1=Fingerprints_3.png |detected_by=[[File:UVLight_Render.png|24x24px|link=紫外线灯光]] [[紫外线灯光]] }}'''紫外线''' (原为'''指纹''') 是一件探明鬼魂类型的[[证据]]。 == 运作方式 == 紫外线证据有两种：指纹和足迹。使用[[紫外线灯光]]可显示出紫外线证据。 === 指纹 === 当鬼"
       },
       {
         "t": "熏香",
         "f": "pages/zh/熏香.txt",
-        "b": 4791,
-        "r": 3950,
+        "b": 5387,
+        "r": 4408,
         "x": "{{Equipment Template | tier i img=Incense090_T1.png | tier ii img=Incense090_T2.png | tier iii img=Incense090_T3.png | price=$15 | maxamount=4 | uses=1 | starter=否 | tier i level=14 | tier ii level=37 | tier iii level=80"
       },
       {
@@ -3637,8 +3637,8 @@
       {
         "t": "紫外线灯光",
         "f": "pages/zh/紫外线灯光.txt",
-        "b": 3453,
-        "r": 3767,
+        "b": 3902,
+        "r": 4389,
         "x": "{{Equipment Template | tier i img=UV090_T2.png | tier ii img=UV090_T1.png | tier iii img=UV090_T3.png | price=$35 | maxamount=2 | uses=N/A | starter=是 | tier i level=N/A | tier ii level=21 | tier iii level=56 | tier i de"
       },
       {
@@ -3973,8 +3973,8 @@
       {
         "t": "媒体",
         "f": "pages/zh/媒体.txt",
-        "b": 7393,
-        "r": 4309,
+        "b": 7451,
+        "r": 4391,
         "x": "在调查过程中，玩家可以录制'''媒体'''以获得额外的金钱和经验奖励。可以在手册的“媒体”选项卡中看到录制的媒体。 ==机制== 在[[合约]]期间，当首次使用[[相机]]、[[摄像机]]或[[录音机]]录制特定类别的媒体时，它会标有'''“唯一”'''印章。录制同一类别的另一个主题会将其标记为'''重复'''，从而奖励更少的金钱和经验。 当使用更高等级的相应设备录制时，每块媒体都会获得奖励： * 二级：$1 / 1 XP * 三级：$"
       },
       {
@@ -4057,8 +4057,8 @@
       {
         "t": "家具",
         "f": "pages/zh/家具.txt",
-        "b": 2368,
-        "r": 4039,
+        "b": 3542,
+        "r": 4401,
         "x": "'''家具'''主要是散落在[[地图]]各处的无用物品。[[玩家]]和[[鬼魂]]都可以与他们互动，鬼魂互动也提供证据或促进调查。 ==机制== 鬼魂可以与附近的道具[[互动]]，通常是投掷它们，发出产生 [[EMF]] 3 级信号。各种道具会根据其材料的不同产生不同的音效。 一些特殊的家具可以触发不同形式的互动： {| class=\"fandom-table\" !家具 !互动 |- ![[篮球]]和排球 |除了作为[[大厅]]迷你游戏"
       },
       {
@@ -4148,15 +4148,15 @@
       {
         "t": "盲灵",
         "f": "pages/zh/盲灵.txt",
-        "b": 3739,
-        "r": 4297,
+        "b": 3804,
+        "r": 4413,
         "x": "{{Ghost |image1= |strength= |weakness(es)= |Evidence1=[[File:GhostOrb_Sprite.png|24x24px|alt=灵球|link=灵球]] |Evidence2=[[File:SpiritBox_Render.png|24x24px|alt=通灵盒|link=通灵盒（证据）]] |Evidence3=[[File:Fingerprints_3.png|24x24px"
       },
       {
         "t": "阿斯旺",
         "f": "pages/zh/阿斯旺.txt",
-        "b": 3166,
-        "r": 4230,
+        "b": 2873,
+        "r": 4411,
         "x": "<div style=\"display:none;\">-{A|zh-tw:阿斯旺; zh-cn:阿斯旺;}-</div> {{Ghost |image1= |strength= |weakness(es)= |Evidence1=[[File:DOTS090_T2.png|24x24px|alt=|link=点阵投影仪]] |Evidence2=[[File:Thermometer_Render.png|24x24px|alt=刺骨寒温"
       },
       {
@@ -4211,9 +4211,9 @@
       {
         "t": "界灵",
         "f": "pages/zh/界灵.txt",
-        "b": 3017,
-        "r": 4238,
-        "x": "{{Ghost |image1= |strength=在合约开始阶段移动速度更快。 |weakness(es)=当物品或道具被移动或投掷时，速度会变慢。 |Evidence1=[[File:EMFReader_Render.png|24x24px|alt=EMF Level 5|link=EMF Level 5]] |Evidence2=[[File:ClosedBook_Render.png|24x24px|alt=Ghost Wri"
+        "b": 3023,
+        "r": 4412,
+        "x": "{{Ghost |image1= |strength=在合约开始阶段移动速度更快。 |weakness(es)=非猎杀期间，玩家与不同物品互动能降低它下一次猎杀的速度。 |Evidence1=[[File:EMFReader_Render.png|24x24px|alt=EMF 5级|link=EMF 5级]] |Evidence2=[[File:ClosedBook_Render.png|24x24px|alt=鬼魂笔迹|link=鬼"
       },
       {
         "t": "0.18.0.1",

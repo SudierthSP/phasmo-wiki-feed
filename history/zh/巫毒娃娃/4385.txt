@@ -1,0 +1,47 @@
+# 巫毒娃娃
+# revid 4385  2026-12-13T19:38:34Z  by FutureApollo765
+# 备注: 依英文站 Voodoo Doll（r23852）与定位指南（r25779）说明零理智判定时点和拍照奖励
+# sha256 46561f491ca5b361fbecb6a72fc4d16675f312ff9ac517cf7854bf49a2578767  bytes 1470
+# 源: https://phasmophobia.fandom.com/zh/api.php
+
+{{Item_Template
+|img=Voodoo Doll New.jpg
+|imgcaption=有纽扣眼睛和缝合嘴唇的巫毒娃娃。
+|price=
+|maxamount=
+|uses=10
+|starter=
+|level=
+|description=
+}}'''巫毒娃娃'''是一件强制[[鬼魂]]互动的[[诅咒之物]]。
+
+== 用法 ==
+[[File:Phasmophobia-How-to-Find-Smudge-Sticks-Glowsticks-Voodoo-Doll-2.jpg|thumbnail|0.5.0 更新前的巫毒娃娃]]
+
+作为一件诅咒之物，巫毒娃娃在预设[[难度]]中（疯狂难度以外）有七分之一的几率生成。 
+
+右击巫毒娃娃会随机压下一根尚未使用的针。普通针消耗使用者 5% 理智，并使鬼魂尝试与环境互动。心脏上的针消耗 10% 理智，并触发[[猎杀#诅咒猎杀|诅咒猎杀]]。
+
+使用前理智已为 0% 时，所有剩余的针都会被压下，可能触发诅咒猎杀。例如，理智为 5% 时压下普通针，理智会降到 0%，但这次仍只压下一根针。
+
+=== 拍照奖励 ===
+无论已经压下多少根针，都可以用[[相机]]拍摄巫毒娃娃。照片奖励取决于相机等级，最高为 $7 和 7 XP。
+
+==历史==
+{| class="fandom-table"
+! colspan="2" |抢先体验 (Steam)
+|-
+! rowspan="3" | [[0.5.0]]
+| 更新巫毒娃娃模型
+|-
+| 巫毒娃娃现在作为诅咒之物生成，不再生成在特定地图
+|-
+| 巫毒娃娃现在用于强制与鬼魂互动
+|- 
+![[0.5.0.2]]
+| 扎入心脏会立即触发猎杀，而不是在播放动画后。
+|}
+== 参阅 ==
+*[[泰迪熊]]
+{{EquipmentNav}}
+[[Category:装备]]

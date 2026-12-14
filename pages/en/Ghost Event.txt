@@ -1,14 +1,14 @@
 # Ghost Event
-# revid 25452  2026-12-03T22:42:23Z  by Darkhooper
-# 备注: in rooms with multiple main lights, only one of them will end the appear event / details for singing event
-# sha256 0579239c5e1fa5e4fa582dacd8e1c2ad73a032a3f44892ae6bf1143238c25be0  bytes 10603
+# revid 25776  2026-12-13T19:06:29Z  by FutureApollo765
+# 备注: Allow for the Shade’s shadow form and clarify the Music Box event range and timeout.
+# sha256 5a82d0b6b43060411e4468fc4b1aeda838a32bf7e5dff904c28cf33b3cca0dee  bytes 10640
 # 源: https://phasmophobia.fandom.com/api.php
 
 A '''ghost event''' is a manifestation of the [[ghost]] in the mortal world other than a [[hunt]] and which does not directly interact with the environment (unlike an [[interaction]]). Ghost events vary from full on physical apparitions to mere balls of smoke and usually produce sound (hissing, moaning, chanting etc.) perceivable without the use of specialized [[equipment]].
 
 ==Mechanics==
 ===Triggering ghost events===
-When the ghost attempts to perform a ghost event, it will check the presence of players within 15 metres in the investigation area and on the same floor. If successful, the closest player within the range will be chosen as the ghost event's target. If the ghost chooses to manifest, it will be teleported to near the player first, at at least 2 metres away from them. Ghosts do not teleport for mist form events. An [[EMF]] 4 reading will be generated at the point where the ghost is at the start of the event.
+When the ghost attempts to perform a ghost event, it will check the presence of players within 15 metres in the investigation area and on the same floor. If successful, the closest player within the range will be chosen as the ghost event's target. If the ghost chooses to manifest, it will first teleport near the player, at least 2 metres away from them. Ghosts do not teleport for mist form events. An [[EMF]] 4 reading will be generated at the point where the ghost is at the start of the event.
 
 Players can trigger ghost events by drawing ''The Devil'' card from a deck of [[Tarot Cards]]. Some other [[cursed possession]]s can trigger specialised ghost events. Otherwise, ghost events are random and happen more frequently the higher the ghost [[activity]]. Ghost event chances are also higher if the [[weather]] is Blood Moon, and doubled if ''The Tower'' tarot card has been drawn in the last 20 seconds or if the [[Monkey Paw]]'s 'activity wish' has been used in the last 2 minutes.
 
@@ -80,10 +80,10 @@ All lights in the target player's room will turn off and a small white cloud wil
 Note that there are other "mist"-like things or graphics effects that can all be confused with each other, such as freezing breath, incense smoke, or lighting bloom.
 
 ====Summoning====
-This event can be triggered by using a [[Summoning Circle]] or the [[Monkey Paw]]'s "I wish to see the ghost" wish. When used, the ghost will be teleported to the circle (or stay at its current location instead when using the Monkey Paw), become visible in its full form and remain trapped there for 5 seconds. Afterwards, it will begin a [[Hunt#Cursed hunt|cursed hunt]] on the spot.
+This event can be triggered by using a [[Summoning Circle]] or the [[Monkey Paw]]'s "I wish to see the ghost" wish. When used, the ghost will be teleported to the circle (or stay at its current location instead when using the Monkey Paw), manifest and remain trapped there for 5 seconds. Afterwards, it will begin a [[Hunt#Cursed hunts|cursed hunt]] on the spot.
 
 ====Music Box====
-This event can only be triggered by using a [[Music Box]]. If the ghost is within 5 metres of an actively playing music box, it will become visible in its full form and begin walking towards the box. If it walks for 5 seconds, reaches the music box, or the music box is dropped, it will begin a cursed hunt.
+A ghost within 5 metres of a playing [[Music Box]] (2.5 metres for a [[Yokai]]) can manifest and begin walking towards it. If the event lasts more than 5 seconds, the ghost will initiate a [[Music Box#Cursed hunt|cursed hunt]] even if it is unable to reach the box. The hunt can start sooner if the ghost gets close enough to the box or if the player drops the box hard enough.
 
 ===Sanity drain===
 If the ghost event target collides with the ghost or the mist form, causing it to disappear and end the ghost event prematurely, 10% of their sanity will be deducted. Some ghosts have differing rates of sanity drain:

@@ -1,7 +1,7 @@
 # Thaye
-# revid 25705  2026-12-11T16:04:27Z  by FutureApollo765
-# 备注: Update the Thaye investigation tips for the current media requirements.
-# sha256 33b9b1a16a0069f1d947389b77b8f5321f75600c75055239f5cccefa03c81847  bytes 8097
+# revid 25771  2026-12-13T18:57:51Z  by FutureApollo765
+# 备注: Correct the maximum starting age to 89. Age increases after the investigation begins are unaffected.
+# sha256 2dc181e81959802c9a8df792be43091fee01c081545292498b3e6381cd56cd1c  bytes 8079
 # 源: https://phasmophobia.fandom.com/api.php
 
 {{Ghost
@@ -112,7 +112,7 @@ The Thaye has an internal "age" parameter that affects its general [[activity]].
 |}
 |}
 
-For every age added, the Thaye's "human age" as provided by the [[Ouija Board]] increases by 1 - 4. Unlike ghost activity, there is no (reasonably attainable) limit on the Thaye's "human age". The Thaye's starting "human age" can still be anywhere from 10 - 90, like all other ghosts.
+For every age added, the Thaye's "human age" as provided by the [[Ouija Board]] increases by 1 - 4. Unlike ghost activity, there is no (reasonably attainable) limit on the Thaye's "human age". Like other ghosts, the Thaye starts with a "human age" of 10 to 89 years.
 
 ===Hunt===
 Instead of having an increased chance of hunting the lower the average sanity, the Thaye always has a fixed chance of 1/8 of initiating a hunt after exiting an idle state below the hunt sanity threshold.

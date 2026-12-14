@@ -1,7 +1,7 @@
 # Firelight
-# revid 25404  2026-11-26T16:52:59Z  by Darkhooper
-# 备注: 0.20 bug fix
-# sha256 03f3f3c7fdae365a7cf7b8974462f08d1a4b146421f424cf14d5b332e54fd4b0  bytes 8820
+# revid 25766  2026-12-13T18:17:19Z  by Darkhooper
+# 备注: reworded first paragraph in Function section
+# sha256 f4fecb7c3e9c84dc35e0f6d2c7ad0b5d4f6da642f1871fdceb3804692fc6fee2  bytes 8898
 # 源: https://phasmophobia.fandom.com/api.php
 
 {{Equipment Template
@@ -40,7 +40,7 @@ An unorthodox way is to have the wick of one lit and one unlit firelight to coll
 Firelights can be {{Control|placed}} down on surfaces. Holding the placement key will show a translucent highlight of the firelight. This will place the firelight upright relative to the surface. Firelights can topple/fall over when placed on a slope or vertically.
 
 ===Function===
-When a player is within 2 metres of a lit firelight, it will slow passive sanity drain that results from being in the dark, at a rate depending on the firelight's tier level. Lit firelights do not affect sanity drain from other sources such as ghost events or other players dying.
+Lit firelights reduce passive [[sanity]] drain by 33%, 50% or 66% for Tiers I, II and III, respectively. For this reduction to apply, the player needs to hold the lit firelight if it is a Tier I, or simply be within 2 metres of it for Tiers II and III. Lit firelights do not affect sanity drain from other sources such as ghost events or other players dying.
 
 Ghosts can blow out firelights at any time, even during hunts, and this will create an [[EMF]] 2 reading (or [[EMF Level 5]]). When blown out, the firelight will be extinguished with a blowing "sigh" effect. A firelight will also extinguish by itself at the end of its duration which depends on its tier level. Tier I and Tier II firelights will produce smoke when blown out by the ghost or self-extinguishing. Contrary to [[Fire Source|fire sources]], however, ghosts cannot light firelights up.
 

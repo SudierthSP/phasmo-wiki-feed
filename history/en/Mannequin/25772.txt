@@ -1,0 +1,72 @@
+# Mannequin
+# revid 25772  2026-12-13T19:00:37Z  by FutureApollo765
+# 备注: Clarify who can block a teleport, how the destination is chosen and why the pose may stay the same.
+# sha256 67aca750c3e653e8b4d202b3baf6765d472ffc0bef11bc552adc6ed531808568  bytes 2473
+# 源: https://phasmophobia.fandom.com/api.php
+
+'''Mannequins''' are props that the [[ghost]] can interact with. They are most commonly found in garages and basements.
+
+==Mechanics==
+Players cannot interact with or move dress forms/mannequins in any way.
+
+;Dress Form
+Dress forms can either be rotated or teleported elsewhere at fixed spots by the ghost. When the dress form is teleported, the [[EMF]] reading will be located at the dress form's previous location.
+
+;Mannequin
+Similarly to the dress form, when the ghost [[Interaction|interacts]] with a mannequin, it can either:
+*change its pose (51% chance)
+*teleport it elsewhere (30% chance)
+*rotate its head (19% chance)
+
+When the ghost attempts to change the mannequin's pose or teleport it elsewhere, it checks if a player (including dead players) is looking at the mannequin every 0.5 seconds. The ghost can proceed as soon as no player is looking at it. If the mannequin remains in view for 10 seconds, the ghost abandons the attempt.
+
+When changing its pose, the mannequin turns to face the nearest living player.
+
+To teleport the mannequin, the ghost checks living players inside the investigation area in random order. It tries up to 10 spots on the [[bone]] navmesh in each player's room before moving on to the next player. The spot must be at least 0.8 metres from that player and out of sight of all players. The mannequin's pose is chosen at random and may be the same as before. Teleportation leaves no EMF reading.
+
+==Locations==
+===Dress Forms===
+{| class="fandom-table"
+!Map
+!# of Dress forms
+!Original Location of Dress form(s)
+!Locations Dress form(s) may be teleported to
+|-
+|[[10 Ridgeview Court]]
+|3
+|<gallery>
+File:Ridgeview Mannequin 1.png|Back of the Garage
+File:Ridgeview Mannequin 2.png|Back corner of the left side of the Basement behind shelfs
+File:Ridgeview Mannequin 3.png|Right of the stairs in the Basement</gallery>
+|
+*In the Kitchen by the window outlooking the porch
+*Next to the computer in the Hallway
+|-
+|[[Bleasdale Farmhouse]]
+|1
+|<gallery>
+File:Bleasdale Mannequin.png|On a couch in Attic Space right outside the Attic Bedroom</gallery>
+|
+|}
+
+===Mannequins===
+{| class="fandom-table"
+!Map
+!# of Mannequins
+!Original Location of Mannequin(s)
+|-
+|[[Bleasdale Farmhouse]]
+|1
+|<gallery>
+File:Mannequin Bleasdale.png|In the Master Bedroom</gallery>
+|-
+|[[Grafton Farmhouse]]
+|4
+|<gallery>
+File:Mannequins Grafton.png|In the Work Room</gallery>
+|}
+
+{{MapFeatureNav}}
+[[ru:Манекен]]
+[[Category:Map Features]]
+[[fr:Mannequin]]

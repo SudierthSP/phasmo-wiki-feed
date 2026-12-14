@@ -1,7 +1,7 @@
 # Door
-# revid 25701  2026-12-11T16:02:54Z  by FutureApollo765
-# 备注: Clarify when a hunt locks a wing at Sunny Meadows.
-# sha256 db6a08ed6a8be441bda04b34885b18654066604fc917421b67767fb4e228965a  bytes 6672
+# revid 25784  2026-12-13T19:17:08Z  by FutureApollo765
+# 备注: Specify which doors have an 85% chance to rattle and correct the fingerprint photo labels.
+# sha256 db402d737bdf27d531a4fc6fe27b7a0ef3e08a174d2545fefc8bee3efcd39a71  bytes 6761
 # 源: https://phasmophobia.fandom.com/api.php
 
 '''Doors''' are map elements that play an important role in ''Phasmophobia''. They are crucial to the game's mechanics and provide help during investigations.
@@ -51,7 +51,7 @@ Depending on the [[difficulty]] and the [[map]] size, a certain amount of doors 
 After the game calculates how many doors will be opened, rounded up to the nearest integer, it will open that number of randomly chosen valid doors (excluding exit doors).
 
 ===Door interaction===
-When [[Interaction|interacting]] with a door, ghosts have a 85% chance to shake the door (when not a tent door) before the actual interaction in one of the three following ways:
+When a ghost [[Interaction|interacts]] with a hinged door, there is an 85% chance that the door will rattle before it moves. This chance does not apply to sliding doors or tent doors. A door interaction can move the door in one of three ways:
 *<u>Slow move</u> (70% chance)
 **For hinged doors, a force between 0.01 and 0.05 will be applied.
 **For sliding doors, a force between 1 and 2 will be applied.
@@ -76,7 +76,7 @@ When a hunt begins, all exit doors close and lock for the duration of the hunt. 
 
 ===Rewards===
 {{Main|Media}}
-Recording a moving door with a [[Video Camera]] will create a '''Door Moved''' video in the [[Journal]], rewarding up to $7 and 7 XP. The video evidence is valid as soon as the door starts rattling. If the ghost has [[Ultraviolet]] evidence, the ghost has a chance to leave fingerprints on the door. In this case, players may reveal the fingerprints using a [[UV Light]] before snapping a quick photo labelled '''Fingerprints'''. 
+Recording a moving door with a [[Video Camera]] will create a '''Door Moved''' video in the [[Journal]], rewarding up to $7 and 7 XP. The video evidence is valid as soon as the door starts rattling. If the ghost has [[Ultraviolet]] evidence, the ghost has a chance to leave fingerprints on the door. Players can use a [[UV Light]] to reveal the print and take a photo labelled '''Fingerprint''' or, for a unique [[Obake]] print, '''Obake Fingerprint'''. 
 
 ==Related difficulty settings==
 {{Main|Difficulty}}

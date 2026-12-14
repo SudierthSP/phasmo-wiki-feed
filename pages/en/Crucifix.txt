@@ -1,7 +1,7 @@
 # Crucifix
-# revid 25121  2026-10-21T17:29:38Z  by Darkhooper
-# 备注: Undo revision [[Special:Diff/25120|25120]] by [[Special:Contributions/Galaxy11Amshs|Galaxy11Amshs]] ([[User talk:Galaxy11Amshs|talk]])
-# sha256 959cee767d04721ff1a1a8650900a5458dcd314c848982b74b1a280a592f19de  bytes 7625
+# revid 25726  2026-12-13T16:00:23Z  by FutureApollo765
+# 备注: Correct the photo and sound rewards for a burned crucifix.
+# sha256 716fef762c2196517672edb27d7527d3fc014182b498dbff12461e52feb5a29e  bytes 7591
 # 源: https://phasmophobia.fandom.com/api.php
 
 {{Equipment Template
@@ -61,7 +61,7 @@ The crucifix range is not limited by any obstacle such as walls and doors. This 
 
 ===Rewards===
 {{Main|Media}}
-Taking a [[photo]] of a crucifix that has been used once or twice will yield a '''Burned Crucifix''' photo, filming a crucifix while it is burning will yield a '''Burned Crucifix''' video, and recording the sound of a crucifix while it is burning will yield a '''Burned Crucifix''' sound. These pieces of media respectively reward up to $7 and 7 XP, $12 and 12 XP, and $7 and 7 XP, depending on the equipment tier and whether there is a Unique stamp.
+Taking a [[photo]] of a crucifix that has been used once or twice will yield a '''Burned Crucifix''' photo, filming a crucifix while it is burning will yield a '''Burned Crucifix''' video, and recording the sound of a crucifix while it is burning will yield a '''Burned Crucifix''' sound. Each of these pieces of media rewards up to $12 and 12 XP, depending on the equipment tier and whether there is a Unique stamp.
 
 ==Tips==
 Although the crucifix works while held in-hand, it is strongly advised to place the crucifix on the ground, as this will free the player to do other objectives or hold onto more useful equipment during the investigation.

@@ -1,7 +1,7 @@
 # Difficulty
-# revid 25208  2026-11-06T01:11:18Z  by Darkhooper
-# 备注: Apoc 3 preset has 25% fingerprint chance and 15s fingerprint duration
-# sha256 69d64ec4c488e12250ae4ac4b37cd5efd4c96f7fd43ad88b9c0f0a685bb082eb  bytes 13663
+# revid 25787  2026-12-13T19:19:19Z  by FutureApollo765
+# 备注: Link the Amateur insurance refund to the current Post-game rewards section.
+# sha256 6df664eb3883834ed28ef1f9e5b53b277b97961d5455928273c2c7a9df2eacc9  bytes 13659
 # 源: https://phasmophobia.fandom.com/api.php
 
 [[File:Difficulty Selection.png|thumb|300x300px|The contract difficulty selection screen]]'''Difficulties''' in ''Phasmophobia'' adjust the player experience according to their skill. There are five main '''difficulties''' in ''Phasmophobia'': Amateur, Intermediate, Professional, Nightmare, and Insanity. Custom difficulties can also be created. Difficulties impact the player, the ghost, and the contract, giving out varying rewards.
@@ -16,7 +16,7 @@ Amateur=
 *Shortest hunting phase
 *No doors will start open
 *[[Sanity Medication]] restores 40% of [[sanity]]
-*50% [[Death#Equipment & Insurance|value of lost items returned]] to dead players
+*50% [[Death#Post-game rewards|value of lost items returned]] to dead players
 
 {{!}}-{{!}}
 Intermediate=

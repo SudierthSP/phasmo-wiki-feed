@@ -1,7 +1,7 @@
 # Dead Body
-# revid 24246  2026-07-24T04:35:08Z  by VVSlavik
-# 备注: Added the corresponding Russian interlanguage link
-# sha256 a5e5949286cb90edd65a77825fea9354fe9d6612312a4a8d73fc11c7c14e5803  bytes 1358
+# revid 25727  2026-12-13T16:00:44Z  by FutureApollo765
+# 备注: Correct the maximum reward for a Dead Body video.
+# sha256 5e0863cfe63c1673eab40a96f76bee8c85c8849f1e20113b5b6da84b616f2003  bytes 1356
 # 源: https://phasmophobia.fandom.com/api.php
 
 [[ru:Труп]]
@@ -15,7 +15,7 @@ The player can be revived by drawing [[Tarot Cards|tarot cards]], via the ''The 
 
 ===Rewards===
 {{Main|Media}}
-Taking a photo of a dead body or filming the [[death]] of a player will respectively yield a '''Dead Body''' photo rewarding up to $7 and 7 XP, and a '''Dead Body''' video rewarding up to $12 and 12 XP, depending on the equipment tier and whether there is a Unique stamp.
+Taking a photo of a dead body or filming the [[death]] of a player will respectively yield a '''Dead Body''' photo rewarding up to $7 and 7 XP, and a '''Dead Body''' video rewarding up to $7 and 7 XP, depending on the equipment tier and whether there is a Unique stamp.
 
 ==Trivia==
 *Taking a photo of the dead body does not affect the dead player's insurance.

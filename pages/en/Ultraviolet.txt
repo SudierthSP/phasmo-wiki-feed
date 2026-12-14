@@ -1,6 +1,7 @@
 # Ultraviolet
-# revid 25315  2026-11-19T20:19:15Z  by VVSlavik
-# sha256 6268eee5a8fff43f5c6346e94e54fa11a46b5f69d8b10f2b811079fc48a0bbaf  bytes 9084
+# revid 25781  2026-12-13T19:11:04Z  by FutureApollo765
+# 备注: Clarify when partially charged prints can be photographed and how long they remain visible.
+# sha256 ed04245271b507e26c6a7d42fedd6b11bab5c4f6f8426b9844a1c8e1d0f49d0b  bytes 9267
 # 源: https://phasmophobia.fandom.com/api.php
 
 {{Evidence_Infobox
@@ -66,7 +67,7 @@ Footprints left by the "lamprey-faced" child [[ghost model]] are slightly smalle
 
 ===Rewards===
 {{Main|Media}}
-Taking a photo of a fingerprint or a footprint that has been charged using a [[UV Light]] will respectively yield a photo labelled as '''Fingerprint''' or '''Footprint''', each rewarding up to $7 and 7 XP, depending on the tier of the [[Photo Camera]] and whether there is a Unique stamp. Keep in mind, however, that the prints will slowly fade before becoming completely invisible after the player stops charging them with a UV Light. Invisible prints cannot be photographed and will result in an invalid photo. Each instance of a fingerprint, including repeat fingerprints on the same surface, can only be photographed once.
+Taking a photo of a fingerprint or a footprint that has been charged using a [[UV Light]] will respectively yield a photo labelled as '''Fingerprint''' or '''Footprint''', each rewarding up to $7 and 7 XP, depending on the tier of the [[Photo Camera]] and whether there is a Unique stamp. A photo classified as an '''[[Obake]] Fingerprint''' can reward up to $12 and 12 XP. A print does not need to be fully charged to be photographed. Once the UV light is removed, a fully charged print remains visible for up to 5 seconds and a half-charged print for up to 2.5 seconds, unless the print expires sooner. A print that has faded completely must be illuminated again before it can be photographed. Each instance of a fingerprint, including repeat fingerprints on the same surface, can only be photographed once.
 
 ==Possible ghosts==
 {|class="article-table"

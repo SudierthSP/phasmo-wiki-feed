@@ -1,7 +1,7 @@
 # Yokai
-# revid 25281  2026-11-07T00:08:01Z  by Darkhooper
-# 备注: Undo revision [[Special:Diff/25277|25277]] by [[Special:Contributions/AuthoritativeWoodpecker620|AuthoritativeWoodpecker620]] ([[User talk:AuthoritativeWoodpecker620|talk]])
-# sha256 44a4b118a696e02b808e037953cf369a206e3aeb521242d314573b8d7dcc461a  bytes 6691
+# revid 25755  2026-12-13T16:50:19Z  by FutureApollo765
+# 备注: Clarify that talking in the same room can still affect hunt attempts below 50% sanity.
+# sha256 cd61adc6a8bdd4af35da38ff80942a0de6b0f60194b9749ee3b5d0649ba3cf0c  bytes 6477
 # 源: https://phasmophobia.fandom.com/api.php
 
 {{Ghost
@@ -55,7 +55,7 @@ The [[Monkey Paw]]'s wish to unblock a hiding spot will cause the ghost to be ab
 
 In multiplayer, the Yokai becomes mildly more dangerous, as there are more players that could be talking near the Yokai at any given moment, and thus can elevate its hunt sanity threshold more often. Where possible, less experienced players should ideally keep voice communications as short as possible until the ghost room is found. Otherwise, completing [[objectives]] can be made easier by encouraging the Yokai to hunt through talking.
 
-Contrary to popular opinion, the Yokai does not hunt more aggressively if players speak near it, only raising its hunt threshold; this means that talking near it has no effect if the team's average sanity is already below the 50% normal hunt threshold, so if the sanity levels are already low, then there's no need to avoid using voice chat anymore.
+Talking in the same room as a Yokai may still increase its likelihood of attempting a hunt when the team's average sanity is below 50%.
 
 The [[Sound Recorder]]'s record range, especially for tiers II and III, actually outranges a Yokai's electronics detection range; by utilizing a suitable hiding spot, it is possible to record a hunting Yokai as it passes by, without it detecting the player, to easily get a high-reward piece of [[media]].
 

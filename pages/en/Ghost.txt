@@ -1,7 +1,7 @@
 # Ghost
-# revid 25714  2026-12-11T16:47:13Z  by Darkhooper
-# 备注: 0x multiplier info would be on the Custom difficulty page, no need to mention it here.
-# sha256 c6074e85cce15f8513c0a54960e3cc634a5858a13f731d014813aa5331305fcc  bytes 25301
+# revid 25770  2026-12-13T18:57:25Z  by FutureApollo765
+# 备注: Match the starting age (10–89) and time since death (50–999) to the Ouija Board answers.
+# sha256 e5838cdcf10777a9b4bcca810dbe1e0a7ef2416fd430cb7b3dd3996298cd8e9a  bytes 25315
 # 源: https://phasmophobia.fandom.com/api.php
 
 [[File:2.png|alt=|right|310x310px]]
@@ -285,10 +285,10 @@ These characteristics are randomized for every contract and are unrelated to the
 There is a 50/50 chance of the ghost being either male or female, except for the [[Banshee]] and the [[Dayan]] which will always be female. The ghost's gender is always randomly chosen after its type has been chosen.
 
 ===Length of death===
-The length of death of a ghost (i.e. the age it would be today if it were still alive) is a randomly generated number between 50 (overlapping with their death age between 50 and 90) and 1000 years.
+When asked how long it has been dead, the ghost gives a randomly generated answer between 50 and 999 years on the [[Ouija Board]]. This value is independent of its age at death.
 
 ===Age===
-The age of the ghost (at their time of death) is a randomly generated number between 10 and 90 years.<ref>https://imgur.com/a/Ttn4Ka3</ref> Note that this is not correlated with the ghost model.
+The ghost's age at death is randomly generated at the start of the investigation, with a minimum of 10 years<ref>https://imgur.com/a/Ttn4Ka3</ref> and a maximum of 89 years. Note that this is not correlated with the ghost model.
 
 ===Spirit box responsiveness===
 If the ghost is indicated to respond only to "people who are alone", the ghost will only respond to the [[Spirit Box]] if there is only one player in the room when the question is asked. A ghost which responds to everyone means that the number of people in the room does not affect its ability to respond. This characteristic is not indicated if there is no setup time (e.g. on Professional difficulty). This characteristic is only relevant for ghosts with the [[Spirit Box (Evidence)|Spirit Box evidence]], and is not synonymous with [[Activity|ghost activity]].

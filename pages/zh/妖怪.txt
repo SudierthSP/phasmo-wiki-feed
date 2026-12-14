@@ -1,7 +1,7 @@
 # 妖怪
-# revid 3889  2025-09-06T09:15:34Z  by CangMingSW
-# 备注: 猎杀
-# sha256 21398c3bfd7b6e3a658870d3efa9164b82bcc7f36c5e9eabe2d665ef51bd1e05  bytes 3225
+# revid 4382  2026-12-13T19:35:14Z  by FutureApollo765
+# 备注: 依英文站 Yokai（r25755）与 Music Box（r25775）区分事件和近身猎杀的两种距离，移除旧版范围注释
+# sha256 937dfa73578dae1e853d9edb5f50c39514206c643b7bb6a0a94aa1a0f2270462  bytes 3392
 # 源: https://phasmophobia.fandom.com/zh/api.php
 
 {{Ghost
@@ -20,7 +20,9 @@
 === 鬼魂活动 ===
 在妖怪附近使用语音聊天可以使其变得更加活跃。
 
-使用[[八音盒]]时，妖怪要在[[八音盒]]的 2.5 米以内才会触发鬼魂事件并发起[[猎杀|诅咒猎杀]]。<ref>[https://discord.com/channels/435431947963990026/765596827537244200/1136206784076460073 ''"If box is within 5m (2.5 for yokai) it will start the ghost event to walk to the box."'' Shuee, 管理員（Discord 平台）。2023年8月2日]</ref><ref group="注释">目前這個功能有遊戲錯誤，範圍仍然為普通鬼魂的 5 米。詳見[https://www.youtube.com/watch?v=gnRcH-XzJQw 這視頻].</ref>
+播放[[八音盒]]时，妖怪要靠近到 2.5 米内才可能触发[[鬼魂事件#八音盒|八音盒事件]]，其他鬼魂为 5 米。<ref>[https://discord.com/channels/435431947963990026/765596827537244200/1136206784076460073 ''"If box is within 5m (2.5 for yokai) it will start the ghost event to walk to the box."'' Shuee, 管理員（Discord 平台）。2023年8月2日]</ref>
+
+妖怪的头部<ref group="注释">即使鬼魂正在爬行，距离仍按站立时的头部高度计算。</ref>靠近八音盒至 0.5 米内时，会触发[[猎杀#诅咒猎杀|诅咒猎杀]]，其他鬼魂为 1 米。<ref>[https://youtu.be/Ai_fCSXUgn0 妖怪与其他鬼魂靠近八音盒时的对比录像]</ref>
 
 === 猎杀 ===
 当至少有一名玩家与妖怪在同一个房间内使用语音聊天时，妖怪可以在平均[[理智]]低于 80% 时发起[[猎杀]]。否则，它和其他大部分鬼魂一样在平均理智低于 50% 时发起猎杀。

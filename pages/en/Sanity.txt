@@ -1,7 +1,7 @@
 # Sanity
-# revid 25196  2026-11-03T01:33:17Z  by Darkhooper
-# 备注: how sanity is synced in multiplayer
-# sha256 f27fbd4861434b78563b5a0c1b79fa9ddcf989a40df850696e80a76f4c3f2575  bytes 8960
+# revid 25767  2026-12-13T18:33:35Z  by Darkhooper
+# 备注: no setup phase sanity protection for starting sanity at 75 or 50 might be unintended
+# sha256 fd6d215892f8e32103f1bf7fd70118607d4caec5b4a3432bca3d5edd0c76cf89  bytes 9161
 # 源: https://phasmophobia.fandom.com/api.php
 
 '''Sanity''' is a value which determines a number of things during gameplay. Sanity usually begins at 100% at the start of a game and decreases as the game progresses. The lower the average sanity, the more likely a ghost is to perform certain actions.
@@ -22,9 +22,9 @@ When a player reaches 0% sanity, nothing noteworthy occurs, save for the complet
 ===Passive drain===
 Whether passive sanity drain is applied depends on the status of the lights in the room. In most rooms, sanity drain will be prevented by turning on all of their "main lights", these generally being ceiling light sources controlled by wall switches, rather than lamps or televisions, of which will still provide visibility when turned on but will not block sanity drain.
 
-In some specific rooms with all main lights on (mostly large rooms) or when a room with multiple main lights has at least one turned on but not all of them, sanity drain will not be blocked entirely. Instead, the drain rate will have a 80% chance to be applied each second.
+In some specific rooms with all main lights on (mostly large rooms) or when a room with multiple main lights has at least one turned on but not all of them, sanity drain will not be blocked entirely. Approximately every 2 seconds, there is an 80% chance that passive sanity drain will apply until the next check.
 
-Being near a [[firelight]] will reduce sanity drain by a variable percentage based on the tier of the item, even if the room's lights are off.
+A lit [[firelight]] reduces passive sanity drain for its holder. Tier II and III firelights can also protect nearby players.
 
 Protections against passive sanity drain do not apply to other types of drains.
 
@@ -81,7 +81,8 @@ Sanity can be directly gained or lost through certain equipment:
 *[[Voodoo Doll]]: Each pin deducts 5% sanity, except for the heart pin which deducts 10%.
 
 ===Protections===
-*During the [[Setup Phase]], sanity cannot go below 50%, regardless of the source of sanity drain.
+*During the [[Setup Phase]], a player's sanity cannot go below 50%, regardless of the source of sanity drain.
+**This protection currently exists only if the starting sanity in the [[difficulty]] settings is set to 100%, and not for 75% or 50%. It is unknown if this is intended.
 
 ==Objectives==
 {{Main|Objectives}}
