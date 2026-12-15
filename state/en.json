@@ -1,6 +1,6 @@
 {
   "fmt": 2,
-  "updated": "2026-12-14T04:44:55.118Z",
+  "updated": "2026-12-15T15:44:04.705Z",
   "api": "https://phasmophobia.fandom.com/api.php",
   "pageCount": 383,
   "redirectCount": 57,
@@ -981,8 +981,8 @@
       "redirect": false
     },
     "Deogen": {
-      "revid": 25754,
-      "ts": "2026-12-13T16:49:56Z",
+      "revid": 25801,
+      "ts": "2026-12-15T07:22:01Z",
       "redirect": false
     },
     "Moroi": {
