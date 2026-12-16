@@ -1,7 +1,7 @@
 # Summoning Circle
-# revid 25403  2026-11-26T16:44:42Z  by Darkhooper
-# 备注: 0.20 bug fix
-# sha256 0f09f11e8aa093923fb00dc23dbb0f12fdae2c6cc0e02f27cf9310bb23b5e57b  bytes 4979
+# revid 25806  2026-12-15T23:10:28Z  by FutureApollo765
+# 备注: Remove the claim that finishing the circle during a hunt extends later hunts, in line with note b.
+# sha256 0fe505fbb65d90921c29701177ccca3c1a5989a13bfe5335f5b840c495ee1808  bytes 4936
 # 源: https://phasmophobia.fandom.com/api.php
 
 {{Item_Template
@@ -28,7 +28,7 @@ If a candle is lit while below 16% individual sanity, there are two possibilitie
 *If it is not the last candle, the candle will extinguish itself after a short delay.<ref group="note" name="a" />
 *If it is the last candle, there will be no "ghost event" period, and the cursed hunt<ref group="note" name="b">These cases are bugged: the cursed hunt will not have the 20 extra seconds, and will not extend the duration of subsequent hunts.</ref> will immediately begin after a 1-second grace period.
 
-If the last candle is lit while a hunt is ongoing, the ghost will instead be teleported to the centre of the circle, possibly killing players on the spot; this does not reset the current hunt's timer, but will extend all future hunts as usual.<ref group="note" name="b" />
+If the last candle is lit while a hunt is ongoing, the ghost will instead be teleported to the centre of the circle, possibly killing players on the spot. This does not reset the current hunt's timer.<ref group="note" name="b" />
 
 ===Rewards===
 {{Main|Media}}

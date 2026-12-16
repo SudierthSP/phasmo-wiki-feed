@@ -1,7 +1,7 @@
 # Ouija Board
-# revid 25777  2026-12-13T19:07:59Z  by FutureApollo765
-# 备注: Clarify the 5 m proximity check, the 4 m answer threshold and saying goodbye at 0% sanity. Fix hunt links.
-# sha256 ae3b6e36bdde31fc71202f67328bcbd2c38a4b78be6b37848a77bb529e504fe8  bytes 12582
+# revid 25810  2026-12-15T23:18:30Z  by FutureApollo765
+# 备注: The bone answer uses the room selected at spawn, which can differ from where the bone is found.
+# sha256 d8b2cc4886dabaa33de073fe3ced816b757df9a29939a1ffab04ea7403d9b4db  bytes 12645
 # 源: https://phasmophobia.fandom.com/api.php
 
 {{Item Template
@@ -105,7 +105,7 @@ Note that if a question does not get a response, it is not considered a valid qu
 |No
 |-
 |'''Bone location'''
-|Responds with the name of the room where the [[bone]] is located.
+|Responds with the name of the room selected for the [[bone]] to spawn in. This can differ from the room where the bone is found.
 |
 *"Where is your body?"
 *"Where did you die?"

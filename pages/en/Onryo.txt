@@ -1,7 +1,7 @@
 # Onryo
-# revid 25786  2026-12-13T19:19:08Z  by FutureApollo765
-# 备注: Fix the idle state link to Ghost § Behaviour.
-# sha256 56a7dab893569c52fd28466d6867183afe617634b9194985b308c2b85411c1d0  bytes 9590
+# revid 25819  2026-12-15T23:55:56Z  by FutureApollo765
+# 备注: Correct the floor and distance checks for flames and exclude cursed hunts from flame protection.
+# sha256 caa0c5696821162ed7207740ca24a81731ff59c936c9011dc609764c841dded7  bytes 9694
 # 源: https://phasmophobia.fandom.com/api.php
 
 {{Ghost
@@ -56,9 +56,9 @@ The Onryo checks a counter of flame blowouts each time it exits the [[Ghost#Beha
 *If the counter reaches 3 during a hunt or an incense's cleansing effect, it will instantly reset to 0 and cancel the Onryo's ability.
 
 ===Hunt===
-The Onryo has a hunt sanity threshold of 60% by default. When it is within 4 metres of a flame, this threshold is decreased to 40%.<ref>[https://www.twitch.tv/cjdxn/clip/JollyObliviousAlpacaHotPokket-Bs0RE-e6DcLtcagZ cjdxn confirming Onryos have a hunt threshold of 40% when near fire sources, 26 June 2025 (on Twitch).]</ref>
+The Onryo has a hunt sanity threshold of 60% by default. When it is less than 4 metres from a flame on the same floor, this threshold is decreased to 40%.<ref>[https://www.twitch.tv/cjdxn/clip/JollyObliviousAlpacaHotPokket-Bs0RE-e6DcLtcagZ cjdxn confirming Onryos have a hunt threshold of 40% when near fire sources, 26 June 2025 (on Twitch).]</ref>
 
-If the Onryo attempts a hunt within 4 metres<ref>[https://www.reddit.com/r/PhasmophobiaGame/comments/rua7fk/onryos_hidden_ability_candlecrucifix_behavior/hr8bm3i/ ''"...Candle blow out (to stop a hunt) is 4m not 3m..." cjdxn4, Developer (on Reddit). 4 January 2022.]</ref> of any type of flame (e.g. firelight, [[igniter]], campfire, etc.), it will blow out the flame instead, and the hunt will fail. This does not restart the hunt cooldown timer, unlike a crucifix. If both a crucifix and a flame are within range, the flame will take priority over the crucifix for preventing the hunt.
+If the Onryo attempts a hunt less than 4 metres<ref>[https://www.reddit.com/r/PhasmophobiaGame/comments/rua7fk/onryos_hidden_ability_candlecrucifix_behavior/hr8bm3i/ ''"...Candle blow out (to stop a hunt) is 4m not 3m..." cjdxn4, Developer (on Reddit). 4 January 2022.]</ref> from any type of flame on the same floor (e.g. firelight, [[igniter]], campfire, etc.), it will blow out the flame instead, and the hunt will fail. This does not restart the hunt cooldown timer, unlike a crucifix. If both a crucifix and a flame are within range, the flame will take priority over the crucifix for preventing the hunt. Flames cannot prevent [[Hunt#Cursed_hunts|cursed hunts]].
 *The Onryo's hunt attempts also override a flame's individual cooldowns, making it capable of blowing out a firelight within 30 seconds of its first lighting, or within 20 seconds of its subsequent lightings. Note that a tier III firelight's current cooldown is paused if it is turned off by the player or an Onryo's hunt attempt.
 
 ==Evidence==

@@ -1,7 +1,7 @@
 # Poltergeist
-# revid 25454  2026-12-05T16:57:02Z  by Darkhooper
-# 备注: voice command behavior
-# sha256 b0a97369417310ad75f7a5644a4c13d8b18a9560fdf8d19d3cc05f79f3b9be41  bytes 8229
+# revid 25820  2026-12-15T23:56:30Z  by FutureApollo765
+# 备注: Correct who loses sanity during a multithrow and how the 2% loss per item is counted.
+# sha256 96a2883b7471b7d02d3ab2dfa6c072f005799f9db8000ee0db431609dbe4ecb6  bytes 8250
 # 源: https://phasmophobia.fandom.com/api.php
 
 {{Ghost
@@ -42,7 +42,7 @@ The Poltergeist throws items with a stronger force than with other ghosts:
 |}
 
 ===Ability===
-The Poltergeist will occasionally use an ability that makes it throw all items within its [[interaction]] range at once, creating an [[EMF]] level 2 reading at the level of the ghost's head (the thrown items themselves generate EMF 3). This will decrease the [[sanity]] of all players in the same room as the ghost by 2% per item thrown. The Poltergeist can use this ability even while the lights in its current room are on, and even if there are no items nearby.
+The Poltergeist will occasionally use an ability that makes it throw all items within its [[interaction]] range at once, creating an [[EMF]] level 2 reading at the level of the ghost's head (the thrown items themselves generate EMF 3). Players in the same room as the Poltergeist or in its line of sight lose 2% [[sanity]] for each item it attempts to throw. The Poltergeist can use this ability even while the lights in its current room are on, and even if there are no items nearby.
 
 <center><gallery>
 File:Poltergeist Throw 1.gif|Direct throw variant

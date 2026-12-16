@@ -1,7 +1,7 @@
 # Hunt
-# revid 25409  2026-11-27T00:22:18Z  by Darkhooper
-# 备注: door interaction force during hunts
-# sha256 d444aa4e1a0424e468b3840792eb951491de8caa6390890b802a7dd9fe67c5a2  bytes 34708
+# revid 25821  2026-12-16T06:57:43Z  by Darkhooper
+# 备注: removed link to Raiju as there is one right above / corrected Deogen's speed without target
+# sha256 a50b5822bd082eb445becf2e7433db96968862d4cade1484a140bc2dc0f792d5  bytes 34735
 # 源: https://phasmophobia.fandom.com/api.php
 
 <div class="mw-collapsible mw-collapsed" style="width:400px; margin-left:1%; float:right; text-align:right">
@@ -171,7 +171,7 @@ Hunt prevention equipment:
 **[[Demon]]: 60 seconds
 **[[Spirit]]: 180 seconds
 **All other ghosts: 90 seconds
-*[[Monkey Paw]]: "I wish to trap the ghost" prevents hunting for 1 minute but triggers a guaranteed hunt immediately afterward.
+*[[Monkey Paw]]: "I wish to trap the ghost" prevents the ghost from hunting for 60.5 seconds, after which it will attempt to hunt.
 
 Cursed hunts can only be prevented by a tier III crucifix with two charges remaining. Incense blinds ghosts during cursed hunts but won't prevent them.
 
@@ -329,7 +329,7 @@ The following ghosts obey LoS, but have additional modifiers that may or may not
 The following ghosts ignore standard LoS speed rules:
 *The [[Aswang]]'s acceleration increases its speed at a rate of 0.075 times its base speed per second instead of 0.05, meaning it reaches its maximum speed of 2.53 m/s after 8.67 seconds instead of the standard 13 seconds.
 *The [[Deildegast]] has a fixed speed (between 0.4 and 3 m/s) without LoS acceleration that depends on the number of moved items by players.
-*The [[Deogen]] moves slower the shorter its pathing distance is to the player; its speed ranges from 0.4 m/s (within 2.42 meters of the player) to 3 m/s (further than 5.32 meters).<ref name="24_patch">[https://store.steampowered.com/news/app/739630/view/3339995286952592740 ''Truck Overhaul | Update v0.6.2.0'' (on Steam)]</ref> If it is not chasing anyone (e.g. when smudged), it stays at its previous speed, or 1.6 m/s if its previous speed was higher than 3 m/s.
+*The [[Deogen]] moves slower the shorter its pathing distance is to the player; its speed ranges from 0.4 m/s (within 2.42 meters of the player) to 3 m/s (further than 5.32 meters).<ref name="24_patch">[https://store.steampowered.com/news/app/739630/view/3339995286952592740 ''Truck Overhaul | Update v0.6.2.0'' (on Steam)]</ref> When it has no target, its speed is fixed at 0.4 or 1.6 m/s, depending on the difficulty settings, before speed modifiers are applied.
 *The [[Hantu]]'s speed increases the lower the room temperature is, going from a minimum of 1.4 m/s to a maximum of 2.7 m/s.<ref>[https://store.steampowered.com/news/app/739630/view/3090035994578324798 ''Cursed Posessions | Update v0.5.2.1'' (on Steam)]</ref>
 *The [[Kormos]] cannot reach LoS unless the player moves within 5 metres. Its current speed is multiplied by 1.3 if it travels to a detection waypoint while having no LoS.
 *The [[Revenant]] moves at 1 m/s if it has not detected any player. If it detects a player, it will move at 3 m/s until it reaches the last known position of the player, before decelerating at a rate of 0.75 m/s² (for ~2.7 s) back to 1 m/s.
@@ -359,10 +359,10 @@ During hunts, the ghost will always produce footsteps and one specific vocalizat
 Without adjusting for volume fall-off, the maximum distance a player can hear ghost footsteps and [[Ghost#Sounds|vocalizations]] during a hunt is 20 meters (12 meters for [[Myling]]). If the player(s) and the ghost are located on different floors during the hunt, there will be no electronic interference and the ghost's footsteps and vocalizations will be greatly muffled, though the range is still the same. Sound occlusion and electronic interference does not account for physics; a ghost going up a staircase may sound muffled and not cause electronic interference on the upper floor until it reaches the top, for example.
 
 ===Electronic disturbance===
-Within 10 meters of the ghost (15 meters for [[Raiju]]), all active electronic equipment and map lights, as well as global chat, will malfunction and/or flicker rapidly.
+Within 10 meters of the ghost (15 meters for a [[Raiju]]), all active electronic equipment and map lights, as well as global chat, will malfunction and/or flicker rapidly.
 
 ===Heartbeats===
-Players can hear their own heartbeat if the ghost is within 10 meters, and there are no walls, floors, or doors between the ghost and the player, and the closer the ghost is to the player, the louder the heartbeats. Most, if not all pieces of furniture do not prevent heartbeats even when the ghost technically does not have line-of-sight with the player.
+Players can hear their own heartbeat if the ghost is within 10 meters (15 meters for a Raiju), and there are no walls, floors, or doors between the ghost and the player, and the closer the ghost is to the player, the louder the heartbeats. Most, if not all pieces of furniture do not prevent heartbeats even when the ghost technically does not have line-of-sight with the player.
 
 ===Ghost flickering===
 During a hunt, the ghost will flicker or flash in and out of existence. The game uses a set of baseline and visibility timers to determine whether the ghost is visible or invisible. Baseline timers follow one another and their cycle begins at the start of the grace period, while visibility timers only appear at the beginning of each baseline timer after the grace period. The game triggers the ghost's visibility at the beginning of a visibility timer, and its invisibility at the end of it.

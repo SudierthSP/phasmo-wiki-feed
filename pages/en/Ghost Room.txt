@@ -1,7 +1,7 @@
 # Ghost Room
-# revid 25678  2026-12-11T03:08:41Z  by Darkhooper
-# 备注: removed unnecessary reference
-# sha256 00c2abfa66a67c30081bd34458a21125d5b179060f071f3420395953a3f2338e  bytes 7816
+# revid 25804  2026-12-15T23:04:41Z  by FutureApollo765
+# 备注: The Hermit makes the ghost walk back to its favourite room, unlike the Monkey Paw's trap wish.
+# sha256 fef4b13a97f46880e6f96d32193365ec5dfdd4e8be0a55341cfa8ba1211ef91d  bytes 7863
 # 源: https://phasmophobia.fandom.com/api.php
 
 A '''ghost room''', officially referred to as the '''favourite room''', is a specific [[Map#Rooms|room]] in a [[map]] that the ghost will "prefer", or base specific actions upon. Those can be limited to whole rooms of a building but can also include hallways, enclosed areas, campsite tents, etc. [[Ghost]]s may leave their room while [[hunt]]ing or simply being more active due to a player's decreasing [[sanity]], but in general, their [[activity]] will be localised to the favourite room and its immediate surroundings.
@@ -16,7 +16,7 @@ Whenever a map is loaded in, one room in the area will be randomly selected as t
 *[[Ghost Orb]]s, if the ghost has it as [[evidence]], will be present in the favourite room.
 **Though [[The Mimic]] doesn't have Ghost Orb among its types of evidence, it will still provide it as its weakness.
 *The [[Haunted Mirror]] will show a view of the favourite room.
-*''The Hermit'' [[Tarot Cards|tarot card]] and the "I wish to trap the ghost" wish from the [[Monkey Paw]] will teleport the ghost to the favourite room and temporarily trap it there.
+*''The Hermit'' [[Tarot Cards|tarot card]] makes the ghost walk back to its favourite room, while the "I wish to trap the ghost" wish from the [[Monkey Paw]] teleports it there. Both temporarily prevent the ghost from [[roaming]].
 *The [[Yurei]] will be sent back to the favourite room and stay within it for 90 seconds after being affected with [[Incense]] outside of a hunt.
 
 ===Favourite room state===

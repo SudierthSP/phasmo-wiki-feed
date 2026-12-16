@@ -1,7 +1,7 @@
 # Deogen
-# revid 25801  2026-12-15T07:22:01Z  by Darkhooper
-# 备注: Deogen needs unobstructed LOS to kill (tested on Ridgeview's basement staircase)
-# sha256 ddea75f3892c76ebe51e1631ec0e2833e51b99118ea03806395700777fd76b36  bytes 10059
+# revid 25805  2026-12-15T23:06:15Z  by FutureApollo765
+# 备注: Correct the breathing chance per Spirit Box response, target switching and speed while blinded by incense.
+# sha256 9764ba1dc4b3f8066b63947376a8e4695a568a26f8c63f5fe42426b28d520148  bytes 9797
 # 源: https://phasmophobia.fandom.com/api.php
 
 {{Ghost
@@ -22,7 +22,7 @@
 
 ==Behaviour==
 ===Activity===
-If the player asks any question through the [[Spirit Box]] while standing within 1 metre of the Deogen, it has a 33% chance with each question to produce a unique response of constant heavy bull-like breathing, instead of a regular response.
+If the player is less than 1 metre from the Deogen when it answers a question through the [[Spirit Box]], there is a 1/3 (33%) chance of hearing heavy, bull-like breathing instead of a regular response.
 
 [[File:Deogen Breathing.mp3]]
 
@@ -33,11 +33,11 @@ The Deogen's [[hunt]] sanity threshold is 40%, instead of the usual 50%.
 
 During a hunt, the Deogen always has line-of-sight with all players on the map; in other words, it does not use the "roaming" mechanic. Though it always has line-of-sight, this still needs to be unobstructed by walls for it to be able to kill a player.
 
-When the hunt begins, the Deogen will pick the nearest player (by straight-line distance) to move towards. The Deogen checks for the nearest player again after 10 seconds and every 5–10 seconds thereafter. It may switch targets sooner if another player is closer to it than its current target and less than 2 metres away. One can also use [[Incense]] to stun the Deogen temporarily and force it to change its target when the smudge effect runs out.
+When the hunt begins, the Deogen will pick the nearest player (by straight-line distance) to move towards. The Deogen checks for the nearest player again after 10 seconds and every 5–10 seconds thereafter. It may switch targets sooner if another player is closer to it than its current target and less than 2 metres away. Using [[Incense]] forces the Deogen to select a target again once the blinding effect wears off. It may select the same player.
 
 The Deogen moves at a speed based on its ''pathfinding'' distance to the target player and does not speed up due to line-of-sight:<ref>[https://www.reddit.com/r/PhasmophobiaGame/comments/v9q6my/-/ibyruhn ''"It's got nothing to do with LOS."'' cjdxn4, Developer (on Reddit). 11 June 2022.]</ref> <math>0.15 \text{m/s} \times 2^{\text{pathfinding distance} - 1}</math>, with a maximum limit at 3 m/s (above 5.32 m) and a minimum limit at 0.4 m/s (below 2.42 m).
 
-During an incense's blinding effect, the Deogen's speed is set at 0.4 m/s if the [[difficulty]] uses a 50%, 75%, or 100% ghost speed, and at 1.6 m/s if the difficulty uses a 125% or 150% ghost speed.
+While blinded by incense, the Deogen retains its previous speed, limited to a minimum of 0.4 m/s and a maximum of 1.6 m/s before the [[difficulty]]'s ghost speed multiplier and other speed modifiers are applied.
 
 During a hunt, the Deogen [[Hunt#Ghost flickering|flickers]] and is visible for longer compared to most other ghosts:
 {| class="fandom-table"
@@ -81,9 +81,9 @@ These are the strengths and weaknesses as listed in the [[journal]]:
 ===Hunt===
 If you have not ruled the Deogen out, it is best to choose a hiding spot which you can easily leave before the Deogen corners you, or have [[Incense]] prepared. Once a Deogen is close enough to the player for its weakness to kick in, it becomes the slowest ghost in the game. Provided players do not accidentally trap themselves in a tight space with no way out, surviving a Deogen is trivial as it is impossible for it to catch up to its targets so long as they keep moving, as it becomes extremely slow, much slower than the player's default movement speed, and can be extremely easily looped; on bigger maps such as [[Sunny Meadows Mental Institution|Sunny Meadows]] or [[Brownstone High School]], the player might not even have to loop it, and can simply walk around the map and lead it on a tour (as long as they don't accidentally go into a dead end).
 
-It is worth noting that when the Deogen is stunned with incense, it will maintain the speed at it was at when affected; in most cases, the Deogen will be moving at its minimum speed, meaning that the Deogen will only roam a very short distance before being able to chase players again.
+If the Deogen has already slowed to its minimum speed when blinded with incense, it will usually move only a short distance before it can chase players again.
 
-When playing in multiplayer, keep server lag in mind; if you misjudge the ghost's server-side position and move away too late, it may kill you. To avoid this, try not to cut it too close with looping and moving around the ghost especially if your connection is poor, and stay a moderate distance away; Since the Deogen only switches targets periodically and not in real time based on distance, avoid having players stand behind each other to prevent the Deogen from rushing into another player to reach its target, because the Deogen ''can'' kill non-targets unlike the [[Banshee]].
+When playing in multiplayer, keep server lag in mind; if you misjudge the ghost's server-side position and move away too late, it may kill you. To avoid this, try not to cut it too close with looping and moving around the ghost especially if your connection is poor, and stay a moderate distance away. Avoid standing between the Deogen and the player it is chasing. Unlike a [[Banshee]] pursuing its target, the Deogen can switch to a closer player less than 2 metres away.
 
 ===Identification===
 The most straightforward form of identification is for the ghost to hunt and reveal its dramatically different hunting behaviour; if it approaches the nearest player at high speeds and slows down drastically as it approaches, then it is a Deogen. Note that some other ghosts (e.g. a "young" [[Thaye]], a [[Revenant]] that has detected someone, or a [[Deildegast]] without much interactions) may move at similar speeds, but without slowing down drastically (if at all); mistaking them for a Deogen can be deadly. A non-hunt way would be to constantly track the ghost and look for the signature heavy breathing through the spirit box, though this will be more tedious, especially in large rooms. The easiest way to do this is using a Tier III [[Motion Sensor]]; because the spherical radius of the sensor is only slightly larger than the distance required to obtain heavy breathing, using the Spirit Box on top of the Motion Sensor when it triggers has a good chance of producing the unique Deogen response.

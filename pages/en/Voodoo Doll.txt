@@ -1,7 +1,7 @@
 # Voodoo Doll
-# revid 23852  2026-06-19T19:28:30Z  by Darkhooper
-# 备注: ghost writing and fire extinguishing are special mechanics that cannot be forced
-# sha256 61fb4652efbcd257bf389282cad2bbaf1f368549dc092205a7e2175f7805a56a  bytes 4088
+# revid 25807  2026-12-15T23:11:10Z  by FutureApollo765
+# 备注: Correct the effect of a normal pin and the exception for a single non-heart pin at 0% sanity.
+# sha256 97911d4d579382b460cbe192e1a327bb8aa0cc567b680d1c6c4c8a33883d510a  bytes 4146
 # 源: https://phasmophobia.fandom.com/api.php
 
 {{Item_Template
@@ -15,11 +15,11 @@ The '''voodoo doll''' (or '''tortured voodoo doll''') is a [[Cursed Possession|c
 ==Mechanics==
 The voodoo doll has a 1 in 7 chance, per contract, of being chosen as the cursed possession that will appear with one specific spawn location per map.
 
-Interacting with the voodoo doll will cause one of the 10 pins stuck in the doll to be pushed into it at random. This will cause the ghost to perform an interaction, and will drop the user's sanity by 5%. These forced interactions can include [[EMF Level 5]] and [[Ultraviolet]] sources, but not the [[Ghost Writing]] nor [[Fire Source|fire source]] extinguishing.
+Interacting with the voodoo doll will cause one of the 10 pins stuck in the doll to be pushed into it at random. If the pin is not the heart pin, the ghost will attempt an interaction and the user will lose 5% sanity. These forced interactions can include [[EMF Level 5]] and [[Ultraviolet]] sources, but not the [[Ghost Writing]] nor [[Fire Source|fire source]] extinguishing.
 
 If the heart pin is pushed in, the user's sanity will drain by 10%, and the ghost will initiate a [[Hunt#Cursed hunts|cursed hunt]].
 
-If the user interacts with the voodoo doll while at 0% sanity, all remaining pins will be pushed in and a cursed hunt will also occur.
+If the user interacts with the voodoo doll while at 0% sanity, all remaining pins will be pushed in. This triggers a cursed hunt unless the only pin left before use was a non-heart pin.
 
 ===Rewards===
 {{Main|Media}}
@@ -28,7 +28,7 @@ Taking a photo of a voodoo doll will yield a photo labelled as '''Voodoo Doll'''
 ==Tips==
 *The voodoo doll can either be used to find the [[ghost room|favourite room]], by listening to where the interaction happened, or after the favourite room has been found, to force the [[ghost]] to interact with evidence sources rather than waiting extended periods for the ghost to do it on its own.
 *If the player is trying to force the ghost to give Ultraviolet evidence, items in the room can be removed to stop the ghost from interacting with those instead of a Ultraviolet source.
-*As each use has a risk of causing a cursed hunt, players should either stay in a safe location, or have Incense ready and/or have an intact Tier 3 Crucifix in the favourite room.
+*As using the doll can cause a cursed hunt, players should either stay in a safe location, or have Incense ready and/or have an intact Tier 3 Crucifix in the favourite room.
 *When using the voodoo doll with no sanity, all pressed remaining pins may cause multiple objects to be thrown at the same time. Be mindful of this to not confuse the ghost with a [[Poltergeist]].
 
 ==Trivia==

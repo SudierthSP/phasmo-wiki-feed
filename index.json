@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-15T15:44:04.099Z",
+  "generated": "2026-12-16T07:29:12.605Z",
   "counts": {
     "en": 326,
     "zh": 290
@@ -23,8 +23,8 @@
       {
         "t": "Hunt",
         "f": "pages/en/Hunt.txt",
-        "b": 34947,
-        "r": 25409,
+        "b": 35030,
+        "r": 25821,
         "x": "<div class=\"mw-collapsible mw-collapsed\" style=\"width:400px; margin-left:1%; float:right; text-align:right\"> '''<span style=\"color:#efcf00\">This image has flashing lights.</span>'''<div class=\"mw-collapsible-content\">[[F"
       },
       {
@@ -93,8 +93,8 @@
       {
         "t": "Ouija Board",
         "f": "pages/en/Ouija Board.txt",
-        "b": 12904,
-        "r": 25777,
+        "b": 12956,
+        "r": 25810,
         "x": "{{Item Template | img= Ouija Board New.png | imgcaption = | price = | maxamount = 1 | uses = Reusable | starter = | level = | description = The ghost can be asked questions to get definitive information at the cost of pl"
       },
       {
@@ -156,8 +156,8 @@
       {
         "t": "Ghost Room",
         "f": "pages/en/Ghost Room.txt",
-        "b": 8054,
-        "r": 25678,
+        "b": 8171,
+        "r": 25804,
         "x": "A '''ghost room''', officially referred to as the '''favourite room''', is a specific [[Map#Rooms|room]] in a [[map]] that the ghost will \"prefer\", or base specific actions upon. Those can be limited to whole rooms of a "
       },
       {
@@ -191,8 +191,8 @@
       {
         "t": "Objectives",
         "f": "pages/en/Objectives.txt",
-        "b": 10016,
-        "r": 25738,
+        "b": 10231,
+        "r": 25808,
         "x": "Players are assigned (optional) '''objectives''' during their investigations. Each [[contract]] has 4 objectives, one of which is always \"Find the correct ghost type\", and the other three are randomly chosen. Objectives "
       },
       {
@@ -205,8 +205,8 @@
       {
         "t": "Poltergeist",
         "f": "pages/en/Poltergeist.txt",
-        "b": 8461,
-        "r": 25454,
+        "b": 8550,
+        "r": 25820,
         "x": "{{Ghost |image1=Poltergeist Discovered.jpg |strength=*Sanity decrease stacks up during multithrow interactions |abiliti(es)=*Can throw multiple objects at once *Can throw a single object farther with great force |weaknes"
       },
       {
@@ -380,8 +380,8 @@
       {
         "t": "Brownstone High School",
         "f": "pages/en/Brownstone High School.txt",
-        "b": 23032,
-        "r": 25068,
+        "b": 23134,
+        "r": 25818,
         "x": "{{Location |img=High school updated2.png |imgcaption=The front of the high school. |unlocklevel=8 |mapsize=Large |floors=2 |rooms=64 (Total) *2F: 30 *1F: 34 *58 possible ghost rooms |exits=5 |faucets=36 |videofeeds=15 |k"
       },
       {
@@ -429,15 +429,15 @@
       {
         "t": "Voodoo Doll",
         "f": "pages/en/Voodoo Doll.txt",
-        "b": 4378,
-        "r": 23852,
+        "b": 4454,
+        "r": 25807,
         "x": "{{Item_Template |img=Voodoo Doll New.jpg |imgcaption=A small doll with buttons for eyes and stitched lips. |uses=Up to 10 |description= }}{{Quote|speaker=Objective Board|quote=We found this doll, it made the ghost angry."
       },
       {
         "t": "Bone Evidence",
         "f": "pages/en/Bone Evidence.txt",
-        "b": 5129,
-        "r": 25671,
+        "b": 5095,
+        "r": 25809,
         "x": "{{Item Template |img=Bone_spine_0.4.0.png |imgcaption=A spine bone laying on the ground. }}The bone is a collectible item that can be found on all maps. ==Mechanics== Every contract, one bone will spawn in a random locat"
       },
       {
@@ -471,8 +471,8 @@
       {
         "t": "Ghost Event",
         "f": "pages/en/Ghost Event.txt",
-        "b": 10942,
-        "r": 25776,
+        "b": 10993,
+        "r": 25811,
         "x": "A '''ghost event''' is a manifestation of the [[ghost]] in the mortal world other than a [[hunt]] and which does not directly interact with the environment (unlike an [[interaction]]). Ghost events vary from full on phys"
       },
       {
@@ -555,8 +555,8 @@
       {
         "t": "Training",
         "f": "pages/en/Training.txt",
-        "b": 9106,
-        "r": 24285,
+        "b": 9196,
+        "r": 25813,
         "x": "[[ru:Обучение]] [[File:Training screen loading post 0.9.0.jpg|right|thumb|300px|Loading screen used during Training starting with ''Ascension'' update (0.9.0).]] '''Training''' is a tutorial mission available in ''Phasmo"
       },
       {
@@ -611,8 +611,8 @@
       {
         "t": "Prison",
         "f": "pages/en/Prison.txt",
-        "b": 13408,
-        "r": 25170,
+        "b": 13563,
+        "r": 25817,
         "x": "{{Location |img=Prison.png |imgcaption=A view inside a cell block. |mapsize=Medium |unlocklevel=11 |floors=2 |rooms=31 (Total) *2F: 12 *1F: 19 *29 possible ghost rooms |exits=3 |faucets=6 (2F) 10 (1F) |videofeeds=5 (2F) "
       },
       {
@@ -667,8 +667,8 @@
       {
         "t": "Hantu",
         "f": "pages/en/Hantu.txt",
-        "b": 9115,
-        "r": 25257,
+        "b": 9209,
+        "r": 25803,
         "x": "{{Ghost |image1=Hantu Discovered.jpg |abiliti(es)=*Can emit frosty breath when hunting with the [[Fuse Box|fuse box]] off |Evidence1=[[File:Thermometer_Render.png|24x24px|alt=Freezing Temperatures|link=Freezing Temperatu"
       },
       {
@@ -758,8 +758,8 @@
       {
         "t": "Guides/Identifying ghosts",
         "f": "pages/en/Guides_Identifying ghosts.txt",
-        "b": 16667,
-        "r": 25798,
+        "b": 16633,
+        "r": 25814,
         "x": "This guide will teach you how to identify ghosts in ''Phasmophobia''.<!--thoughts on grouping by behaviour instead of (or in addition to) ghost? also todo: add images--> ==Using evidences== The standard way of identifyin"
       },
       {
@@ -779,8 +779,8 @@
       {
         "t": "Onryo",
         "f": "pages/en/Onryo.txt",
-        "b": 9845,
-        "r": 25786,
+        "b": 9999,
+        "r": 25819,
         "x": "{{Ghost |image1=Onryo Discovered.jpg |strength= *Can sometimes hunt at any sanity after blowing out a flame *Blows out fiery objects (candles, campfire) more often with more dead people |weakness(es)= *Presence of flames"
       },
       {
@@ -996,8 +996,8 @@
       {
         "t": "Summoning Circle",
         "f": "pages/en/Summoning Circle.txt",
-        "b": 5206,
-        "r": 25403,
+        "b": 5254,
+        "r": 25806,
         "x": "{{Item_Template |img=Sc new1.jpg |imgcaption= |uses=1 |description= }}{{Quote|speaker=Objective Board|quote=This summoning circle looks dangerous.}} The '''summoning circle''' is a [[Cursed Possession|cursed possession]]"
       },
       {
@@ -1199,8 +1199,8 @@
       {
         "t": "Deogen",
         "f": "pages/en/Deogen.txt",
-        "b": 10345,
-        "r": 25801,
+        "b": 10113,
+        "r": 25805,
         "x": "{{Ghost |image1=Deogen Discovered.jpg |strength= *Always knows where players are during a hunt *Moves at a high speed with no player nearby |abiliti(es)=*Can produce a unique response through the [[Spirit Box]] |weakness"
       },
       {
@@ -1899,8 +1899,8 @@
       {
         "t": "Hiding Spots",
         "f": "pages/en/Hiding Spots.txt",
-        "b": 2421,
-        "r": 24264,
+        "b": 2645,
+        "r": 25816,
         "x": "[[File:Tanglewood Garage Lockers.png|thumb|Lockers in [[6 Tanglewood Drive]]|265x265px]] '''Hiding Spots''' are features within a [[Map]] that allow players to survive [[hunt]]s. ==Mechanics== ===Availability=== The numb"
       },
       {
@@ -2039,8 +2039,8 @@
       {
         "t": "Nell's Diner",
         "f": "pages/en/Nell's Diner.txt",
-        "b": 5907,
-        "r": 25168,
+        "b": 6067,
+        "r": 25815,
         "x": "{{Location |img=Nell's Diner.png |imgcaption=The front of the diner. |mapsize=Small |unlocklevel=5 |floors=1 |rooms=14 (Total) *13 possible ghost rooms |exits=2 |faucets=10 |videofeeds=3 |keys=Main Door Key |img rooms=Ro"
       },
       {
@@ -2123,9 +2123,9 @@
       {
         "t": "Paranormal Sound",
         "f": "pages/en/Paranormal Sound.txt",
-        "b": 4021,
-        "r": 25437,
-        "x": "'''Paranormal sounds''' are normally inaudible sounds occasionally emitted by the [[ghost]]. ==Mechanics== Upon loading into the [[truck]] at the start of a [[contract]], the game will start a timer with a random duratio"
+        "b": 4146,
+        "r": 25812,
+        "x": "'''Paranormal sounds''' are normally inaudible sounds occasionally emitted by the [[ghost]]. ==Mechanics== Upon loading into the [[truck]] at the start of a [[contract]], the game starts a timer with a random duration be"
       },
       {
         "t": "Ball",

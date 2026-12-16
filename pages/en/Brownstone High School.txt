@@ -1,7 +1,7 @@
 # Brownstone High School
-# revid 25068  2026-10-07T18:51:54Z  by Darkhooper
-# 备注: Justly provided a screenshot for this
-# sha256 85cc9e28aa1307985ce662572f9d6048722f05c673e2e6ffad805f6142a0bff4  bytes 22773
+# revid 25818  2026-12-15T23:54:21Z  by FutureApollo765
+# 备注: Correct the multiplayer hiding spot modifiers on the four restricted variants.
+# sha256 19b0db40bd998821229a1ed835a6b961a328f1f61a262a2533ea327d6f0251b5  bytes 22829
 # 源: https://phasmophobia.fandom.com/api.php
 
 {{Location
@@ -289,15 +289,15 @@ Depending on the "Doors starting open" [[difficulty]] parameter, a certain numbe
 |-
 |Intermediate<br>Number of hiding places: ''High''
 |0
-|rowspan="3"|
-*3-player game: +1 available hiding spot
-*4-player game: +2 available hiding spots
+|
+*3-player game: No additional hiding spots
+*4-player game: +1 available hiding spot
 |-
 |Professional<br>Number of hiding places: ''Medium''
-|0
+|colspan="2"|0
 |-
 |Nightmare<br>Insanity<br>Number of hiding places: ''Low''
-|0
+|colspan="2"|0
 |-
 |Number of hiding places: ''None''
 |colspan="2"|0
@@ -389,15 +389,15 @@ Depending on the "Doors starting open" [[difficulty]] parameter, a certain numbe
 |-
 |Intermediate<br>Number of hiding places: ''High''
 |1
-|rowspan="3"|
+|
 *3-player game: +1 available hiding spot
 *4-player game: +2 available hiding spots
 |-
 |Professional<br>Number of hiding places: ''Medium''
-|0
+|colspan="2"|0
 |-
 |Nightmare<br>Insanity<br>Number of hiding places: ''Low''
-|0
+|colspan="2"|0
 |-
 |Number of hiding places: ''None''
 |colspan="2"|0
@@ -495,15 +495,15 @@ Depending on the "Doors starting open" [[difficulty]] parameter, a certain numbe
 |-
 |Intermediate<br>Number of hiding places: ''High''
 |0
-|rowspan="3"|
+|
 *3-player game: +1 available hiding spot
 *4-player game: +2 available hiding spots
 |-
 |Professional<br>Number of hiding places: ''Medium''
-|0
+|colspan="2"|0
 |-
 |Nightmare<br>Insanity<br>Number of hiding places: ''Low''
-|0
+|colspan="2"|0
 |-
 |Number of hiding places: ''None''
 |colspan="2"|0
@@ -597,15 +597,15 @@ Depending on the "Doors starting open" [[difficulty]] parameter, a certain numbe
 |-
 |Intermediate<br>Number of hiding places: ''High''
 |0
-|rowspan="3"|
-*3-player game: +1 available hiding spot
-*4-player game: +2 available hiding spots
+|
+*3-player game: No additional hiding spots
+*4-player game: Up to 1 additional hiding spot
 |-
 |Professional<br>Number of hiding places: ''Medium''
-|0
+|colspan="2"|0
 |-
 |Nightmare<br>Insanity<br>Number of hiding places: ''Low''
-|0
+|colspan="2"|0
 |-
 |Number of hiding places: ''None''
 |colspan="2"|0

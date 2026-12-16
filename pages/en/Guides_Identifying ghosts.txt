@@ -1,7 +1,7 @@
 # Guides/Identifying ghosts
-# revid 25798  2026-12-13T22:05:34Z  by Darkhooper
-# 备注: The Twins - this is the intended behavior. Due to a bug, all hunts currently start at The Twins' current location
-# sha256 d93cd4652fe52c271cdb9ac127a9520237cc9b3df79892a23afb4da67d3343ec  bytes 16329
+# revid 25814  2026-12-15T23:27:44Z  by FutureApollo765
+# 备注: Include exactly 0°C and 15°C in the Hantu's fastest and slowest speed bands.
+# sha256 1b35580b16b03aa941e70d0f06ddc360c15d34dca1e939e689bb63efd37d877d  bytes 16325
 # 源: https://phasmophobia.fandom.com/api.php
 
 This guide will teach you how to identify ghosts in ''Phasmophobia''.<!--thoughts on grouping by behaviour instead of (or in addition to) ghost? also todo: add images-->
@@ -115,7 +115,7 @@ The following section is for ways to identify or eliminate ghosts via specific t
 ![[Hantu]]
 |
 *Has guaranteed [[Freezing Temperatures]] when at least 1 type of evidence is available
-*Fixed speed based on current room's temperature; slowest at 1.4 m/s when above {{Temperature|15}}, fastest at 2.7 m/s below {{Temperature|0}}
+*Fixed speed based on the current room's temperature, from 1.4 m/s at or above {{Temperature|15}} to 2.7 m/s at or below {{Temperature|0}}
 *Emits freezing breath during a hunt if fuse box is turned off
 *Cannot turn on the fuse box
 |

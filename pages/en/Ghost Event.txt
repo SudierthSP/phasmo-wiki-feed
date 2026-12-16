@@ -1,14 +1,14 @@
 # Ghost Event
-# revid 25776  2026-12-13T19:06:29Z  by FutureApollo765
-# 备注: Allow for the Shade’s shadow form and clarify the Music Box event range and timeout.
-# sha256 5a82d0b6b43060411e4468fc4b1aeda838a32bf7e5dff904c28cf33b3cca0dee  bytes 10640
+# revid 25811  2026-12-15T23:20:06Z  by FutureApollo765
+# 备注: Correct the order of target selection and the same-floor and 15-metre checks for random ghost events.
+# sha256 8fb5dcc815b2e25a73466ed004fa763161db74703ea9cd0fde81b775214aaddf  bytes 10676
 # 源: https://phasmophobia.fandom.com/api.php
 
 A '''ghost event''' is a manifestation of the [[ghost]] in the mortal world other than a [[hunt]] and which does not directly interact with the environment (unlike an [[interaction]]). Ghost events vary from full on physical apparitions to mere balls of smoke and usually produce sound (hissing, moaning, chanting etc.) perceivable without the use of specialized [[equipment]].
 
 ==Mechanics==
 ===Triggering ghost events===
-When the ghost attempts to perform a ghost event, it will check the presence of players within 15 metres in the investigation area and on the same floor. If successful, the closest player within the range will be chosen as the ghost event's target. If the ghost chooses to manifest, it will first teleport near the player, at least 2 metres away from them. Ghosts do not teleport for mist form events. An [[EMF]] 4 reading will be generated at the point where the ghost is at the start of the event.
+For a random ghost event, the ghost normally selects the closest living player in the investigation area. It then checks whether that player is on the same floor as the ghost and within 15 metres of it. If either check fails, the ghost does not choose another player for that attempt. If the ghost chooses to manifest, it will first teleport near the player, at least 2 metres away from them. Ghosts do not teleport for mist form events. An [[EMF]] 4 reading will be generated at the point where the ghost is at the start of the event.
 
 Players can trigger ghost events by drawing ''The Devil'' card from a deck of [[Tarot Cards]]. Some other [[cursed possession]]s can trigger specialised ghost events. Otherwise, ghost events are random and happen more frequently the higher the ghost [[activity]]. Ghost event chances are also higher if the [[weather]] is Blood Moon, and doubled if ''The Tower'' tarot card has been drawn in the last 20 seconds or if the [[Monkey Paw]]'s 'activity wish' has been used in the last 2 minutes.
 

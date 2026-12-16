@@ -1,7 +1,7 @@
 # Prison
-# revid 25170  2026-10-28T09:57:09Z  by Darkhooper
-# 备注: 15%
-# sha256 5b2cd37b913e38b1006468dfc6acd19924b4dfea8640ebec798db1f2649d9c20  bytes 13199
+# revid 25817  2026-12-15T23:48:16Z  by FutureApollo765
+# 备注: Correct the multiplayer hiding spot bonuses on both Prison Restricted variants.
+# sha256 96a405839602bb611d5c691a9f687a92b976c1dcd8e0d96829d232290fa01759  bytes 13273
 # 源: https://phasmophobia.fandom.com/api.php
 
 {{Location
@@ -200,15 +200,17 @@ Depending on the "Doors starting open" [[difficulty]] parameter, a certain numbe
 |-
 |Intermediate<br>Number of hiding places: ''High''
 |0
-|rowspan="3"|
+|
 *3-player game: +1 available hiding spot
 *4-player game: +1 available hiding spot
 |-
 |Professional<br>Number of hiding places: ''Medium''
 |0
+|
+*4-player game: +1 available hiding spot
 |-
 |Nightmare<br>Insanity<br>Number of hiding places: ''Low''
-|0
+|colspan="2"|0
 |-
 |Number of hiding places: ''None''
 |colspan="2"|0
@@ -295,12 +297,14 @@ Depending on the "Doors starting open" [[difficulty]] parameter, a certain numbe
 |-
 |Professional<br>Number of hiding places: ''Medium''
 |0
-|rowspan="2"|
+|
 *3-player game: +1 available hiding spot
 *4-player game: +2 available hiding spots
 |-
 |Nightmare<br>Insanity<br>Number of hiding places: ''Low''
 |0
+|
+*4-player game: +1 available hiding spot
 |-
 |Number of hiding places: ''None''
 |colspan="2"|0

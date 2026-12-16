@@ -1,7 +1,7 @@
 # Bone Evidence
-# revid 25671  2026-12-11T01:18:09Z  by FutureApollo765
-# 备注: Add dowsing rods and their floor indication to the bone-finding tips.
-# sha256 1a201245fb3b9756d64f2ab523efaeb6c7969fd80cc3a9db6b883ff418c9c7d5  bytes 4843
+# revid 25809  2026-12-15T23:18:06Z  by FutureApollo765
+# 备注: Correct when the bone defaults to (0, 0, 0) after 32 attempts and which room is reported.
+# sha256 3cb488b32261cdfc3b6c338c03740065375bc965dfb391d529a1dc567f14a6fd  bytes 4789
 # 源: https://phasmophobia.fandom.com/api.php
 
 {{Item Template
@@ -79,7 +79,7 @@ Bottom Shelf (Left to Right):
 ==Trivia==
 *Prior to [[0.4.0]], the model of the bone appeared to be the femur (thigh bone) of a chicken.
 *The skeleton that you collect is missing the Tibia; the main bone of the lower leg. The Fibula, which you can collect in game, is the smaller bone of the lower leg that does not carry any weight while walking. The equivalent two bones of the lower arm, the Radius and Ulna, can both be collected.
-*How the game spawns the bone is the following: it chooses a random point within a valid room's colliders then searches in a range of 1.5 meters if there is a bone navmesh. If there is, then the bone is teleported to the closest point on the navmesh, otherwise it will choose another random point, which may be within another room. If after 32 attempts this still fails, the bone will spawn at the (0,0,0) location of the map. In this case, the [[Ouija Board]] and the statistics screen will display the last room in which the game attempted to spawn the bone in, not the room where the (0,0,0) location is.
+*The game chooses a random point in a valid room's collider and searches for the nearest point on the bone navmesh within 1.5 metres. If it finds no point on the same floor or the spawn position lies outside the chosen collider, it tries again, possibly in a different room. If all 32 attempts fail, the game uses the last position found on the correct floor. It only defaults to (0, 0, 0) if no such position was found. The [[Ouija Board]] and the statistics screen report the last room selected, which may differ from the room where the bone is found.
 
 ==History==
 {| class="fandom-table"
