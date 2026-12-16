@@ -1,7 +1,7 @@
 # Voodoo Doll
-# revid 25807  2026-12-15T23:11:10Z  by FutureApollo765
-# 备注: Correct the effect of a normal pin and the exception for a single non-heart pin at 0% sanity.
-# sha256 97911d4d579382b460cbe192e1a327bb8aa0cc567b680d1c6c4c8a33883d510a  bytes 4146
+# revid 25824  2026-12-16T08:10:47Z  by Darkhooper
+# 备注: i honestly think this is a bug
+# sha256 dda4f4398020b4cf18f92ea64617ac9775fa3f8025ddeff978ef444edeb643f3  bytes 4311
 # 源: https://phasmophobia.fandom.com/api.php
 
 {{Item_Template
@@ -19,7 +19,7 @@ Interacting with the voodoo doll will cause one of the 10 pins stuck in the doll
 
 If the heart pin is pushed in, the user's sanity will drain by 10%, and the ghost will initiate a [[Hunt#Cursed hunts|cursed hunt]].
 
-If the user interacts with the voodoo doll while at 0% sanity, all remaining pins will be pushed in. This triggers a cursed hunt unless the only pin left before use was a non-heart pin.
+If the user interacts with the voodoo doll while at 0% sanity, all remaining pins will be pushed in and a cursed hunt will also occur.<ref group="note">There is a bug where if there is only one pin remaining, and this pin is not the heart pin, interacting with the doll at 0% sanity will not cause a cursed hunt.</ref>
 
 ===Rewards===
 {{Main|Media}}
@@ -57,7 +57,10 @@ Taking a photo of a voodoo doll will yield a photo labelled as '''Voodoo Doll'''
 |-
 ![[0.9.0]]
 |The Voodoo Doll can no longer force the ghost to interact with the Ghost Writing Book and the D.O.T.S. Projector.
-|}<br>
+|}
+
+==Notes==
+{{Reflist|group="note"}}
 {{Equipment nav}}
 [[Category:Item]]
 [[fr:Poupée vaudou]]

@@ -1,7 +1,7 @@
 # Objectives
-# revid 25808  2026-12-15T23:11:47Z  by FutureApollo765
-# 备注: Correct the 25% sanity check before rounding and distinguish working and damaged monitors.
-# sha256 424c27b5fbf967d6fa6b31b2db68f3626bfb578393268c2f8e1938463d903c51  bytes 9927
+# revid 25825  2026-12-16T08:14:23Z  by Darkhooper
+# 备注: bullet, to match the rest of the page
+# sha256 50b70641c49802eeb56734f7c60692880122fe378c951e680f9624b3a6a112dc  bytes 9929
 # 源: https://phasmophobia.fandom.com/api.php
 
 Players are assigned (optional) '''objectives''' during their investigations. Each [[contract]] has 4 objectives, one of which is always "Find the correct ghost type", and the other three are randomly chosen.
@@ -125,7 +125,8 @@ Objectives are displayed on the [[Objective Board|objective board]] and in the [
 |Get an average [[sanity]] below 25%
 |The team's average sanity reaches 25% or less before rounding.
 |Use various cursed possessions such as the [[Ouija Board]] or the [[Summoning Circle]] to lose sanity in a timely manner.
-|Fluctuations on the host's [[Sanity Monitor|sanity monitor]] count towards this objective. If the monitor is damaged, the team's actual average sanity is used.
+|
+*Fluctuations on the host's [[Sanity Monitor|sanity monitor]] count towards this objective. If the monitor is damaged, the team's actual average sanity is used.
 |25
 |-
 |Detect a paranormal sound with a [[Parabolic Microphone]]

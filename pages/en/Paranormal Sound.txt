@@ -1,13 +1,13 @@
 # Paranormal Sound
-# revid 25812  2026-12-15T23:21:27Z  by FutureApollo765
-# 备注: The timer restarts without producing a sound if it expires before the first exit door is unlocked.
-# sha256 7c5c55e603c1d40013952c1b5270dcfaef52e2c6731fdf60ede36dec1eca9f05  bytes 3828
+# revid 25827  2026-12-16T08:28:47Z  by Darkhooper
+# 备注: added a few words
+# sha256 35358770fd2866ceaadee49f09ea212ba8023879ae735a3130f69e30fd89ee60  bytes 3848
 # 源: https://phasmophobia.fandom.com/api.php
 
 '''Paranormal sounds''' are normally inaudible sounds occasionally emitted by the [[ghost]].
 
 ==Mechanics==
-Upon loading into the [[truck]] at the start of a [[contract]], the game starts a timer with a random duration between 80 and 127 seconds. When the timer expires, it restarts and the ghost attempts to produce a paranormal sound near its current location. If no [[Exit Door|exit door]] has been unlocked yet, the timer restarts without a sound.
+Upon loading into the [[truck]] at the start of a [[contract]], the game starts a timer with a random duration between 80 and 127 seconds. When the timer expires, it restarts and the ghost attempts to produce a paranormal sound near its current location. If no [[Exit Door|exit door]] has been unlocked yet, the timer restarts without the ghost producing a sound.
 
 A paranormal sound that is forced through a [[Voice chat#Voice commands|voice command]] bypasses the timer and resets it.
 

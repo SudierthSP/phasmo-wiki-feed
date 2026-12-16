@@ -1,6 +1,6 @@
 {
   "fmt": 2,
-  "updated": "2026-12-16T07:29:12.990Z",
+  "updated": "2026-12-16T18:13:59.515Z",
   "api": "https://phasmophobia.fandom.com/api.php",
   "pageCount": 383,
   "redirectCount": 57,
@@ -146,8 +146,8 @@
       "redirect": false
     },
     "Objectives": {
-      "revid": 25808,
-      "ts": "2026-12-15T23:11:47Z",
+      "revid": 25825,
+      "ts": "2026-12-16T08:14:23Z",
       "redirect": false
     },
     "Daily and Weekly Tasks": {
@@ -286,8 +286,8 @@
       "redirect": false
     },
     "Brownstone High School": {
-      "revid": 25818,
-      "ts": "2026-12-15T23:54:21Z",
+      "revid": 25828,
+      "ts": "2026-12-16T16:21:30Z",
       "redirect": false
     },
     "Asylum": {
@@ -321,8 +321,8 @@
       "redirect": false
     },
     "Voodoo Doll": {
-      "revid": 25807,
-      "ts": "2026-12-15T23:11:10Z",
+      "revid": 25824,
+      "ts": "2026-12-16T08:10:47Z",
       "redirect": false
     },
     "Bone Evidence": {
@@ -351,8 +351,8 @@
       "redirect": false
     },
     "Ghost Event": {
-      "revid": 25811,
-      "ts": "2026-12-15T23:20:06Z",
+      "revid": 25826,
+      "ts": "2026-12-16T08:24:26Z",
       "redirect": false
     },
     "Player": {
@@ -541,8 +541,8 @@
       "redirect": false
     },
     "Hantu": {
-      "revid": 25803,
-      "ts": "2026-12-15T23:04:06Z",
+      "revid": 25823,
+      "ts": "2026-12-16T07:39:34Z",
       "redirect": false
     },
     "Frequently used game terms": {
@@ -981,8 +981,8 @@
       "redirect": false
     },
     "Deogen": {
-      "revid": 25805,
-      "ts": "2026-12-15T23:06:15Z",
+      "revid": 25822,
+      "ts": "2026-12-16T07:31:24Z",
       "redirect": false
     },
     "Moroi": {
@@ -1801,8 +1801,8 @@
       "redirect": false
     },
     "Paranormal Sound": {
-      "revid": 25812,
-      "ts": "2026-12-15T23:21:27Z",
+      "revid": 25827,
+      "ts": "2026-12-16T08:28:47Z",
       "redirect": false
     },
     "Ball": {

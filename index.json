@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-16T07:29:12.605Z",
+  "generated": "2026-12-16T18:13:59.128Z",
   "counts": {
     "en": 326,
     "zh": 290
@@ -191,8 +191,8 @@
       {
         "t": "Objectives",
         "f": "pages/en/Objectives.txt",
-        "b": 10231,
-        "r": 25808,
+        "b": 10175,
+        "r": 25825,
         "x": "Players are assigned (optional) '''objectives''' during their investigations. Each [[contract]] has 4 objectives, one of which is always \"Find the correct ghost type\", and the other three are randomly chosen. Objectives "
       },
       {
@@ -380,8 +380,8 @@
       {
         "t": "Brownstone High School",
         "f": "pages/en/Brownstone High School.txt",
-        "b": 23134,
-        "r": 25818,
+        "b": 23028,
+        "r": 25828,
         "x": "{{Location |img=High school updated2.png |imgcaption=The front of the high school. |unlocklevel=8 |mapsize=Large |floors=2 |rooms=64 (Total) *2F: 30 *1F: 34 *58 possible ghost rooms |exits=5 |faucets=36 |videofeeds=15 |k"
       },
       {
@@ -429,8 +429,8 @@
       {
         "t": "Voodoo Doll",
         "f": "pages/en/Voodoo Doll.txt",
-        "b": 4454,
-        "r": 25807,
+        "b": 4551,
+        "r": 25824,
         "x": "{{Item_Template |img=Voodoo Doll New.jpg |imgcaption=A small doll with buttons for eyes and stitched lips. |uses=Up to 10 |description= }}{{Quote|speaker=Objective Board|quote=We found this doll, it made the ghost angry."
       },
       {
@@ -471,8 +471,8 @@
       {
         "t": "Ghost Event",
         "f": "pages/en/Ghost Event.txt",
-        "b": 10993,
-        "r": 25811,
+        "b": 10913,
+        "r": 25826,
         "x": "A '''ghost event''' is a manifestation of the [[ghost]] in the mortal world other than a [[hunt]] and which does not directly interact with the environment (unlike an [[interaction]]). Ghost events vary from full on phys"
       },
       {
@@ -667,8 +667,8 @@
       {
         "t": "Hantu",
         "f": "pages/en/Hantu.txt",
-        "b": 9209,
-        "r": 25803,
+        "b": 9156,
+        "r": 25823,
         "x": "{{Ghost |image1=Hantu Discovered.jpg |abiliti(es)=*Can emit frosty breath when hunting with the [[Fuse Box|fuse box]] off |Evidence1=[[File:Thermometer_Render.png|24x24px|alt=Freezing Temperatures|link=Freezing Temperatu"
       },
       {
@@ -1199,8 +1199,8 @@
       {
         "t": "Deogen",
         "f": "pages/en/Deogen.txt",
-        "b": 10113,
-        "r": 25805,
+        "b": 10164,
+        "r": 25822,
         "x": "{{Ghost |image1=Deogen Discovered.jpg |strength= *Always knows where players are during a hunt *Moves at a high speed with no player nearby |abiliti(es)=*Can produce a unique response through the [[Spirit Box]] |weakness"
       },
       {
@@ -2123,8 +2123,8 @@
       {
         "t": "Paranormal Sound",
         "f": "pages/en/Paranormal Sound.txt",
-        "b": 4146,
-        "r": 25812,
+        "b": 4080,
+        "r": 25827,
         "x": "'''Paranormal sounds''' are normally inaudible sounds occasionally emitted by the [[ghost]]. ==Mechanics== Upon loading into the [[truck]] at the start of a [[contract]], the game starts a timer with a random duration be"
       },
       {

@@ -1,7 +1,7 @@
 # Deogen
-# revid 25805  2026-12-15T23:06:15Z  by FutureApollo765
-# 备注: Correct the breathing chance per Spirit Box response, target switching and speed while blinded by incense.
-# sha256 9764ba1dc4b3f8066b63947376a8e4695a568a26f8c63f5fe42426b28d520148  bytes 9797
+# revid 25822  2026-12-16T07:31:24Z  by Darkhooper
+# 备注: correct speed without target (might need further correction for tier 2 incense)
+# sha256 dc5a957764a4f7565b98e303b3e39de5b6928d6af8762d59e68833b4c8d67c7e  bytes 9880
 # 源: https://phasmophobia.fandom.com/api.php
 
 {{Ghost
@@ -37,7 +37,7 @@ When the hunt begins, the Deogen will pick the nearest player (by straight-line 
 
 The Deogen moves at a speed based on its ''pathfinding'' distance to the target player and does not speed up due to line-of-sight:<ref>[https://www.reddit.com/r/PhasmophobiaGame/comments/v9q6my/-/ibyruhn ''"It's got nothing to do with LOS."'' cjdxn4, Developer (on Reddit). 11 June 2022.]</ref> <math>0.15 \text{m/s} \times 2^{\text{pathfinding distance} - 1}</math>, with a maximum limit at 3 m/s (above 5.32 m) and a minimum limit at 0.4 m/s (below 2.42 m).
 
-While blinded by incense, the Deogen retains its previous speed, limited to a minimum of 0.4 m/s and a maximum of 1.6 m/s before the [[difficulty]]'s ghost speed multiplier and other speed modifiers are applied.
+While blinded by incense, the Deogen's speed is set at 0.4 m/s if the [[difficulty]] uses a 50%, 75%, or 100% ghost speed, and at 1.6 m/s if the difficulty uses a 125% or 150% ghost speed. The difficulty's ghost speed multiplier and other speed modifiers are then applied on these fixed speeds.
 
 During a hunt, the Deogen [[Hunt#Ghost flickering|flickers]] and is visible for longer compared to most other ghosts:
 {| class="fandom-table"

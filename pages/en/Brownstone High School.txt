@@ -1,7 +1,7 @@
 # Brownstone High School
-# revid 25818  2026-12-15T23:54:21Z  by FutureApollo765
-# 备注: Correct the multiplayer hiding spot modifiers on the four restricted variants.
-# sha256 19b0db40bd998821229a1ed835a6b961a328f1f61a262a2533ea327d6f0251b5  bytes 22829
+# revid 25828  2026-12-16T16:21:30Z  by Darkhooper
+# 备注: removed mention of 3-player games if they don't change anything
+# sha256 53400e3348133b121e56f2ee9e9bbe8673219c07a6d2484a101ce0470d25fc76  bytes 22743
 # 源: https://phasmophobia.fandom.com/api.php
 
 {{Location
@@ -290,7 +290,6 @@ Depending on the "Doors starting open" [[difficulty]] parameter, a certain numbe
 |Intermediate<br>Number of hiding places: ''High''
 |0
 |
-*3-player game: No additional hiding spots
 *4-player game: +1 available hiding spot
 |-
 |Professional<br>Number of hiding places: ''Medium''
@@ -598,7 +597,6 @@ Depending on the "Doors starting open" [[difficulty]] parameter, a certain numbe
 |Intermediate<br>Number of hiding places: ''High''
 |0
 |
-*3-player game: No additional hiding spots
 *4-player game: Up to 1 additional hiding spot
 |-
 |Professional<br>Number of hiding places: ''Medium''
