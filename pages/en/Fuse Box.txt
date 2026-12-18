@@ -1,6 +1,6 @@
 # Fuse Box
-# revid 25797  2026-12-13T21:33:07Z  by Darkhooper
-# 备注: removed outdated mechanic, removed in 0.20
+# revid 25839  2026-12-17T23:48:36Z  by Darkhooper
+# 备注: Undo revision [[Special:Diff/25836|25836]] by [[Special:Contributions/FutureApollo765|FutureApollo765]] ([[User talk:FutureApollo765|talk]]) Unnecessary mention. Mentioning this would require mentioning all four speakers in the garage.
 # sha256 90e297fe42dd16142da82106771b4edb219c5345626eb6028b2796f20e2ef138  bytes 5110
 # 源: https://phasmophobia.fandom.com/api.php
 

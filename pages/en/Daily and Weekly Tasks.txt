@@ -1,7 +1,7 @@
 # Daily and Weekly Tasks
-# revid 25734  2026-12-13T16:08:53Z  by FutureApollo765
-# 备注: Correct the unique UV photo target to 10 and include Obake fingerprints.
-# sha256 9784bf24fabf369fee6939f4185c6e3bf0749b0047ab51140ba0433157cac0a4  bytes 5543
+# revid 25835  2026-12-17T22:18:22Z  by FutureApollo765
+# 备注: Include the survival requirement for the weekly Perfect Investigation Bonuses task.
+# sha256 5d069d32adc692b7d0e9d930993590936e1f95131b0b8de1a1862c86fb3d9075  bytes 5557
 # 源: https://phasmophobia.fandom.com/api.php
 
 [[File:Tasks 0.8.1.png|300px|thumb|right|An example of the tasks that can be completed.]]
@@ -125,7 +125,7 @@ Weekly Tasks reset at midnight UTC every Monday.
 |500
 |-
 |Earn Perfect Investigation Bonuses on Nightmare or harder
-|Complete 3 games with a reward multiplier of x4 or more with the following conditions: identify the correct ghost type, complete all 3 objectives, collect the [[Bone Evidence|bone]], and fill all media slots with unique recordings.
+|Complete 3 games with a reward multiplier of x4 or more with the following conditions: identify the correct ghost type, complete all 3 objectives, collect the [[Bone Evidence|bone]], fill all media slots with unique recordings, and escape alive.
 |500
 |-
 |Hear paranormal sounds with a [[Parabolic Microphone]]

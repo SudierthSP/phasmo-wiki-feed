@@ -1,7 +1,7 @@
 # Death
-# revid 24612  2026-09-05T16:43:23Z  by Darkhooper
-# 备注: added paragraph about what dead players can and cannot see.
-# sha256 be40eb317dd27cbf4feaaa50fde9857631ee9fe3bcb9bc3d81f5117ba0b40683  bytes 7016
+# revid 25834  2026-12-17T22:17:58Z  by FutureApollo765
+# 备注: Clarify that players still dead at the end of a contract cannot earn the Perfect Investigation Bonus.
+# sha256 1b10d748c3dca7b5c038238db9deb4e8a81884e54ba75e494e0439afc59ddab1  bytes 7062
 # 源: https://phasmophobia.fandom.com/api.php
 
 [[ru:Смерть]]
@@ -51,7 +51,7 @@ Naturally, there is nothing preventing malicious players from also acting in bad
 
 ==Post-game rewards==
 {{See also|Money#Insurance}}
-If the player is still dead when the round ends (and not revived by Tarot Cards), the difficulty multiplier will not be applied, and their rewards will be halved instead. They will also lose any equipment that they added to the game, instead receiving a percentage of the total value of the items that they added, depending on the difficulty multiplier.
+If the player is still dead when the round ends, they will not receive the [[Money#Earning money|Perfect Investigation Bonus]]. The difficulty multiplier will not be applied, and their rewards will be halved instead. They will also lose any equipment that they added to the game, instead receiving a percentage of the total value of the items that they added, depending on the difficulty multiplier.
 {| class="article-table"
 |+Insurance
 !Difficulty!!Percentage of Value

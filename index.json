@@ -1,7 +1,7 @@
 {
-  "generated": "2026-12-17T00:06:31.572Z",
+  "generated": "2026-12-18T00:55:21.864Z",
   "counts": {
-    "en": 326,
+    "en": 327,
     "zh": 290
   },
   "langs": {
@@ -198,8 +198,8 @@
       {
         "t": "Daily and Weekly Tasks",
         "f": "pages/en/Daily and Weekly Tasks.txt",
-        "b": 5841,
-        "r": 25734,
+        "b": 5866,
+        "r": 25835,
         "x": "[[File:Tasks 0.8.1.png|300px|thumb|right|An example of the tasks that can be completed.]] '''Daily Tasks''' and '''Weekly Tasks''' are additional goals that provide bonus income when completed. Most tasks on a given day "
       },
       {
@@ -268,8 +268,8 @@
       {
         "t": "Fuse Box",
         "f": "pages/en/Fuse Box.txt",
-        "b": 5359,
-        "r": 25797,
+        "b": 5552,
+        "r": 25839,
         "x": "{{Item Template |img=Fusebox 0.7 small.png |imgcaption=A fuse box in the garage of [[42 Edgefield Road]]. }}The '''fuse box''', '''breaker''', or '''generator''' is found on [[map]]s and may be turned on or off to power "
       },
       {
@@ -324,8 +324,8 @@
       {
         "t": "Video Camera",
         "f": "pages/en/Video Camera.txt",
-        "b": 8195,
-        "r": 25713,
+        "b": 8274,
+        "r": 25840,
         "x": "{{Equipment Template | tier i img=VideoCamera090_T1.png | tier ii img=VideoCamera090_T2.png | tier iii img=VideoCamera090_T3.png | price=$50 | maxamount=4 | uses= | starter=Yes | tier i level= | tier ii level=27 | tier i"
       },
       {
@@ -548,8 +548,8 @@
       {
         "t": "Death",
         "f": "pages/en/Death.txt",
-        "b": 7279,
-        "r": 24612,
+        "b": 7372,
+        "r": 25834,
         "x": "[[ru:Смерть]] [[File:Death atmosphere.png|alt=|thumb|The fog that a dead player sees the world through]] In ''Phasmophobia,'' '''death''' results either from being caught by the [[ghost]] during a [[hunt]], obtaining ''T"
       },
       {
@@ -2284,9 +2284,16 @@
       {
         "t": "0.21.0.1",
         "f": "pages/en/0.21.0.1.txt",
-        "b": 1000,
-        "r": 25607,
-        "x": "{{Infobox Version | release_date=9 December 2026 | previous_major_version=[[0.21.0]] | previous_minor_version= | next_minor_version= | next_major_version= }}'''0.21.0.1''' is a minor hotfix released on 9 December 2026.<r"
+        "b": 1046,
+        "r": 25832,
+        "x": "{{Infobox Version | release_date=9 December 2026 | previous_major_version=[[0.21.0]] | previous_minor_version= | next_minor_version=[[0.21.1.0]] | next_major_version= }}'''0.21.0.1''' is a minor hotfix released on 9 Dece"
+      },
+      {
+        "t": "0.21.1.0",
+        "f": "pages/en/0.21.1.0.txt",
+        "b": 4361,
+        "r": 25841,
+        "x": "{{Infobox Version | release_date=17 December 2026 | previous_major_version=[[0.21.0]] | previous_minor_version=[[0.21.0.1]] | next_minor_version= | next_major_version= }}'''0.21.1.0''' is a minor update released on 17 De"
       }
     ],
     "zh": [

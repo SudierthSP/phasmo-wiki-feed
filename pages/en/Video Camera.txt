@@ -1,7 +1,7 @@
 # Video Camera
-# revid 25713  2026-12-11T16:36:37Z  by Darkhooper
-# 备注: the animation cancel is a QoL feature, not a proper mechanic of the camera, it's not necessary to mention it.
-# sha256 6c45157ab36973439cd19e09ab454d57c1d70ce62d5fa6d6d57a121ac28d442f  bytes 7875
+# revid 25840  2026-12-17T23:57:30Z  by Darkhooper
+# 备注: actual way to know if night vision is on when Live Camera Feed is off
+# sha256 21eb327580ec420b1cc97c56850530e204d25eb8d994d514adc4cc6fbc18c9a1  bytes 7994
 # 源: https://phasmophobia.fandom.com/api.php
 
 {{Equipment Template
@@ -38,7 +38,7 @@ When the ghost manifests during a [[ghost event]] or a [[hunt]], it will cause i
 
 Ghosts may occasionally knock over placed down video cameras within a certain range, forcing players to actively tend to them. Placing a camera on a tripod will reduce the probability of the ghost knocking it over. The stability provided by the tripod will depend on its Tier.
 
-Night vision can be {{Control|toggled}} while holding the active video camera or via the computer keyboard. When night vision is turned on, any Ghost Orbs present can be seen through the video camera.
+Night vision can be {{Control|toggled}} while holding the active video camera or via the computer keyboard. When night vision is turned on, any Ghost Orbs present can be seen through the video camera. If the "Live Camera Feed" setting is disabled, static on the camera's display will turn green when night vision is on.
 
 Holding the {{Control|Use}} button while holding the active video camera will start a video recording. If a valid subject is captured, it will be recorded in the [[Media]] tab in the [[journal]]. Video recording can also be started from the [[computer]] in the [[truck]] by clicking on the Rec button. If a subject is considered as a Duplicate, the highlight frame's text will be faded.
 
