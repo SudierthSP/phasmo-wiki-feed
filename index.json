@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-18T12:35:55.823Z",
+  "generated": "2026-12-18T21:28:34.155Z",
   "counts": {
     "en": 327,
     "zh": 290
@@ -520,8 +520,8 @@
       {
         "t": "Kinetic Games",
         "f": "pages/en/Kinetic Games.txt",
-        "b": 9440,
-        "r": 25860,
+        "b": 9316,
+        "r": 25861,
         "x": "{{Infobox Studio |image1=KineticGames.png |founded=2020<ref>https://www.kineticgames.co.uk/about-us</ref> |founder=Daniel Knight |website=[http://www.kineticgames.co.uk/ www.kineticgames.co.uk] |links= <div class=\"button"
       },
       {
@@ -1073,8 +1073,8 @@
       {
         "t": "Temperature",
         "f": "pages/en/Temperature.txt",
-        "b": 3901,
-        "r": 24018,
+        "b": 3836,
+        "r": 25862,
         "x": "[[File:Freezing tempest.gif|180px|thumb|right|Player breath is faintly visible rising from the bottom of the player's screen.]] '''Temperature''' affects several gameplay aspects within ''Phasmophobia''. ==Mechanics== Th"
       },
       {

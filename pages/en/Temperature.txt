@@ -1,7 +1,7 @@
 # Temperature
-# revid 24018  2026-06-28T21:46:31Z  by VVSlavik
-# 备注: Добавлена ссылка на русскую статью / Added link to RU wiki ([[ru:...]])
-# sha256 4133a68a3a4afddfafd676eb6036f323e856430f47802abfaa8c1722b7d3e9ad  bytes 3592
+# revid 25862  2026-12-18T21:28:16Z  by Darkhooper
+# 备注: included Sunny Meadows's boilers in fire sources that affect temperatures
+# sha256 644759ad2857bceb3382b238c57d1abfade70e1561b1a59f5fb5f7a71e9be585  bytes 3553
 # 源: https://phasmophobia.fandom.com/api.php
 
 [[File:Freezing tempest.gif|180px|thumb|right|Player breath is faintly visible rising from the bottom of the player's screen.]]
@@ -65,7 +65,7 @@ After an exit door is opened, temperatures of all rooms will change dynamically:
 
 The temperature of a room can be read by a [[thermometer]]. The value of the reading will fluctuate upwards from the actual room's temperature by a maximum of 3°C (5.4°F) with a tier I or II thermometer, and by a maximum of 2°C (3.6°F) with a tier III thermometer.
 
-When lit, [[Camp Woodwind]]'s campfire instantly raises the temperature of its "room" to {{Temperature|20}}, even if the ghost is in that room.<ref group="note">This doesn't work if the weather is Snow, which may be a bug.</ref> The campfire itself will usually exceed {{Temperature|500}}. This does not apply to [[Maple Lodge Campsite]]'s campfires, which is likely a bug.
+When lit, [[Camp Woodwind]]'s campfire and [[Sunny Meadows Mental Institution|Sunny Meadows]]'s boilers instantly set the temperature of their room to {{Temperature|20}}, or {{Temperature|3}} if the weather is Snow, even if the ghost is in that room. This does not apply to [[Maple Lodge Campsite]]'s campfires, which is likely a bug.
 
 ===Ghost abilities===
 The [[Hantu]]'s speed during a [[hunt]] is affected by the temperature of the room it is currently in. The colder the room, the faster it can move.

@@ -1,7 +1,6 @@
 # Kinetic Games
-# revid 25860  2026-12-18T09:45:54Z  by ReasonedOstrich012
-# 备注: Added missing word "Creative"
-# sha256 97f480d288f5d33dfab143ed498a892f135c8eded369be8ec6d22cd2b6960194  bytes 9191
+# revid 25861  2026-12-18T21:14:13Z  by Darkhooper
+# sha256 791a77cf513c437ba09987e46f77aba51a7bfaea63f14ffb0cacda5b2fcf8482  bytes 9115
 # 源: https://phasmophobia.fandom.com/api.php
 
 {{Infobox Studio
@@ -24,7 +23,7 @@ Kinetic Games currently has 66 members:
 *Pete Johnson - Production Manager
 *Ryan Wolfe (Wolfe) - Senior Producer
 *Hannah Wrigley - Associate Producer
-*Corey J. Dixon (cjdxn) - Associate Creative Director<ref name=":0">https://www.youtube.com/watch?v=a3VbxRkUJhU&t=1484s</ref>
+*Corey J. Dixon (cjdxn) - Associate Creative Director<ref>https://www.youtube.com/watch?v=a3VbxRkUJhU&t=1484s</ref>
 
 *Benjamin Lavender (Lavender) - Tech Director
 *Max Hayman (Max) - Lead Programmer
@@ -114,7 +113,7 @@ On 8 January 2026, Kinetic Games has announced the launch of '''Kinetic Publishi
 |-
 !2021
 |'''18 June:'''
-*Corey J. Dixon (cjdxn) as the Lead Artist, later became the Art Director
+*Corey J. Dixon (cjdxn) as the Lead Artist, later became the Art Director then Associate Creative Director
 *Benjamin Lavender (Lavender) as a Senior Developer, later became the Lead Programmer then the Tech Director
 |-
 !2022
@@ -206,7 +205,6 @@ On 8 January 2026, Kinetic Games has announced the launch of '''Kinetic Publishi
 *Joe James-Rikona as a Senior Gameplay Animator
 *Ben Jackson as a Junior QA
 *Katie Little as a Player Experience Specialist
-*Corey J. Dixon (cjdxn) as Art Director, later became Associate Creative Director<ref name=":0" />
 |}
 
 ==References==

@@ -1,6 +1,6 @@
 {
   "fmt": 2,
-  "updated": "2026-12-18T12:35:56.258Z",
+  "updated": "2026-12-18T21:28:34.458Z",
   "api": "https://phasmophobia.fandom.com/api.php",
   "pageCount": 384,
   "redirectCount": 57,
@@ -406,8 +406,8 @@
       "redirect": true
     },
     "Kinetic Games": {
-      "revid": 25860,
-      "ts": "2026-12-18T09:45:54Z",
+      "revid": 25861,
+      "ts": "2026-12-18T21:14:13Z",
       "redirect": false
     },
     "Dirty water": {
@@ -866,8 +866,8 @@
       "redirect": true
     },
     "Temperature": {
-      "revid": 24018,
-      "ts": "2026-06-28T21:46:31Z",
+      "revid": 25862,
+      "ts": "2026-12-18T21:28:16Z",
       "redirect": false
     },
     "Voice chat": {
