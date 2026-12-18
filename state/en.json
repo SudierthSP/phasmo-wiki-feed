@@ -1,6 +1,6 @@
 {
   "fmt": 2,
-  "updated": "2026-12-18T06:05:02.874Z",
+  "updated": "2026-12-18T12:35:56.258Z",
   "api": "https://phasmophobia.fandom.com/api.php",
   "pageCount": 384,
   "redirectCount": 57,
@@ -406,8 +406,8 @@
       "redirect": true
     },
     "Kinetic Games": {
-      "revid": 25574,
-      "ts": "2026-12-08T21:51:38Z",
+      "revid": 25860,
+      "ts": "2026-12-18T09:45:54Z",
       "redirect": false
     },
     "Dirty water": {
