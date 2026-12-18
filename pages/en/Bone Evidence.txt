@@ -1,7 +1,7 @@
 # Bone Evidence
-# revid 25809  2026-12-15T23:18:06Z  by FutureApollo765
-# 备注: Correct when the bone defaults to (0, 0, 0) after 32 attempts and which room is reported.
-# sha256 3cb488b32261cdfc3b6c338c03740065375bc965dfb391d529a1dc567f14a6fd  bytes 4789
+# revid 25844  2026-12-18T01:08:41Z  by Darkhooper
+# 备注: minor wording
+# sha256 5bb28d63bb41cd0840c9c9f89c0b016f8564735e5dd3cdf91f3372f0c721c7d8  bytes 4813
 # 源: https://phasmophobia.fandom.com/api.php
 
 {{Item Template
@@ -79,7 +79,7 @@ Bottom Shelf (Left to Right):
 ==Trivia==
 *Prior to [[0.4.0]], the model of the bone appeared to be the femur (thigh bone) of a chicken.
 *The skeleton that you collect is missing the Tibia; the main bone of the lower leg. The Fibula, which you can collect in game, is the smaller bone of the lower leg that does not carry any weight while walking. The equivalent two bones of the lower arm, the Radius and Ulna, can both be collected.
-*The game chooses a random point in a valid room's collider and searches for the nearest point on the bone navmesh within 1.5 metres. If it finds no point on the same floor or the spawn position lies outside the chosen collider, it tries again, possibly in a different room. If all 32 attempts fail, the game uses the last position found on the correct floor. It only defaults to (0, 0, 0) if no such position was found. The [[Ouija Board]] and the statistics screen report the last room selected, which may differ from the room where the bone is found.
+*The game chooses a random point in a valid room's collider and searches for the nearest point on the bone navmesh within 1.5 metres to spawn the bone. If it finds no point on the same floor or the spawn position lies outside the chosen collider, it tries again, possibly in a different room. If it fails 32 attempts, the game uses the last position found on the correct floor. The bone only defaults to (0, 0, 0) if no such position was found. The [[Ouija Board]] and the statistics screen report the last room selected, which may differ from the room where the bone is found.
 
 ==History==
 {| class="fandom-table"

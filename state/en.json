@@ -1,6 +1,6 @@
 {
   "fmt": 2,
-  "updated": "2026-12-18T00:55:22.174Z",
+  "updated": "2026-12-18T06:05:02.874Z",
   "api": "https://phasmophobia.fandom.com/api.php",
   "pageCount": 384,
   "redirectCount": 57,
@@ -101,8 +101,8 @@
       "redirect": false
     },
     "Ghost Writing": {
-      "revid": 25745,
-      "ts": "2026-12-13T16:47:18Z",
+      "revid": 25858,
+      "ts": "2026-12-18T04:05:59Z",
       "redirect": false
     },
     "Ghost": {
@@ -326,8 +326,8 @@
       "redirect": false
     },
     "Bone Evidence": {
-      "revid": 25809,
-      "ts": "2026-12-15T23:18:06Z",
+      "revid": 25844,
+      "ts": "2026-12-18T01:08:41Z",
       "redirect": false
     },
     "Difficulty": {

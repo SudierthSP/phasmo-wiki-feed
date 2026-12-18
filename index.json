@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-18T00:55:21.864Z",
+  "generated": "2026-12-18T06:05:02.548Z",
   "counts": {
     "en": 327,
     "zh": 290
@@ -135,8 +135,8 @@
       {
         "t": "Ghost Writing",
         "f": "pages/en/Ghost Writing.txt",
-        "b": 4998,
-        "r": 25745,
+        "b": 4933,
+        "r": 25858,
         "x": "{{Evidence_Infobox |image1=OpenBook_Patterns.gif|detected_by=[[Ghost Writing Book]] }}{{Quote|speaker=The Journal|quote=Some Ghosts are able to write inside of books if given the proper tools to do so.}} '''Ghost Writing"
       },
       {
@@ -436,8 +436,8 @@
       {
         "t": "Bone Evidence",
         "f": "pages/en/Bone Evidence.txt",
-        "b": 5095,
-        "r": 25809,
+        "b": 5038,
+        "r": 25844,
         "x": "{{Item Template |img=Bone_spine_0.4.0.png |imgcaption=A spine bone laying on the ground. }}The bone is a collectible item that can be found on all maps. ==Mechanics== Every contract, one bone will spawn in a random locat"
       },
       {

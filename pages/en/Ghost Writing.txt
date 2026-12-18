@@ -1,7 +1,7 @@
 # Ghost Writing
-# revid 25745  2026-12-13T16:47:18Z  by FutureApollo765
-# 备注: Correct the writing interval and the number of Tier II writing patterns.
-# sha256 f81e75927751928bb5c461952138ce407d033d266f7dec18b7ef8cc44861b799  bytes 4709
+# revid 25858  2026-12-18T04:05:59Z  by Darkhooper
+# 备注: added image for 7th tier 2 writing
+# sha256 c2411ee946f53bc0c1f227a46096b3156adb1fbc903e43ad9963bf13a0a109d8  bytes 4687
 # 源: https://phasmophobia.fandom.com/api.php
 
 {{Evidence_Infobox
@@ -95,24 +95,25 @@ Taking a photo of the Ghost Writing Book after it has been written in will yield
 ==Writing Patterns==
 ;Tier I
 <gallery>
-T1BookWriting1.png|Violent Scribbles
-T1BookWriting2.png|Asking for help
+T1BookWriting1.png|Asking for help
+T1BookWriting2.png|Violent Scribbles
 T1BookWriting3.png|Promise
 </gallery>
 ;Tier II
 <gallery>
-OpenBook_Writing1_Render.png|Asking for help 1
-OpenBook_Writing2_Render.png|Violent Scribbles
-OpenBook_Writing3_Render.png|Asking for help 2
-OpenBook_Writing4_Render.png|Unintelligible
-OpenBook_Writing5_Render.png|Fleeing the sun
-OpenBook_Writing6_Render.png|"Run" "Help" "See" Etc.
+T2BookWriting1.png|Asking for help 1
+T2BookWriting2.png|Violent Scribbles
+T2BookWriting3.png|Asking for help 2
+T2BookWriting4.png|Unintelligible 1
+T2BookWriting5.png|Unintelligible 2
+T2BookWriting6.png|Fleeing the sun
+T2BookWriting7.png|"Run" "Help" "See" Etc.
 </gallery>
 ;Tier III
 <gallery>
-T3BookWriting1.png|666
-T3BookWriting2.png|Ritual
-T3BookWriting3.png|Pentagram
+T3BookWriting1.png|Pentagram
+T3BookWriting2.png|666
+T3BookWriting3.png|Ritual
 </gallery>
 
 ==Trivia==
