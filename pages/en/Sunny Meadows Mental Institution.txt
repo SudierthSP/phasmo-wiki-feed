@@ -1,7 +1,7 @@
 # Sunny Meadows Mental Institution
-# revid 25399  2026-11-26T00:42:30Z  by Darkhooper
-# 备注: boilers
-# sha256 1f1143dea56e2df160deb6dcf3aeec373a2947a96459db7cb98e9907c9f6b609  bytes 30032
+# revid 25863  2026-12-18T21:33:07Z  by Darkhooper
+# 备注: added trivia about boilers
+# sha256 3ba87de54cd7575fc0dc2849c4d296161387c68cfeace2a2929a3dd197a9c3e4  bytes 30139
 # 源: https://phasmophobia.fandom.com/api.php
 
 {{Location
@@ -864,6 +864,7 @@ The Apocalypse Challenge can only be completed in Sunny Meadows. This is indicat
 *Female Day Room, Male Day Room, as well as West Visitors' Room each have a standing lamp that needs to be turned on in addition to the main room lights for full sanity drain prevention.
 *The stairs in Right Entrance Stairwell look to lead to a possible upper floor, however they are blocked up.
 *The same variation of Sunny Meadows Restricted cannot be chosen twice in a row.
+*A lit boiler in Boiler House will have a temperature between {{Temperature|333}} and {{Temperature|667}}.
 
 ==Easter eggs==
 *The map contains various elements which seems to be telling the story of one of the [[Ghost Model|ghost models]], semi-officially named ''Patient 07''.

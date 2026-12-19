@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-18T21:28:34.155Z",
+  "generated": "2026-12-19T00:48:48.509Z",
   "counts": {
     "en": 327,
     "zh": 290
@@ -1234,8 +1234,8 @@
       {
         "t": "Sunny Meadows Mental Institution",
         "f": "pages/en/Sunny Meadows Mental Institution.txt",
-        "b": 30271,
-        "r": 25399,
+        "b": 30397,
+        "r": 25863,
         "x": "{{Location |img=Smmi updated1.png |imgcaption=Main entrance porch. |mapsize=Large |floors=2 |unlocklevel=17 |rooms=69 (Total) *1F: 44 *B: 22 *Staircases: 3 *53 possible ghost rooms |exits=1 |faucets=22 |videofeeds=8 |key"
       },
       {

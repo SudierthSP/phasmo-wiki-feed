@@ -1,6 +1,6 @@
 {
   "fmt": 2,
-  "updated": "2026-12-18T21:28:34.458Z",
+  "updated": "2026-12-19T00:48:48.978Z",
   "api": "https://phasmophobia.fandom.com/api.php",
   "pageCount": 384,
   "redirectCount": 57,
@@ -1006,8 +1006,8 @@
       "redirect": false
     },
     "Sunny Meadows Mental Institution": {
-      "revid": 25399,
-      "ts": "2026-11-26T00:42:30Z",
+      "revid": 25863,
+      "ts": "2026-12-18T21:33:07Z",
       "redirect": false
     },
     "0.6.2.3": {
