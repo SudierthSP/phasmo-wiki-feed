@@ -1,8 +1,8 @@
 {
-  "generated": "2026-12-19T00:48:48.509Z",
+  "generated": "2026-12-19T11:17:53.574Z",
   "counts": {
     "en": 327,
-    "zh": 290
+    "zh": 291
   },
   "langs": {
     "en": [
@@ -4326,6 +4326,13 @@
         "b": 941,
         "r": 4359,
         "x": "{{Infobox Version | release_date=2026年12月9日 | previous_major_version=[[0.21.0]] }} '''0.21.0.1''' 是于 2026 年 12 月 9 日面向所有平台发布的热修更新。<ref>[https://www.kineticgames.co.uk/news/phasmophobia-hotfix-v0.21.0.1 Kinetic Games，《Pha"
+      },
+      {
+        "t": "0.21.1.0",
+        "f": "pages/zh/0.21.1.0.txt",
+        "b": 4100,
+        "r": 4421,
+        "x": "{{Infobox Version | release_date=2026年12月17日 | previous_major_version=[[0.21.0]] | previous_minor_version=[[0.21.0.1]] | next_minor_version= | next_major_version= }}'''0.21.1.0'''是于2026年12月17日发布的小型更新。<ref>[https://www.ki"
       }
     ]
   }

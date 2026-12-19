@@ -1,8 +1,8 @@
 {
   "fmt": 2,
-  "updated": "2026-12-19T00:48:51.741Z",
+  "updated": "2026-12-19T11:17:55.497Z",
   "api": "https://phasmophobia.fandom.com/zh/api.php",
-  "pageCount": 332,
+  "pageCount": 333,
   "redirectCount": 42,
   "pages": {
     "恐鬼症 Wiki": {
@@ -1663,6 +1663,11 @@
     "0.21.0.1": {
       "revid": 4359,
       "ts": "2026-12-11T00:35:24Z",
+      "redirect": false
+    },
+    "0.21.1.0": {
+      "revid": 4421,
+      "ts": "2026-12-19T07:04:43Z",
       "redirect": false
     }
   }
