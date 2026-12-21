@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-19T11:17:53.574Z",
+  "generated": "2026-12-21T03:25:07.076Z",
   "counts": {
     "en": 327,
     "zh": 291
@@ -464,8 +464,8 @@
       {
         "t": "Sanity",
         "f": "pages/en/Sanity.txt",
-        "b": 9450,
-        "r": 25767,
+        "b": 9607,
+        "r": 25864,
         "x": "'''Sanity''' is a value which determines a number of things during gameplay. Sanity usually begins at 100% at the start of a game and decreases as the game progresses. The lower the average sanity, the more likely a ghos"
       },
       {

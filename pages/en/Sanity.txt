@@ -1,7 +1,7 @@
 # Sanity
-# revid 25767  2026-12-13T18:33:35Z  by Darkhooper
-# 备注: no setup phase sanity protection for starting sanity at 75 or 50 might be unintended
-# sha256 fd6d215892f8e32103f1bf7fd70118607d4caec5b4a3432bca3d5edd0c76cf89  bytes 9161
+# revid 25864  2026-12-21T00:00:34Z  by Darkhooper
+# 备注: added trivia about ghost checking sanity on host client (testable with Banshee)
+# sha256 1d1e5ab9d5d52aa3795f95dde7dbb1189fe852e25f0c3efdb16e88ed0f4d90f6  bytes 9323
 # 源: https://phasmophobia.fandom.com/api.php
 
 '''Sanity''' is a value which determines a number of things during gameplay. Sanity usually begins at 100% at the start of a game and decreases as the game progresses. The lower the average sanity, the more likely a ghost is to perform certain actions.
@@ -112,7 +112,8 @@ Sanity can be directly gained or lost through certain equipment:
 
 ==Trivia==
 *Previously, witnessing a ghost manifestation, humming, or whispering increased sanity by 25%. This was a known bug which was fixed in [[0.176.28|Post Launch Update #3]].
-*Internally, ''insanity'' is used for some mechanics, instead of looking directly at sanity. Insanity is simply 100% - sanity.
+*For every mechanic related to sanity, such as activity and hunt attempts, the ghost checks the sanities that are stored on the host's client.
+*Internally, ''insanity'' is used for some mechanics, instead of looking directly at sanity. Insanity is simply <math>100 - \text{sanity}</math>.
 
 ==History==
 {| class="fandom-table"
