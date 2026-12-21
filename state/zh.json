@@ -1,6 +1,6 @@
 {
   "fmt": 2,
-  "updated": "2026-12-21T03:25:10.141Z",
+  "updated": "2026-12-21T20:05:46.941Z",
   "api": "https://phasmophobia.fandom.com/zh/api.php",
   "pageCount": 333,
   "redirectCount": 42,
@@ -36,8 +36,8 @@
       "redirect": true
     },
     "鬼魂": {
-      "revid": 4418,
-      "ts": "2026-12-13T20:17:49Z",
+      "revid": 4425,
+      "ts": "2026-12-21T12:22:26Z",
       "redirect": false
     },
     "女妖": {
@@ -1481,8 +1481,8 @@
       "redirect": false
     },
     "奥班博": {
-      "revid": 4097,
-      "ts": "2026-03-15T07:05:02Z",
+      "revid": 4422,
+      "ts": "2026-12-21T11:26:37Z",
       "redirect": false
     },
     "达魇": {

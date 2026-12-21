@@ -1,7 +1,7 @@
 # 鬼魂
-# revid 4418  2026-12-13T20:17:49Z  by FutureApollo765
-# 备注: 依英文站 Ghost（r25770）及辨鬼指南（r25791）同步各鬼种的特征和弱点，修复加鲁、达魇的证据图标链接
-# sha256 f17d3403fb135c0bcbc573310d3de8cdb075dff5856f9d10ee3bff7aa5178a75  bytes 21164
+# revid 4425  2026-12-21T12:22:26Z  by Fanta1109
+# 备注: /* 证据 */
+# sha256 bc1c761c4b52d73efebb0d0e39bc396dc70ae2d98cc56172ba81087eb96acc31  bytes 21177
 # 源: https://phasmophobia.fandom.com/zh/api.php
 
 {{stub}}
@@ -337,7 +337,7 @@
 |-
 | style="text-align:left;" |[[达魇]]||[[File:EMFReader_Render.png|24x24px|link=EMF 5级]]||[[File:GhostOrb_Sprite.png|24x24px|link=灵球]]||[[File:SpiritBox_Render.png|24x24px|link=通灵盒]]|| || || ||
 |-
-| style="text-align:left;" |[[阿斯旺]]|| || || ||[[File:Thermometer_Render.png|24x24px|link=刺骨寒温]]|| ||[[File:ClosedBook_Render.png|24x24px|link=鬼魂笔迹]]||[[File:DOTS_projector_sprite.webp|24x24px|link=点阵投影仪]]
+| style="text-align:left;" |[[阿斯旺|-{阿斯旺}-]]|| || || ||[[File:Thermometer_Render.png|24x24px|link=刺骨寒温]]|| ||[[File:ClosedBook_Render.png|24x24px|link=鬼魂笔迹]]||[[File:DOTS_projector_sprite.webp|24x24px|link=点阵投影仪]]
 |-
 | style="text-align:left;" |[[盲灵]]|| ||[[File:GhostOrb_Sprite.png|24x24px|link=灵球]]||[[File:SpiritBox_Render.png|24x24px|link=通灵盒]]|| ||[[File:Fingerprints_3.png|24x24px|link=紫外线]]|| ||
 |-
@@ -347,7 +347,6 @@
 请查阅[[证据]]条目或鬼魂页面获取辨别不同鬼魂的详细信息。
 
 上表可随意排序。 [https://meta.wikimedia.org/wiki/Help:Sorting#Secondary_sortkey 按第二列排序]可保留首行顺序（按Shift键）。这可以连续对后几行排序。
-
 
 ==随机特征==
 这些随机生成的特征通常与鬼魂类型无关。 
