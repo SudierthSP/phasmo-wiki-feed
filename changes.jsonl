@@ -1608,3 +1608,4 @@
 {"ts":"2026-12-21T03:25:07.475Z","lang":"en","title":"Sanity","revid":25864,"prevRevid":25767,"kind":"edit","user":"Darkhooper","comment":"added trivia about ghost checking sanity on host client (testable with Banshee)","bytes":9323,"pageTs":"2026-12-21T00:00:34Z"}
 {"ts":"2026-12-21T20:05:46.941Z","lang":"zh","title":"鬼魂","revid":4425,"prevRevid":4418,"kind":"edit","user":"Fanta1109","comment":"/* 证据 */","bytes":21177,"pageTs":"2026-12-21T12:22:26Z"}
 {"ts":"2026-12-21T20:05:46.941Z","lang":"zh","title":"奥班博","revid":4422,"prevRevid":4097,"kind":"edit","user":"Fanta1109","comment":"/* 猎杀 */","bytes":3740,"pageTs":"2026-12-21T11:26:37Z"}
+{"ts":"2026-12-22T02:06:18.854Z","lang":"en","title":"Hunt","revid":25865,"prevRevid":25821,"kind":"edit","user":"Darkhooper","comment":"Added Kormos in Ghost-specific detection behaviours section","bytes":34932,"pageTs":"2026-12-22T01:50:34Z"}

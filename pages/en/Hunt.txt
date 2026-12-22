@@ -1,7 +1,7 @@
 # Hunt
-# revid 25821  2026-12-16T06:57:43Z  by Darkhooper
-# 备注: removed link to Raiju as there is one right above / corrected Deogen's speed without target
-# sha256 a50b5822bd082eb445becf2e7433db96968862d4cade1484a140bc2dc0f792d5  bytes 34735
+# revid 25865  2026-12-22T01:50:34Z  by Darkhooper
+# 备注: Added Kormos in Ghost-specific detection behaviours section
+# sha256 ebcfadb0627f3b9efa77ab6a59a6d18a66f3f8aa368aa3a18ef13da23ce24668  bytes 34932
 # 源: https://phasmophobia.fandom.com/api.php
 
 <div class="mw-collapsible mw-collapsed" style="width:400px; margin-left:1%; float:right; text-align:right">
@@ -312,7 +312,8 @@ Using the Monkey Paw's "I wish to be safe" will enable the ghost to detect the w
 =====Ghost-specific detection behaviours=====
 Some ghosts have different behaviours in terms of detecting players during hunts:
 *If the [[Banshee]]'s target is currently within the investigation area, it cannot detect nor kill non-targets.
-*The Deogen always has LoS with all players, meaning it always knows everyone's location.
+*The [[Deogen]] always has LoS with all players, meaning it always knows everyone's location.
+*The [[Kormos]] can detect footsteps emitted by players within 10, 15, or 30 metres, depending on if the players are walking while crouched, walking while standing, or sprinting, respectively.
 *Incense blinds [[Moroi]] for 7 seconds.
 *The [[Yokai]] can only detect voices and electronics within 2.5 meters of it, instead of the respective 9 and 7.5 metres.
 

@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-21T20:05:44.832Z",
+  "generated": "2026-12-22T02:06:18.493Z",
   "counts": {
     "en": 327,
     "zh": 291
@@ -23,8 +23,8 @@
       {
         "t": "Hunt",
         "f": "pages/en/Hunt.txt",
-        "b": 35030,
-        "r": 25821,
+        "b": 35195,
+        "r": 25865,
         "x": "<div class=\"mw-collapsible mw-collapsed\" style=\"width:400px; margin-left:1%; float:right; text-align:right\"> '''<span style=\"color:#efcf00\">This image has flashing lights.</span>'''<div class=\"mw-collapsible-content\">[[F"
       },
       {
