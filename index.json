@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-22T21:36:59.112Z",
+  "generated": "2026-12-23T01:44:42.320Z",
   "counts": {
     "en": 327,
     "zh": 291
@@ -1283,8 +1283,8 @@
       {
         "t": "Options",
         "f": "pages/en/Options.txt",
-        "b": 7559,
-        "r": 25760,
+        "b": 7542,
+        "r": 25870,
         "x": "Users can change several '''options''' in-game. == Game == {| class=\"fandom-table\" !Option !Description !Default |- |Text |Sets the game language for most interfaces.<br>Supported languages: English, Brazilian Portuguese"
       },
       {

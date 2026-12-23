@@ -1,7 +1,7 @@
 # Options
-# revid 25760  2026-12-13T16:52:02Z  by FutureApollo765
-# 备注: List the Voice and System Voice options on Windows and clarify the Danish setting.
-# sha256 f6900fd90336aef638d48257276f0aad4dd93d57609dc74a959b9938f8f80d39  bytes 7266
+# revid 25870  2026-12-22T23:39:33Z  by Darkhooper
+# 备注: this setting was changed from "Adaption" to "Adaptation" in the game
+# sha256 973e69e88309af70b2319959977f910119e8b6d31efcf391e0a1ddfa8e2759cd  bytes 7268
 # 源: https://phasmophobia.fandom.com/api.php
 
 Users can change several '''options''' in-game.
@@ -276,7 +276,7 @@ Users can change several '''options''' in-game.
 |Creates a blue-red effect around edges of objects.<br>Doesn't show in VR.
 |On
 |-
-|Eye Adaption
+|Eye Adaptation
 |Simulates the eyes adjusting to light or dark areas over time.
 |''Depends on device capabilities''
 |-

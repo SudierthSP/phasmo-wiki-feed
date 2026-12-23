@@ -1,6 +1,6 @@
 {
   "fmt": 2,
-  "updated": "2026-12-22T21:36:59.470Z",
+  "updated": "2026-12-23T01:44:42.647Z",
   "api": "https://phasmophobia.fandom.com/api.php",
   "pageCount": 384,
   "redirectCount": 57,
@@ -1041,8 +1041,8 @@
       "redirect": false
     },
     "Options": {
-      "revid": 25760,
-      "ts": "2026-12-13T16:52:02Z",
+      "revid": 25870,
+      "ts": "2026-12-22T23:39:33Z",
       "redirect": false
     },
     "Apocalypse Challenge": {
