@@ -1,6 +1,6 @@
 {
   "fmt": 2,
-  "updated": "2026-12-23T01:44:42.647Z",
+  "updated": "2026-12-23T20:49:00.669Z",
   "api": "https://phasmophobia.fandom.com/api.php",
   "pageCount": 384,
   "redirectCount": 57,
@@ -1836,8 +1836,8 @@
       "redirect": false
     },
     "Kormos": {
-      "revid": 25661,
-      "ts": "2026-12-10T23:41:00Z",
+      "revid": 25871,
+      "ts": "2026-12-23T16:08:11Z",
       "redirect": false
     },
     "0.17.1.1": {
