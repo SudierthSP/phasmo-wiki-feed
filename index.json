@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-24T01:01:57.656Z",
+  "generated": "2026-12-26T20:36:07.140Z",
   "counts": {
     "en": 327,
     "zh": 291
@@ -1010,8 +1010,8 @@
       {
         "t": "Haunted Mirror",
         "f": "pages/en/Haunted Mirror.txt",
-        "b": 3802,
-        "r": 25778,
+        "b": 3734,
+        "r": 25875,
         "x": "{{Item_Template |img=Cursed Mirror.jpg |imgcaption= |uses= |description= }}{{Quote|speaker=Objective Board|quote=This mirror made me feel...weird.}} The '''Haunted Mirror''' is a [[Cursed Possession|cursed possession]] t"
       },
       {
