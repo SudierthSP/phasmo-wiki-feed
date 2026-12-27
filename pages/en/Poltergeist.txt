@@ -1,7 +1,7 @@
 # Poltergeist
-# revid 25820  2026-12-15T23:56:30Z  by FutureApollo765
-# 备注: Correct who loses sanity during a multithrow and how the 2% loss per item is counted.
-# sha256 96a2883b7471b7d02d3ab2dfa6c072f005799f9db8000ee0db431609dbe4ecb6  bytes 8250
+# revid 25886  2026-12-27T10:30:06Z  by FutureApollo765
+# 备注: Account for voice-command interactions when ruling out a Poltergeist.
+# sha256 936c16c5e3032a66d3457a439d499a5fe7605cfd6b2193100a2b4ca6b8fd2707  bytes 9269
 # 源: https://phasmophobia.fandom.com/api.php
 
 {{Ghost
@@ -20,9 +20,11 @@
 
 ==Behaviour==
 ===Activity===
-When [[Interaction|interacting]] with a [[prop]], the Poltergeist first has a 20% chance to throw it, provided the prop can be thrown. This makes it more likely to throw props than other ghosts.
+When [[Interaction|interacting]] with a [[prop]], the Poltergeist has a 20% chance to throw it. If this chance fails or if the prop cannot be thrown, it will enter the [[Ghost Room|favourite room]] state.
 
 If the "Throw something" [[Voice chat#Voice commands|voice command]] succeeds, the Poltergeist has a 10% chance to throw two items instead of one.
+
+The Poltergeist is unable to ''use'' props. This is likely a bug and this means it is unable to ignite [[Fire Source|fire sources]], create [[Dirty Water|dirty water]], trigger the [[car]] alarm, teleport [[toy]]s, move [[mannequin]]s, throw [[Ghost Writing Book]]s, etc. The voice commands "Turn this on" and "Turn this off" are not affected by this inability and can still force the Poltergeist to turn on or off some props.
 
 The Poltergeist throws items with a stronger force than with other ghosts:
 {| class="fandom-table"
@@ -42,7 +44,7 @@ The Poltergeist throws items with a stronger force than with other ghosts:
 |}
 
 ===Ability===
-The Poltergeist will occasionally use an ability that makes it throw all items within its [[interaction]] range at once, creating an [[EMF]] level 2 reading at the level of the ghost's head (the thrown items themselves generate EMF 3). Players in the same room as the Poltergeist or in its line of sight lose 2% [[sanity]] for each item it attempts to throw. The Poltergeist can use this ability even while the lights in its current room are on, and even if there are no items nearby.
+The Poltergeist will occasionally use an ability that makes it throw all items within its [[interaction]] range at once, creating an [[EMF]] level 2 reading at the level of the ghost's head (the thrown items themselves generate EMF 3). Players in the same room as the Poltergeist or in its line of sight<ref group="note">This is currently bugged for players in line of sight and only players in the same room as the Poltergeist will lose sanity from this ability.</ref> lose 2% [[sanity]] for each item it attempts to throw. The Poltergeist can use this ability even while the lights in its current room are on, and even if there are no items nearby.
 
 <center><gallery>
 File:Poltergeist Throw 1.gif|Direct throw variant
@@ -73,6 +75,8 @@ These are the strengths and weaknesses as listed in the [[journal]]:
 
 ==Strategies==
 ===Identification===
+Since the Poltergeist cannot normally use [[prop]]s, witnessing the ghost knocking on a window, triggering a [[car]] alarm, lighting up a [[Fire Source|fire source]], producing [[Dirty Water|dirty water]], turning on a [[radio]], throwing a [[Ghost Writing Book]], etc., rules out a Poltergeist unless the interaction was caused by a [[Voice chat#Voice commands|voice command]].
+
 Taking advantage of the Poltergeist's abilities, one can scatter multiple objects around in its room. If one object is seen being flung with force across the room, or multiple objects are thrown at once, then it is probably a Poltergeist. Note that there is some overlap of how hard regular ghosts can throw and how hard a Poltergeist can throw; this trait is harder to discern in small rooms.
 *It is generally better to build multiple small piles spread out rather than one large pile; if the Poltergeist is not near the pile, it will not affect the pile at all.
 
@@ -126,6 +130,8 @@ The Poltergeist can also be identified during a hunt. By scattering multiple obj
 
 ==References==
 {{Reflist}}
+==Notes==
+{{Reflist|group="note"}}
 {{Ghost nav}}
 [[ru:Полтергейст]]
 [[fr:Poltergeist]]

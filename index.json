@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-27T05:37:07.643Z",
+  "generated": "2026-12-27T12:05:10.928Z",
   "counts": {
     "en": 327,
     "zh": 291
@@ -23,8 +23,8 @@
       {
         "t": "Hunt",
         "f": "pages/en/Hunt.txt",
-        "b": 35195,
-        "r": 25865,
+        "b": 35228,
+        "r": 25885,
         "x": "<div class=\"mw-collapsible mw-collapsed\" style=\"width:400px; margin-left:1%; float:right; text-align:right\"> '''<span style=\"color:#efcf00\">This image has flashing lights.</span>'''<div class=\"mw-collapsible-content\">[[F"
       },
       {
@@ -205,8 +205,8 @@
       {
         "t": "Poltergeist",
         "f": "pages/en/Poltergeist.txt",
-        "b": 8550,
-        "r": 25820,
+        "b": 9553,
+        "r": 25886,
         "x": "{{Ghost |image1=Poltergeist Discovered.jpg |strength=*Sanity decrease stacks up during multithrow interactions |abiliti(es)=*Can throw multiple objects at once *Can throw a single object farther with great force |weaknes"
       },
       {
@@ -359,8 +359,8 @@
       {
         "t": "Ghost Writing Book",
         "f": "pages/en/Ghost Writing Book.txt",
-        "b": 5725,
-        "r": 25744,
+        "b": 5883,
+        "r": 25880,
         "x": "{{Equipment Template | tier i img=WritingBook090_T1.png | tier ii img=WritingBook090_T2.png | tier iii img=WritingBook090_T3.png | price=$40 | maxamount=2 | uses=1 | starter=Yes | tier i level= | tier ii level=23 | tier "
       },
       {
@@ -464,8 +464,8 @@
       {
         "t": "Sanity",
         "f": "pages/en/Sanity.txt",
-        "b": 9607,
-        "r": 25864,
+        "b": 9582,
+        "r": 25884,
         "x": "'''Sanity''' is a value which determines a number of things during gameplay. Sanity usually begins at 100% at the start of a game and decreases as the game progresses. The lower the average sanity, the more likely a ghos"
       },
       {
@@ -1080,8 +1080,8 @@
       {
         "t": "Voice chat",
         "f": "pages/en/Voice chat.txt",
-        "b": 7509,
-        "r": 25878,
+        "b": 7447,
+        "r": 25883,
         "x": "'''Voice chat''' is the primary mode of communication in ''Phasmophobia''. ==Player chat== Voice chat is used to communicate between players. ''Phasmophobia'' uses the Vivox voice chat system. [[Death|Dead]] players can "
       },
       {
@@ -2172,8 +2172,8 @@
       {
         "t": "Kormos",
         "f": "pages/en/Kormos.txt",
-        "b": 8438,
-        "r": 25874,
+        "b": 8407,
+        "r": 25887,
         "x": "{{Ghost |image1= |strength=*Higher hunt sanity threshold when nearby players sprint outside hunts. *Can detect a player's footsteps from far away during a hunt. |weakness(es)=*Nearly blind and cannot see still players or"
       },
       {

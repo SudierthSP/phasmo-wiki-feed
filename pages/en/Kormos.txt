@@ -1,7 +1,7 @@
 # Kormos
-# revid 25874  2026-12-24T00:59:13Z  by Darkhooper
-# 备注: clarified sanity threshold being *temporarily* increased / simplified "not travelling to waypoint" as "wandering phase"
-# sha256 a36c634c5da40b0d08390a6f255ff29e64ca01bce973e8300d65ad8d93b06f7e  bytes 8114
+# revid 25887  2026-12-27T10:30:27Z  by FutureApollo765
+# 备注: Clarify when the additional path length check applies to footsteps.
+# sha256 7fefaf667a192afe40875d1c401946b0a1e86e79f3e5beedf1e2f04bdfddd256  bytes 8130
 # 源: https://phasmophobia.fandom.com/api.php
 
 {{Ghost
@@ -33,7 +33,7 @@ The Kormos has a base speed of 1.7 m/s. Its current speed is multiplied by 1.3 i
 ====Sound Detection====
 Additionally to the detection from voice and electronics, the Kormos has a heightened hearing that allows it to detect footsteps sounds emitted by nearby players. Other types of sounds such as the player's breathing or an object throw do not count. The game stores only one sound per player.
 
-Every second starting from the beginning of the hunt, excluding the grace period and an [[Incense]]'s blinding effect, the Kormos will use a "hearing pulse" that first clears a list of detected sounds before checking again for recently emitted footstep sounds. The check is successful if a sound (lasting approximately 0.2-0.4 seconds) overlaps with the hearing pulse. A sound will however be ignored if it has been emitted outside of the corresponding detection range listed in the table below, if the sound is not located on the same floor as the ghost, or if the pathing distance between the ghost and the sound's location is strictly greater than 1.5 times the corresponding detection range. Valid sounds are added to the list of detected sounds.
+Every second starting from the beginning of the hunt, excluding the grace period and an [[Incense]]'s blinding effect, the Kormos will use a "hearing pulse" that first clears a list of detected sounds before checking again for recently emitted footstep sounds. The check is successful if a sound (lasting approximately 0.2-0.4 seconds) overlaps with the hearing pulse. A sound will however be ignored if it has been emitted outside of the corresponding detection range listed in the table below or if the sound is not located on the same floor as the ghost. If the source of the footsteps is obstructed, the Kormos must also have a complete path to it no longer than 1.5 times the corresponding detection range. Valid sounds are added to the list of detected sounds.
 {| class="fandom-table"
 !Priority
 !Player movement

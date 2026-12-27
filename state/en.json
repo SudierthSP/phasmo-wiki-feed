@@ -1,6 +1,6 @@
 {
   "fmt": 2,
-  "updated": "2026-12-27T05:37:08.007Z",
+  "updated": "2026-12-27T12:05:11.272Z",
   "api": "https://phasmophobia.fandom.com/api.php",
   "pageCount": 384,
   "redirectCount": 57,
@@ -16,8 +16,8 @@
       "redirect": false
     },
     "Hunt": {
-      "revid": 25865,
-      "ts": "2026-12-22T01:50:34Z",
+      "revid": 25885,
+      "ts": "2026-12-27T10:29:10Z",
       "redirect": false
     },
     "Evidence": {
@@ -156,8 +156,8 @@
       "redirect": false
     },
     "Poltergeist": {
-      "revid": 25820,
-      "ts": "2026-12-15T23:56:30Z",
+      "revid": 25886,
+      "ts": "2026-12-27T10:30:06Z",
       "redirect": false
     },
     "UV Light": {
@@ -271,8 +271,8 @@
       "redirect": false
     },
     "Ghost Writing Book": {
-      "revid": 25744,
-      "ts": "2026-12-13T16:47:05Z",
+      "revid": 25880,
+      "ts": "2026-12-27T06:42:28Z",
       "redirect": false
     },
     "Setup Phase": {
@@ -346,8 +346,8 @@
       "redirect": false
     },
     "Sanity": {
-      "revid": 25864,
-      "ts": "2026-12-21T00:00:34Z",
+      "revid": 25884,
+      "ts": "2026-12-27T10:27:49Z",
       "redirect": false
     },
     "Ghost Event": {
@@ -871,8 +871,8 @@
       "redirect": false
     },
     "Voice chat": {
-      "revid": 25878,
-      "ts": "2026-12-27T05:37:06Z",
+      "revid": 25883,
+      "ts": "2026-12-27T07:57:58Z",
       "redirect": false
     },
     "0.5.2.0": {
@@ -1836,8 +1836,8 @@
       "redirect": false
     },
     "Kormos": {
-      "revid": 25874,
-      "ts": "2026-12-24T00:59:13Z",
+      "revid": 25887,
+      "ts": "2026-12-27T10:30:27Z",
       "redirect": false
     },
     "0.17.1.1": {

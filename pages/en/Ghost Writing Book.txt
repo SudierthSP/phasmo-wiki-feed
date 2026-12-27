@@ -1,7 +1,7 @@
 # Ghost Writing Book
-# revid 25744  2026-12-13T16:47:05Z  by FutureApollo765
-# 备注: Correct the interval between writing attempts and fix a typo.
-# sha256 7e1486a4eea726fdf5447ec890fbf8f7184960b16d759a1da83dcd8cad56bbfa  bytes 5442
+# revid 25880  2026-12-27T06:42:28Z  by Darkhooper
+# 备注: added trivia section and trivia about the book not being a throwable prop.
+# sha256 e4147d3c9fff5cc00a9e61d5c399233276bdac255722e2c7bd6f9acfb6be7244  bytes 5592
 # 源: https://phasmophobia.fandom.com/api.php
 
 {{Equipment Template
@@ -53,6 +53,9 @@ Taking a photo of the Ghost Writing Book after it has been written in will yield
 <gallery>
 File:SatanicBook.png|thumb|Old writing book model and one of the symbol writings
 </gallery>
+
+==Trivia==
+*The Ghost Writing Book is not a true throwable prop. For a ghost to throw the book, it has to try to use it rather than try to throw it.
 
 ==History==
 {| class="fandom-table"

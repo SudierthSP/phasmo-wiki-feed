@@ -1,7 +1,6 @@
 # Voice chat
-# revid 25878  2026-12-27T05:37:06Z  by Darkhooper
-# 备注: added a Notes column to the voice commands table
-# sha256 d69964fca7cbcf4301c960c6b9ccc2934f3db9d76982ad4d3ea420e806d24986  bytes 7252
+# revid 25883  2026-12-27T07:57:58Z  by Darkhooper
+# sha256 12ecac2a1d24e206a1b1407f0d118ef6c36e2df28c136c9752265565527a275d  bytes 7249
 # 源: https://phasmophobia.fandom.com/api.php
 
 '''Voice chat''' is the primary mode of communication in ''Phasmophobia''.
@@ -82,7 +81,7 @@ The following is a list of all possible voice commands:
 |"Turn this on"
 |Turning an interactable object on
 |rowspan="2"|
-*The chosen prop will be the closest one to the player, ignoring the ghost's interaction range.
+*The chosen prop will be the closest one to the player within the ghost's interaction range.
 *The chosen prop can only be a prop that has two states (i.e. can only be turned on or off), such as a [[car]], a [[radio]], or [[Dirty Water|dirty water]].
 |-
 |"Turn this off"
