@@ -1,6 +1,6 @@
 {
   "fmt": 2,
-  "updated": "2026-12-26T20:36:07.483Z",
+  "updated": "2026-12-27T05:37:08.007Z",
   "api": "https://phasmophobia.fandom.com/api.php",
   "pageCount": 384,
   "redirectCount": 57,
@@ -811,8 +811,8 @@
       "redirect": false
     },
     "Haunted Mirror": {
-      "revid": 25875,
-      "ts": "2026-12-26T19:38:04Z",
+      "revid": 25876,
+      "ts": "2026-12-27T02:45:31Z",
       "redirect": false
     },
     "Tarot Cards": {
@@ -871,8 +871,8 @@
       "redirect": false
     },
     "Voice chat": {
-      "revid": 25794,
-      "ts": "2026-12-13T20:28:20Z",
+      "revid": 25878,
+      "ts": "2026-12-27T05:37:06Z",
       "redirect": false
     },
     "0.5.2.0": {

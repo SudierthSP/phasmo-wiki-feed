@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-26T20:36:07.140Z",
+  "generated": "2026-12-27T05:37:07.643Z",
   "counts": {
     "en": 327,
     "zh": 291
@@ -1010,8 +1010,8 @@
       {
         "t": "Haunted Mirror",
         "f": "pages/en/Haunted Mirror.txt",
-        "b": 3734,
-        "r": 25875,
+        "b": 3727,
+        "r": 25876,
         "x": "{{Item_Template |img=Cursed Mirror.jpg |imgcaption= |uses= |description= }}{{Quote|speaker=Objective Board|quote=This mirror made me feel...weird.}} The '''Haunted Mirror''' is a [[Cursed Possession|cursed possession]] t"
       },
       {
@@ -1080,8 +1080,8 @@
       {
         "t": "Voice chat",
         "f": "pages/en/Voice chat.txt",
-        "b": 7002,
-        "r": 25794,
+        "b": 7509,
+        "r": 25878,
         "x": "'''Voice chat''' is the primary mode of communication in ''Phasmophobia''. ==Player chat== Voice chat is used to communicate between players. ''Phasmophobia'' uses the Vivox voice chat system. [[Death|Dead]] players can "
       },
       {

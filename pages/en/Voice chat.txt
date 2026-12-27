@@ -1,6 +1,7 @@
 # Voice chat
-# revid 25794  2026-12-13T20:28:20Z  by Darkhooper
-# sha256 58020464b0fc7dd84c0e28139a916c342097bce1f2577951d4c96c7c61d82158  bytes 6804
+# revid 25878  2026-12-27T05:37:06Z  by Darkhooper
+# 备注: added a Notes column to the voice commands table
+# sha256 d69964fca7cbcf4301c960c6b9ccc2934f3db9d76982ad4d3ea420e806d24986  bytes 7252
 # 源: https://phasmophobia.fandom.com/api.php
 
 '''Voice chat''' is the primary mode of communication in ''Phasmophobia''.
@@ -51,27 +52,38 @@ The following is a list of all possible voice commands:
 {| class="fandom-table"
 !Voice command
 !Forced action
+!Notes
 |-
 |"Show us your presence"
 |[[Ghost Event]]
+|
 |-
 |"Can you speak to us"
 |[[Paranormal Sound]]
+|
+*Paranormal sounds created from this voice command ignore and restart the cooldown between two sounds.
 |-
 |"Give us a sign"
 |[[Prop|Object]] [[interaction]]
+|
 |-
 |"Throw something"
 |Object throw
+|
 |-
 |"Open a door"
 |[[Door]] opening
+|
 |-
 |"Close a door"
 |Door closing
+|
 |-
 |"Turn this on"
 |Turning an interactable object on
+|rowspan="2"|
+*The chosen prop will be the closest one to the player, ignoring the ghost's interaction range.
+*The chosen prop can only be a prop that has two states (i.e. can only be turned on or off), such as a [[car]], a [[radio]], or [[Dirty Water|dirty water]].
 |-
 |"Turn this off"
 |Turning an interactable object off
@@ -110,6 +122,9 @@ The following is a list of all possible voice commands:
 |Voice recognition modes have been reworded for better in game translation.
 *VOSK has been changed to Voice
 *Windows Voice has been changed to System Voice
+|-
+![[0.20.0]]
+|Added voice commands to voice recognition.
 |}
 
 ==References==
