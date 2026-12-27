@@ -1,7 +1,7 @@
 # Hunt
-# revid 25885  2026-12-27T10:29:10Z  by FutureApollo765
-# 备注: Align the Kormos hunt threshold condition with its ghost page.
-# sha256 2046cc9d11e023a84d25a78c8fa2c7d51d2c20fc633011781b04b8aa12134250  bytes 34957
+# revid 25889  2026-12-27T14:20:27Z  by Darkhooper
+# 备注: Aligned Yokai hunt threshold condition with Yokai page
+# sha256 f822bce7e46a31d4760e83bb3f44d32ab4a9f6b502d776c2e9726c43548f3b68  bytes 34976
 # 源: https://phasmophobia.fandom.com/api.php
 
 <div class="mw-collapsible mw-collapsed" style="width:400px; margin-left:1%; float:right; text-align:right">
@@ -54,11 +54,11 @@ The following table lists the hunt sanity thresholds and abilities for all ghost
 |Only checks target's sanity
 |-
 | rowspan="2" |[[Dayan]]
-|When a nearby player is moving
+|While a nearby player is moving
 |65
 |
 |-
-|When a nearby player is still
+|While a nearby player is still
 |45
 |
 |-
@@ -86,7 +86,7 @@ The following table lists the hunt sanity thresholds and abilities for all ghost
 |
 |-
 |[[Kormos]]
-|While a player is sprinting in the same room as the Kormos
+|While a player is sprinting in the same room as the ghost
 |70
 |
 |-
@@ -150,7 +150,7 @@ The following table lists the hunt sanity thresholds and abilities for all ghost
 | colspan="3" |Inherits hunt thresholds & abilities of currently-mimicked ghost
 |-
 |[[Yokai]]
-|At least one player uses voice chat nearby
+|While a player uses voice chat in the same room as the ghost
 |80
 |
 |-

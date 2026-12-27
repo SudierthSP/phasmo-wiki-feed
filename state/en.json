@@ -1,6 +1,6 @@
 {
   "fmt": 2,
-  "updated": "2026-12-27T12:05:11.272Z",
+  "updated": "2026-12-27T18:00:33.543Z",
   "api": "https://phasmophobia.fandom.com/api.php",
   "pageCount": 384,
   "redirectCount": 57,
@@ -16,8 +16,8 @@
       "redirect": false
     },
     "Hunt": {
-      "revid": 25885,
-      "ts": "2026-12-27T10:29:10Z",
+      "revid": 25889,
+      "ts": "2026-12-27T14:20:27Z",
       "redirect": false
     },
     "Evidence": {
@@ -346,8 +346,8 @@
       "redirect": false
     },
     "Sanity": {
-      "revid": 25884,
-      "ts": "2026-12-27T10:27:49Z",
+      "revid": 25888,
+      "ts": "2026-12-27T14:15:44Z",
       "redirect": false
     },
     "Ghost Event": {

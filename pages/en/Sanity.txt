@@ -1,7 +1,6 @@
 # Sanity
-# revid 25884  2026-12-27T10:27:49Z  by FutureApollo765
-# 备注: Align the Poltergeist sanity drain with the current ability description.
-# sha256 b3e32d92faa9912c65e538411b9870273a3e9b47c97650bf119083d5ea623571  bytes 9300
+# revid 25888  2026-12-27T14:15:44Z  by Darkhooper
+# sha256 821eace386cd1b6ef30289b930fb4eddffcaa25741aef3bbd6bf74bbbcf295ec  bytes 9296
 # 源: https://phasmophobia.fandom.com/api.php
 
 '''Sanity''' is a value which determines a number of things during gameplay. Sanity usually begins at 100% at the start of a game and decreases as the game progresses. The lower the average sanity, the more likely a ghost is to perform certain actions.
@@ -67,7 +66,7 @@ Ghosts can drain the player's sanity in several ways:
 *The [[Yurei]] will occasionally use an ability that closes a door in its room and drains the sanity of all nearby players by 15%, which can only be used if there is at least one opened door in its room.
 *Being cursed by the [[Moroi]] causes the player to double their passive sanity drain, and lights will not negate this sanity drain.
 *The [[Phantom]] causes an additional drain rate of 0.5%/s multiplied by the number of players hearing their heartbeats.
-*When the [[Poltergeist]] uses its ability, players in the same room currently lose 2% sanity for each item it attempts to throw.
+*When the [[Poltergeist]] uses its ability, players in the same room as it lose 2% sanity for each item it attempts to throw.
 
 ===Equipment sanity gain/loss===
 Sanity can be directly gained or lost through certain equipment:
