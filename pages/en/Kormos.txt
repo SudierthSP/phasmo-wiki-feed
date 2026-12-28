@@ -1,7 +1,7 @@
 # Kormos
-# revid 25890  2026-12-27T23:45:48Z  by CherishedLobster254
-# 备注: /* Strategies */
-# sha256 3376d512a46a2e17ef9443764725a67df3370dd4b32df4429d20ca9db732924f  bytes 8316
+# revid 25891  2026-12-28T02:38:49Z  by Darkhooper
+# 备注: Undo revision [[Special:Diff/25890|25890]] by [[Special:Contributions/CherishedLobster254|CherishedLobster254]] ([[User talk:CherishedLobster254|talk]]) literally not true and confirmed by whom?
+# sha256 7fefaf667a192afe40875d1c401946b0a1e86e79f3e5beedf1e2f04bdfddd256  bytes 8130
 # 源: https://phasmophobia.fandom.com/api.php
 
 {{Ghost
@@ -71,7 +71,7 @@ These are the strengths and weaknesses as listed in the [[journal]]:
 ''Weakness: '''Kormos''' are nearly blind.''
 
 ==Strategies==
-As the Kormos can detect players through footstep sounds, moving should be avoided during hunts. If the player needs to move, walking while crouched should be the preferred way of moving, as the ghost would then only detect footstep sounds within 10 metres instead of 15 if walking while standing and 30 if sprinting, whether crouched or not. Note that it cannot hear between floors, so if the ghost is on a different floor, then you are free to move around as much as you want. It has been confirmed that the use of the parabolic microphone in a safe spot will alert the ghost and it will make a waypoint to you regardless of line of sight or on different floors.
+As the Kormos can detect players through footstep sounds, moving should be avoided during hunts. If the player needs to move, walking while crouched should be the preferred way of moving, as the ghost would then only detect footstep sounds within 10 metres instead of 15 if walking while standing and 30 if sprinting, whether crouched or not. Note that it cannot hear between floors, so if the ghost is on a different floor, then you are free to move around as much as you want.
 
 The player does not need to use [[Hiding Spots|hiding spots]] to survive against a Kormos. As the latter is nearly blind and cannot see players who are not moving, staying still allows the player to be relatively safe. Make sure to not be standing in areas where the ghost is likely to be nearby, as the Kormos only needs to collide with the player to kill them. In that sense, staying still in a corner of the map drastically lowers the chances of dying.
 
