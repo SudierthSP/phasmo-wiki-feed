@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-27T18:00:33.167Z",
+  "generated": "2026-12-28T02:06:37.716Z",
   "counts": {
     "en": 327,
     "zh": 291
@@ -2172,8 +2172,8 @@
       {
         "t": "Kormos",
         "f": "pages/en/Kormos.txt",
-        "b": 8407,
-        "r": 25887,
+        "b": 8546,
+        "r": 25890,
         "x": "{{Ghost |image1= |strength=*Higher hunt sanity threshold when nearby players sprint outside hunts. *Can detect a player's footsteps from far away during a hunt. |weakness(es)=*Nearly blind and cannot see still players or"
       },
       {
