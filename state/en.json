@@ -1,6 +1,6 @@
 {
   "fmt": 2,
-  "updated": "2026-12-28T09:44:01.926Z",
+  "updated": "2026-12-29T18:26:54.528Z",
   "api": "https://phasmophobia.fandom.com/api.php",
   "pageCount": 384,
   "redirectCount": 57,
@@ -1211,8 +1211,8 @@
       "redirect": false
     },
     "Monkey Paw": {
-      "revid": 25675,
-      "ts": "2026-12-11T02:38:13Z",
+      "revid": 25893,
+      "ts": "2026-12-29T14:09:58Z",
       "redirect": false
     },
     "0.8.1.1": {
@@ -1836,8 +1836,8 @@
       "redirect": false
     },
     "Kormos": {
-      "revid": 25891,
-      "ts": "2026-12-28T02:38:49Z",
+      "revid": 25894,
+      "ts": "2026-12-29T17:59:18Z",
       "redirect": false
     },
     "0.17.1.1": {

@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-28T09:44:01.548Z",
+  "generated": "2026-12-29T18:26:54.226Z",
   "counts": {
     "en": 327,
     "zh": 291
@@ -1479,8 +1479,8 @@
       {
         "t": "Monkey Paw",
         "f": "pages/en/Monkey Paw.txt",
-        "b": 11323,
-        "r": 25675,
+        "b": 11255,
+        "r": 25893,
         "x": "{{Item_Template |img=Monkey Paw.png |imgcaption= |uses=3-5 (difficulty dependent) |description= }}{{Quote|speaker=Objective Board|quote=My wish came true, but at what cost?}} The '''Monkey Paw''' is a [[Cursed Possession"
       },
       {
@@ -2172,8 +2172,8 @@
       {
         "t": "Kormos",
         "f": "pages/en/Kormos.txt",
-        "b": 8529,
-        "r": 25891,
+        "b": 8497,
+        "r": 25894,
         "x": "{{Ghost |image1= |strength=*Higher hunt sanity threshold when nearby players sprint outside hunts. *Can detect a player's footsteps from far away during a hunt. |weakness(es)=*Nearly blind and cannot see still players or"
       },
       {
