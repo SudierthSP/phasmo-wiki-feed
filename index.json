@@ -1,5 +1,5 @@
 {
-  "generated": "2027-01-01T02:07:34.967Z",
+  "generated": "2027-01-01T09:41:51.640Z",
   "counts": {
     "en": 327,
     "zh": 291
@@ -961,8 +961,8 @@
       {
         "t": "Third-party tools",
         "f": "pages/en/Third-party tools.txt",
-        "b": 8914,
-        "r": 25897,
+        "b": 8917,
+        "r": 25898,
         "x": "This page provides a list of '''third-party tools''' you may use to aid your investigations in ''Phasmophobia''. Note that this list mainly consists of external websites or programs that do not modify the game files. Mod"
       },
       {
