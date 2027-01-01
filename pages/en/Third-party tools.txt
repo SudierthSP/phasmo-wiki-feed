@@ -1,7 +1,6 @@
 # Third-party tools
-# revid 25792  2026-12-13T19:26:58Z  by SeverelyZero
-# 备注: Update to own, marked as up to date
-# sha256 809fa24aafff4561997a558e4f6060d8f94d5f0b4f4e03c63fdefe9680d169aa  bytes 8409
+# revid 25897  2026-12-31T23:12:05Z  by Aweshua
+# sha256 a5c29d1c26d8e79efb02314d4256510daa5bcffa1b548b752f6227bed0f19630  bytes 8712
 # 源: https://phasmophobia.fandom.com/api.php
 
 This page provides a list of '''third-party tools''' you may use to aid your investigations in ''Phasmophobia''.
@@ -136,6 +135,13 @@ Note that this list mainly consists of external websites or programs that do not
 |[https://phasmo.monster/ Website]
 |[[0.15.1.0]]
 |pizzaThis
+|-
+|Spectre
+|Primary Evidence, Ghost Information, Voice Control, Software (Overlay)
+|Windows
+|[https://joshuadarron.github.io/spectre/&#x20;|[https://joshuadarron.github.io/spectre/ Website]
+|[https://github.com/joshuadarron/spectre/releases/download/v0.2.0/SPECTRE-setup.exe 0.21.0.1]
+|Joshua Phillips
 |-
 |colspan="6" style="text-align:left"|
 ;Legend

@@ -1,6 +1,6 @@
 {
   "fmt": 2,
-  "updated": "2026-12-29T18:26:54.528Z",
+  "updated": "2027-01-01T02:07:35.274Z",
   "api": "https://phasmophobia.fandom.com/api.php",
   "pageCount": 384,
   "redirectCount": 57,
@@ -776,8 +776,8 @@
       "redirect": true
     },
     "Third-party tools": {
-      "revid": 25792,
-      "ts": "2026-12-13T19:26:58Z",
+      "revid": 25897,
+      "ts": "2026-12-31T23:12:05Z",
       "redirect": false
     },
     "Experience": {
