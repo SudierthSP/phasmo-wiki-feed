@@ -1,7 +1,7 @@
 # Kormos
-# revid 25894  2026-12-29T17:59:18Z  by Darkhooper
-# 备注: added bug note
-# sha256 7f9548efcef9103d9702c5966f05ba886c459dcaea4e03f2a8743b10db5de55b  bytes 8278
+# revid 25901  2027-01-02T18:49:45Z  by Darkhooper
+# 备注: reworded paragraphs about 5-10s timer
+# sha256 d302adac71e77fefb7cc7b5bbe6fa5235f0a6eb2200961441b1ab7f8d9c8515c  bytes 8335
 # 源: https://phasmophobia.fandom.com/api.php
 
 {{Ghost
@@ -26,12 +26,10 @@ The Kormos has a [[hunt]] [[sanity]] threshold of 50% by default. It is temporar
 
 By default, the Kormos does not have line-of-sight. It can only achieve it if the player moves within 5 metres of it with no obstacles (e.g. furniture, walls). When having no line-of-sight, it can still kill players by simply colliding with them by chance. Due to this, its killing range is decreased; players die instantly when within 0.5 metres of the Kormos (as opposed to 1.1 metres with other ghosts) and after a delay of 1 second when within 0.6 metres of the Kormos (as opposed to 1.5 metres with other ghosts). The Kormos uses normal killing ranges if it does have line-of-sight.<ref group="note">There is a bug where the Kormos can kill multiple players simultaneouly while the 'Kills extend hunts' difficulty parameter is Off.</ref>
 
-Contrary to other ghosts, the Kormos can update its detection waypoint before reaching the previous one, after a timer of 5-10 seconds.
-
 The Kormos has a base speed of 1.7 m/s. Its current speed is multiplied by 1.3 if it travels to a detection waypoint while having no line-of-sight.
 
 ====Sound Detection====
-Additionally to the detection from voice and electronics, the Kormos has a heightened hearing that allows it to detect footstep sounds emitted by nearby players.<ref group="note">There is a bug where if the host opens their journal, the Kormos will no longer be able to detect footstep sounds emitted by non-hosts.</ref> Other types of sounds such as the player's breathing or an object throw do not count. The game stores only one sound per player.
+Additionally to the detection from voice and electronics, the Kormos has a heightened hearing that allows it to detect footstep sounds emitted by nearby players.<ref group="note">There is a bug where if the host has their journal opened or is dead, the Kormos will no longer be able to detect footstep sounds emitted by non-hosts.</ref> Other types of sounds such as the player's breathing from stamina depletion or an object throw do not count. The game stores only one sound per player.
 
 Every second starting from the beginning of the hunt, excluding the grace period and an [[Incense]]'s blinding effect, the Kormos will use a "hearing pulse" that first clears a list of detected sounds before checking again for recently emitted footstep sounds. The check is successful if a sound (lasting approximately 0.2-0.4 seconds) overlaps with the hearing pulse. A sound will however be ignored if it has been emitted outside of the corresponding detection range listed in the table below or if the sound is not located on the same floor as the ghost. If the source of the footsteps is obstructed, the Kormos must also have a complete path to it no longer than 1.5 times the corresponding detection range. Valid sounds are added to the list of detected sounds.
 {| class="fandom-table"
@@ -51,9 +49,9 @@ Every second starting from the beginning of the hunt, excluding the grace period
 |Walking while crouched
 |10 metres
 |}
-<br>If the Kormos is in a [[Hunt#Wandering|wandering phase]], it will read the list of detected sounds and select the one with the highest priority, or the nearest if there are multiple of the same priority. A timer of 5-10 seconds will then start and a detection waypoint will be placed at the sound's location. At the end of that timer, it will perform a sound check before restarting the timer.
+<br>If the Kormos is in a [[Hunt#Wandering|wandering phase]], it will read the list of detected sounds, select the one with the highest priority, or the nearest if there are multiple of the same priority, and place a detection waypoint at the sound's location.
 
-If the list of detected sounds contains a sound after the timer expires or after the Kormos reaches the detection waypoint, it will set a new detection waypoint at that sound's location. Otherwise, it will simply return to a wandering phase upon reaching the detection waypoint, which also ends the timer.
+When the Kormos travels to a detection waypoint, a timer of 5-10 seconds will also start, at the end of which it checks the list of detected sounds before restarting the timer. If the list of detected sounds contains a sound after the timer expires or after the Kormos reaches the detection waypoint, it will set a new detection waypoint at that sound's location, making it the only ghost that can update its detection waypoint before reaching the previous one. If there is no sound when the Kormos reaches the detection waypoint, the timer will end and the ghost will return to a wandering phase.
 
 ==Evidence==
 <center>
