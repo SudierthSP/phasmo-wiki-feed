@@ -1,6 +1,6 @@
 {
   "fmt": 2,
-  "updated": "2027-01-01T09:41:51.963Z",
+  "updated": "2027-01-02T16:55:35.626Z",
   "api": "https://phasmophobia.fandom.com/api.php",
   "pageCount": 384,
   "redirectCount": 57,
@@ -66,8 +66,8 @@
       "redirect": false
     },
     "Ouija Board": {
-      "revid": 25829,
-      "ts": "2026-12-16T20:17:11Z",
+      "revid": 25899,
+      "ts": "2027-01-02T16:55:21Z",
       "redirect": false
     },
     "Smudge Stick": {

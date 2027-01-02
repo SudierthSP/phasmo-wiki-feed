@@ -1,7 +1,7 @@
 # Ouija Board
-# revid 25829  2026-12-16T20:17:11Z  by Darkhooper
-# 备注: Removed a sentence that could confuse people. While true, if that happens, it's a bug
-# sha256 5fdb672895664762c288773062925df85603161f082e9701e1f21f5b4f04da4d  bytes 12590
+# revid 25899  2027-01-02T16:55:21Z  by Darkhooper
+# 备注: added bug note
+# sha256 8253eb6722d5df58738b28371d8139e6f51bc164c9b5a233a01bf545001250d8  bytes 12782
 # 源: https://phasmophobia.fandom.com/api.php
 
 {{Item Template
@@ -43,7 +43,7 @@ Whether a ghost is "shy" or not does not affect its ability to respond through t
 To deactivate the Ouija Board, any nearby player must say "Goodbye", which will make the planchette disappear. The Ouija Board can then be left alone safely. The Ouija Board will also deactivate automatically if the player holds the board and exits the investigation area.
 
 The Ouija Board will burn and break apart, initiating a [[Hunt#Cursed hunts|cursed hunt]], if:
-*All living players are at least 5 metres from the active board when it checks their distance (roughly once per second)
+*All living players are at least 5 metres from the active board when it checks their distance (roughly once per second)<ref group="note">There is a bug where if the player who asks questions leaves the game, the board will not break even if all other players are further than 5 metres away from the board.</ref>
 *The sanity cost of the question is greater than or equal to the player's remaining sanity. Saying "Goodbye" is still possible at 0% sanity.
 *The phrase "hide and seek" (or similar) is said (see [[#Questions|Questions]])
 If there are no players inside when the board breaks, it will not trigger a hunt, but will still extend the duration of later hunts.

@@ -1,5 +1,5 @@
 {
-  "generated": "2027-01-01T09:41:51.640Z",
+  "generated": "2027-01-02T16:55:35.049Z",
   "counts": {
     "en": 327,
     "zh": 291
@@ -93,8 +93,8 @@
       {
         "t": "Ouija Board",
         "f": "pages/en/Ouija Board.txt",
-        "b": 12886,
-        "r": 25829,
+        "b": 13007,
+        "r": 25899,
         "x": "{{Item Template | img= Ouija Board New.png | imgcaption = | price = | maxamount = 1 | uses = Reusable | starter = | level = | description = The ghost can be asked questions to get definitive information at the cost of pl"
       },
       {
